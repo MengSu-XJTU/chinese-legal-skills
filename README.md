@@ -1,27 +1,27 @@
 # 中国法律 Skill 调研清单
 
-> 面向中国法律实务的 AI Skill / Agent Skills 公开项目清单。共收录 **21** 个项目，信息依据项目仓库、SkillHub 项目页及公开推荐内容整理，登记日期 2026-11-26。
+> 面向中国法律实务的 AI Skill / Agent Skills 公开项目清单。共收录 **38** 个项目，信息依据项目仓库、SkillHub 项目页、公开推荐内容及本地技能包整理，登记日期 2026-11-26 至 2026-11-29。
 >
 > 本清单仅作调研索引，不构成法律意见；各项目输出均需由执业人员复核。
 
 ## 概览
 
-- 收录项目：**21** 个
-- 来源分布：github检索 11 个、小红书 10 个
-- 领域分布：其他 8 个、民商事 5 个、非诉业务 2 个、诉讼仲裁 2 个、知识产权 1 个、劳动法 1 个、法律检索 1 个、合规 1 个
+- 收录项目：**38** 个
+- 来源分布：github检索 22 个、小红书 10 个、WorkBuddy技能商店 6 个
+- 领域分布：其他 14 个、非诉业务 6 个、民商事 5 个、诉讼仲裁 3 个、法律检索 3 个、劳动法 2 个、合规 2 个、司法裁判 2 个、知识产权 1 个
 
 ## 快速索引
 
 | # | Skill 名称 | 法律领域 | 适用法域 | 来源 | Star | 最近更新 | 许可证 |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| 1 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | 其他 | 中国大陆 | 小红书 | 1,000 | 2026-11-15 | CC BY-NC-ND 4.0 |
-| 2 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 833 | 2026-11-26 | MIT / CC-BY-NC（按技能区分） |
-| 3 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | 其他 | 中国大陆 | 小红书 | 954 | 2026-09-28 | Apache-2.0 |
-| 4 | [China Law Case Analysis Skills（中国法律类案分析 Skills）](https://github.com/wesky820/china-law-case-analysis-skills) | 民商事 | 中国大陆 | 小红书 | 100 | 2026-07-30 | — |
-| 5 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | 非诉业务 | 中国大陆 | 小红书 | 17 | 2026-08-10 | Apache-2.0 |
-| 6 | [Legal Skills（pa1nrui1）](https://github.com/pa1nrui1/legal-skills) | 其他 | 中国大陆 | github检索 | 120 | 2026-07-03 | MIT |
+| 1 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | 其他 | 中国大陆 | 小红书 | 1,011 | 2026-11-15 | CC BY-NC-ND 4.0 |
+| 2 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 844 | 2026-11-29 | MIT / CC-BY-NC（按技能区分） |
+| 3 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | 其他 | 中国大陆 | 小红书 | 957 | 2026-09-28 | Apache-2.0 |
+| 4 | [China Law Case Analysis Skills（中国法律类案分析 Skills）](https://github.com/wesky820/china-law-case-analysis-skills) | 民商事 | 中国大陆 | 小红书 | 102 | 2026-07-30 | — |
+| 5 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | 非诉业务 | 中国大陆 | 小红书 | 18 | 2026-08-10 | Apache-2.0 |
+| 6 | [Legal Skills（pa1nrui1）](https://github.com/pa1nrui1/legal-skills) | 其他 | 中国大陆 | github检索 | 121 | 2026-07-03 | MIT |
 | 7 | [Legal Agent Skills](https://github.com/Decikingship/legal-agent-skills) | 其他 | 中国大陆 | github检索 | 24 | 2026-10-14 | MIT |
-| 8 | [Legal Document Assistant（中国法律文书撰写助手）](https://github.com/fayayy888/legal-document-assistant) | 诉讼仲裁 | 中国大陆 | github检索 | 36 | 2026-06-24 | — |
+| 8 | [Legal Document Assistant（中国法律文书撰写助手）](https://github.com/fayayy888/legal-document-assistant) | 诉讼仲裁 | 中国大陆 | github检索 | 37 | 2026-06-24 | — |
 | 9 | [Greater China Legal（大中华区法律 Agent Skills）](https://github.com/vivy-yi/Greater-China-Legal) | 其他 | 其他 | github检索 | 52 | 2026-08-20 | — |
 | 10 | [西格玛小鬼律师投标工作流](https://github.com/kwf18423059038-pixel/sigma-legal-bid-workflow) | 非诉业务 | 中国大陆 | github检索 | 17 | 2026-09-14 | Apache-2.0 |
 | 11 | [WorkBuddy 中国法务 Skill 压缩包](https://github.com/MAXXXXXLI/workbuddy-cn-legal-skills) | 其他 | 中国大陆 | github检索 | 9 | 2026-05-14 | Apache-2.0 |
@@ -35,6 +35,23 @@
 | 19 | [本地法律知识库建设一体化工厂｜legal-kb-builder](https://github.com/Youchu-lawhub/legal-kb-builder) | 法律检索 | 中国大陆 | 小红书 | 10 | 2026-10-11 | CC BY-NC-ND 4.0＋6 附加条款（README；GitHub API 显示 NOASSERTION） |
 | 20 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 民商事 | 中国大陆 | 小红书 | 53 | 2026-06-13 | CC BY-NC 4.0（README；GitHub API 显示 NOASSERTION） |
 | 21 | [DPA Review｜dpa-review](https://github.com/The-Data-Galaxy/dpa-review-skill) | 合规 | 其他 | 小红书 | 6 | 2026-06-22 | Apache-2.0 |
+| 22 | [律锥·legalskill（法律技能开源社区）](https://github.com/legalskill/legalskill) | 其他 | 中国大陆 | github检索 | 12 | 2026-06-24 | Apache-2.0（代码）/ CC BY-SA 4.0（内容）双许可 |
+| 23 | Legal Logic Analysis（legal-logic-analysis） | 其他 | — | WorkBuddy技能商店 | — | — | — |
+| 24 | 合同审查（contract-check） | 非诉业务 | 中国大陆 | WorkBuddy技能商店 | — | — | MIT（SKILL.md frontmatter 标注） |
+| 25 | 法律研究（legal-research-skill） | 法律检索 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
+| 26 | 用工文件劳动法合规审查（employment-contract-compliance-review） | 劳动法 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
+| 27 | 基于「AI工程造价+法律知识（ai-engineering-legal-knowledge） | 其他 | 中国大陆 | WorkBuddy技能商店 | — | — | MIT-0（SKILL.md frontmatter 标注） |
+| 28 | 企业常法合规核心方法论（enterprise-compliance-counsel） | 合规 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
+| 29 | [Contract Review Pro（专业合同审核 Skill）](https://github.com/CSlawyer1985/contract-review-pro) | 非诉业务 | 中国大陆 | github检索 | 319 | 2026-08-14 | MIT（README 标注；GitHub API 未识别） |
+| 30 | [China Lawyer Analyst（中国法律分析 Skill）](https://github.com/CSlawyer1985/china-lawyer-analyst) | 其他 | 中国大陆 | github检索 | 215 | 2026-02-02 | MIT（README 标注；GitHub API 未识别） |
+| 31 | [CN Law Hub（中国法条检索 Skill）](https://github.com/ZongziForu/cn-law-hub) | 法律检索 | 中国大陆 | github检索 | 102 | 2026-10-15 | Apache-2.0 |
+| 32 | [优秀裁判文书 Skill](https://github.com/CSlawyer1985/excellent-judgment-doc-skill) | 司法裁判 | 中国大陆 | github检索 | 43 | 2026-02-08 | MIT（README 标注；GitHub API 未识别） |
+| 33 | [Legal SkillHub（法律 Skill 聚合站）](https://github.com/CSlawyer1985/legal-skillhub) | 其他 | 中国大陆 | github检索 | 42 | 2026-09-23 | 见各 Skill 单独许可（README 标注） |
+| 34 | [中国民商事诉讼工具箱（cn-litigation-toolkit）](https://github.com/Youchu-lawhub/cn-litigation-toolkit) | 诉讼仲裁 | 中国大陆 | github检索 | 35 | 2026-07-11 | CC BY-NC-ND 4.0（README；GitHub API 显示 NOASSERTION） |
+| 35 | [类案办案要件指南智能辅助系统（case-type-guide）](https://github.com/CSlawyer1985/case-type-guide) | 司法裁判 | 中国大陆 | github检索 | 21 | 2026-01-24 | MIT（README 标注；GitHub API 未识别） |
+| 36 | [爽律 Skill（律师专业工作流系统）](https://github.com/zj-ai-lab/shuanglv-legal-skills) | 其他 | 中国大陆 | github检索 | 13 | 2026-08-20 | 文本 CC BY-SA 4.0 / 代码 Apache-2.0（README；GitHub API 未识别） |
+| 37 | [Legal Agent Skills（合同审查与法律研究 Skill 包）](https://github.com/code-lawyer/Legal-Agent-Skills) | 非诉业务 | 其他 | github检索 | 7 | 2026-08-22 | MIT |
+| 38 | [China M&A Legal Skills（中国并购法律 Skill）](https://github.com/12754271-maker/merger-acquisition-skill) | 非诉业务 | 中国大陆 | github检索 | 2 | 2026-07-14 | MIT |
 
 ## 项目详情
 
@@ -52,7 +69,7 @@
 - **输入 → 输出**：文本 → 文本答复
 - **接入方式**：其他
 - **许可证**：CC BY-NC-ND 4.0
-- **Star / 最近更新**：1,000 / 2026-11-15
+- **Star / 最近更新**：1,011 / 2026-11-15
 - **项目入口**：<https://github.com/THUYRan/Legal-Skills-Chinese>
 
 > **风险提示**：明确声明不提供法律意见、不构成法律结论、不能替代律师，输出须执业人员审阅；默认面向中国大陆成文法，其他法域需自行调整法律前提；检索技能不绑定数据库，未接入 MCP 时案例/法条须标注[待检索]/[待查]，不得编造；CC BY-NC-ND 4.0 许可禁止商用与演绎
@@ -78,7 +95,7 @@
 - **输入 → 输出**：混合 → 其他
 - **接入方式**：其他
 - **许可证**：MIT / CC-BY-NC（按技能区分）
-- **Star / 最近更新**：833 / 2026-11-26
+- **Star / 最近更新**：844 / 2026-11-29
 - **项目入口**：<https://github.com/cat-xierluo/legal-skills>
 
 > **风险提示**：许可分 MIT 与 CC-BY-NC 两类，商用需另行授权；部分技能依赖外部 API/MCP，配置缺失时功能受限；README 标注部分技能已归档
@@ -104,7 +121,7 @@
 - **输入 → 输出**：混合 → 其他
 - **接入方式**：其他
 - **许可证**：Apache-2.0
-- **Star / 最近更新**：954 / 2026-09-28
+- **Star / 最近更新**：957 / 2026-09-28
 - **项目入口**：<https://github.com/CSlawyer1985/claude-for-legal-ZH>
 
 > **风险提示**：所有输出为律师审查草稿，不构成法律意见；MCP 需宿主完成认证与实调，配置存在不代表可用；关键引用须回查原始来源
@@ -130,7 +147,7 @@
 - **输入 → 输出**：文本 → 文本答复
 - **接入方式**：其他
 - **许可证**：—
-- **Star / 最近更新**：100 / 2026-07-30
+- **Star / 最近更新**：102 / 2026-07-30
 - **项目入口**：<https://github.com/wesky820/china-law-case-analysis-skills>
 
 > **风险提示**：仅覆盖入库案例中的裁判规则，不保证个案结论；README 明示免责声明；未提供统一检索接口
@@ -156,7 +173,7 @@
 - **输入 → 输出**：文件 → 审查意见
 - **接入方式**：其他
 - **许可证**：Apache-2.0
-- **Star / 最近更新**：17 / 2026-08-10
+- **Star / 最近更新**：18 / 2026-08-10
 - **项目入口**：<https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review>
 
 > **风险提示**：修改版不得表述为官方维护；Word 批注需确认作者显示名；可选组件需自行评估许可
@@ -182,7 +199,7 @@
 - **输入 → 输出**：混合 → 其他
 - **接入方式**：其他
 - **许可证**：MIT
-- **Star / 最近更新**：120 / 2026-07-03
+- **Star / 最近更新**：121 / 2026-07-03
 - **项目入口**：<https://github.com/pa1nrui1/legal-skills>
 
 > **风险提示**：真实业务使用前需自行配置律师身份、机构、工作区与数据库凭证；输出仍需律师复核；README 含免责声明
@@ -234,7 +251,7 @@
 - **输入 → 输出**：文件 → 法律文书
 - **接入方式**：其他
 - **许可证**：—
-- **Star / 最近更新**：36 / 2026-06-24
+- **Star / 最近更新**：37 / 2026-06-24
 - **项目入口**：<https://github.com/fayayy888/legal-document-assistant>
 
 > **风险提示**：公开信息未标注许可证；所有产出仍需律师复核；未说明外部法条/案例核验机制
@@ -581,6 +598,448 @@
 <summary>信息来源</summary>
 
 小红书推荐内容；<https://github.com/The-Data-Galaxy/dpa-review-skill>；<https://api.github.com/repos/The-Data-Galaxy/dpa-review-skill>；<https://raw.githubusercontent.com/The-Data-Galaxy/dpa-review-skill/main/README.md>
+
+</details>
+
+### 22. [律锥·legalskill（法律技能开源社区）](https://github.com/legalskill/legalskill)
+
+- **开发主体**：孙律师（兼具计算机与法学双背景的执业律师）发起
+- **产品 / 平台**：律锥·legalskill（法律技能开源社区）
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：2 个官方维护技能 + 1 个 WorkBuddy 专家 Agent；社区精选技能另见 SKILL_CATALOG.md（未标注总数）
+- **核心功能**：法律技能开源社区，以可独立运行、可组合调用的 Legal Skill 为核心产出；官方维护 2 个技能（tencent-ima-copilot-legal-consultation 五阶段法律咨询、claw-agent-workspace 智能体工作区引导），并提供 WorkBuddy 专家 Agent 包；三层架构为 skill 源→workbuddy 包→lawskill.cn 展示页
+- **适用场景**：律师、法务及法律 AI 开发者；适用于法律咨询（ima.copilot 知识库 RAG）、智能体工作区管理、WorkBuddy 专家 Agent 即装即用
+- **知识 / 数据来源**：ima.copilot 知识库 RAG（法条与案例可溯源）；知识库广场、知识号、订阅知识库；非 ima.copilot 环境自动走联网检索
+- **外部依赖**：ima.copilot 环境自动走 RAG 检索，非 ima.copilot 环境自动走联网检索；检索涉及的法规与案例须使用者自行核实现行有效性
+- **底层模型**：未绑定特定模型；深度适配 ima.copilot 知识库 RAG，兼容 Claude / API / Qclaw / OpenClaw 等环境
+- **输入 → 输出**：文本 → 文本答复
+- **接入方式**：其他
+- **许可证**：Apache-2.0（代码）/ CC BY-SA 4.0（内容）双许可
+- **Star / 最近更新**：12 / 2026-06-24
+- **项目入口**：<https://github.com/legalskill/legalskill>
+
+> **风险提示**：所有产出为初步法律研究参考，不构成正式法律意见；AI 生成内容须经人工复核；严禁涉案涉密信息输入公域大模型；法规与案例有效性须自行核实；内容采用 CC BY-SA 4.0，分发修改后的内容须以相同许可公开；GitHub API 仅识别 Apache-2.0，实际为代码与内容双许可；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+<https://github.com/legalskill/legalskill>；<https://api.github.com/repos/legalskill/legalskill>；<https://raw.githubusercontent.com/legalskill/legalskill/main/README.md>
+
+</details>
+
+### 23. Legal Logic Analysis（legal-logic-analysis）
+
+- **开发主体**：—
+- **产品 / 平台**：WorkBuddy 技能市场
+- **领域 / 法域**：其他 / —
+- **能力规模**：—
+- **核心功能**：按「管辖→事实→争点→法律→适用→风险→行动」流程做法律推理；以 IRAC（争点、规则、适用、结论）结构输出；风险按强/中/弱分级，给出行动时限与升级至执业律师的触发条件。
+- **适用场景**：跨境 SaaS 服务合同的管辖、付款、数据合规与违约责任分析；员工离职带走客户名单的事实、争点、证据缺口与行动梳理；房屋租赁纠纷的事实核实、适用法律与诉讼风险评估。适用于需系统化梳理法律问题的场景。
+- **知识 / 数据来源**：内置 IRAC 框架、风险矩阵与结构化输出模板（SKILL.md）
+- **外部依赖**：—
+- **底层模型**：—
+- **输入 → 输出**：混合 → 文本答复
+- **接入方式**：桌面客户端
+- **许可证**：—
+- **Star / 最近更新**：— / —
+- **获取入口**：WorkBuddy 技能市场：搜索「Legal Logic Analysis」（内部名称 legal-logic-analysis；技能 ID skill_2053082264957227008）
+
+> **风险提示**：SKILL.md 明确声明提供的是法律信息，而非针对具体情形的法律意见；内置陷阱提示包括管辖假设、单一争点、确定性表述、无资质建议、法律过时等；要求以书面材料为准并关注时限，重大事项应升级至执业律师。
+
+<details>
+<summary>信息来源</summary>
+
+本地技能包：C:\Users\苏萌\.workbuddy\skills\legal-logic-analysis\SKILL.md；元数据：C:\Users\苏萌\.workbuddy\skills\legal-logic-analysis\_skillhub_meta.json（来源 marketplace，version 1.0.0，pay_mode 0）；技能卡片截图（v1.0.0，使用量 2.4w，下载量 2.38w）
+
+</details>
+
+### 24. 合同审查（contract-check）
+
+- **开发主体**：穆天膳、田紫薇（SKILL.md 标注）
+- **产品 / 平台**：WorkBuddy 技能市场
+- **领域 / 法域**：非诉业务 / 中国大陆
+- **能力规模**：7 步 + 3 半步流程、8 类高风险条款、8 维度评分、14 条硬约束（据 SKILL.md）
+- **核心功能**：逐条体检合同并标红高危条款，每条风险附证据坐标（法条定位、源 URL、截至日期、合同条款位置）；8 维度评分；输出主报告、JSON 结构化附件与可转 Word 批注的标记文本
+- **适用场景**：买房、租房、入职劳动、借款、买卖/采购、服务/委托/合作、股权转让与投资协议签署前的合同风险提示与条款修改建议
+- **知识 / 数据来源**：权威源（官方法规库 / 法院官网）联网核对现行有效条文
+- **外部依赖**：联网核对《民法典》等现行有效条文；无运行时依赖（SKILL.md 标注为纯提示词技能）
+- **底层模型**：—
+- **输入 → 输出**：文件 → 审查意见
+- **接入方式**：桌面客户端
+- **许可证**：MIT（SKILL.md frontmatter 标注）
+- **Star / 最近更新**：— / —
+- **获取入口**：WorkBuddy 技能市场：搜索「合同审查」（内部名称 contract-check；技能 ID skill_2097781475932180480）
+
+> **风险提示**：SKILL.md 明示仅做合同风险提示，不是法律意见，也不能替代执业律师；法条一律不认记忆、无出处支撑的风险项不得标红；不同模型检索能力差异会影响覆盖度；重大合同请咨询执业律师
+
+<details>
+<summary>信息来源</summary>
+
+本地技能包：C:\Users\苏萌\.workbuddy\skills\contract-check\SKILL.md；元数据：C:\Users\苏萌\.workbuddy\skills\contract-check\_skillhub_meta.json（来源 marketplace，version 1.2.2，skillId skill_2097781475932180480）；技能市场文档：；<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market>
+
+</details>
+
+### 25. 法律研究（legal-research-skill）
+
+- **开发主体**：wiley（SKILL.md frontmatter 标注）
+- **产品 / 平台**：WorkBuddy 技能市场
+- **领域 / 法域**：法律检索 / 中国大陆
+- **能力规模**：六阶段流程、4 份研究参考文档、5 份过程文件（据 SKILL.md）
+- **核心功能**：统一编排问题分析、用户确认卡、法条与案例检索、证据准入、P-F-C 论证、Markdown 起草及 HTML/PDF/DOCX 导出；各阶段设硬停止确认门禁
+- **适用场景**：生成中国法法律研究报告或具有可追溯来源的法律检索成果；需分阶段确认问题分析、案例强度与检索范围
+- **知识 / 数据来源**：法律数据库 MCP（按能力探测结果选用，不设默认清单）；国家标准参考文档按需
+- **外部依赖**：法律数据库 MCP；无候选源或覆盖不足时案例检索会阻断，需用户连接或指定 MCP
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：桌面客户端
+- **许可证**：—
+- **Star / 最近更新**：— / —
+- **获取入口**：WorkBuddy 技能市场：搜索「法律研究」（内部名称 legal-research-skill；技能 ID skill_2103006760370868224）
+
+> **风险提示**：报告需用户逐阶段确认，硬停止会中断流程；无可用法律数据库 MCP 或案例材料不可达时存在检索缺口；PDF 导出受字体与依赖能力检查限制；报告含声明段
+
+<details>
+<summary>信息来源</summary>
+
+本地技能包：C:\Users\苏萌\.workbuddy\skills\legal-research-skill\SKILL.md；元数据：C:\Users\苏萌\.workbuddy\skills\legal-research-skill\_skillhub_meta.json（来源 marketplace，version 6.1.4，skillId skill_2103006760370868224）；技能市场文档：；<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market>
+
+</details>
+
+### 26. 用工文件劳动法合规审查（employment-contract-compliance-review）
+
+- **开发主体**：—
+- **产品 / 平台**：WorkBuddy 技能市场
+- **领域 / 法域**：劳动法 / 中国大陆
+- **能力规模**：六阶段流程；风险按极高/高/中高/中/低五级标注（据 SKILL.md）
+- **核心功能**：六阶段流水线：对齐立场与范围、读取文件导出文本、分项审查、风险分级与结论分流、python-docx 批量改字、校验交付；交付修订后 docx 与修订说明
+- **适用场景**：以用人单位（甲方）立场起草、审核、修改劳动合同、员工手册与专项管理制度；甄别外部法律审查意见并落地到文件
+- **知识 / 数据来源**：—
+- **外部依赖**：python-docx（pip install python-docx）；无其他外部依赖，MCP、API、密钥均非必需
+- **底层模型**：—
+- **输入 → 输出**：文件 → 法律文书
+- **接入方式**：桌面客户端
+- **许可证**：—
+- **Star / 最近更新**：— / —
+- **获取入口**：WorkBuddy 技能市场：搜索「用工文件劳动法合规审查」（内部名称 employment-contract-compliance-review；技能 ID skill_2090718459792777216）
+
+> **风险提示**：立场为甲方，但合同文字合规不等于用工合规，操作与证据层面的风险须另列待办；多份文件引用条款号与效力顺序须一致；未给出的薪资、派驻等具体信息一律留占位，不得臆造
+
+<details>
+<summary>信息来源</summary>
+
+本地技能包：C:\Users\苏萌\.workbuddy\skills\employment-contract-compliance-review\SKILL.md；元数据：C:\Users\苏萌\.workbuddy\skills\employment-contract-compliance-review\_skillhub_meta.json（来源 marketplace，version 1.0.0，skillId skill_2090718459792777216）；技能市场文档：；<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market>
+
+</details>
+
+### 27. 基于「AI工程造价+法律知识（ai-engineering-legal-knowledge）
+
+- **开发主体**：yyymn2tnkn-cell（SKILL.md frontmatter 标注）
+- **产品 / 平台**：WorkBuddy 技能市场
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：知识库 3149 个内容、1394 人订阅；四套分场景 Prompt 模板、四类对标示例（据 SKILL.md）
+- **核心功能**：四步工作流（问题分类→知识库检索→交叉分析→方案输出）；合同风险筛查表、鉴定意见书结构模板等交付件；每条引用标注知识库文件名，同一结论至少两处交叉验证
+- **适用场景**：工程造价司法鉴定、合同风险审查、变更索赔分析、结算纠纷诊断、工期索赔、证据链分析、鉴定意见草拟与质证准备
+- **知识 / 数据来源**：腾讯 IMA「AI工程造价+法律知识库」（1394 人订阅、3149 个内容）
+- **外部依赖**：依赖 ima 知识库检索；知识库不可用时降级为通用法律知识并标注【待核】
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：桌面客户端
+- **许可证**：MIT-0（SKILL.md frontmatter 标注）
+- **Star / 最近更新**：— / —
+- **获取入口**：WorkBuddy 技能市场：搜索「基于「AI工程造价+法律知识」（内部名称 ai-engineering-legal-knowledge；技能 ID skill_2099751492878434304）
+
+> **风险提示**：知识库无命中时只做方向分析并标【待核】；结论需交叉验证；不适用场景与禁止行为见 SKILL.md 第七节
+
+<details>
+<summary>信息来源</summary>
+
+本地技能包：C:\Users\苏萌\.workbuddy\skills\ai-engineering-legal-knowledge\SKILL.md；元数据：C:\Users\苏萌\.workbuddy\skills\ai-engineering-legal-knowledge\_skillhub_meta.json（来源 marketplace，version 2.0.0，skillId skill_2099751492878434304）；技能市场文档：；<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market>
+
+</details>
+
+### 28. 企业常法合规核心方法论（enterprise-compliance-counsel）
+
+- **开发主体**：—
+- **产品 / 平台**：WorkBuddy 技能市场
+- **领域 / 法域**：合规 / 中国大陆
+- **能力规模**：六大事项模板、内部六阶段；入职画像必填 3 项、可选 8 项（据 SKILL.md）
+- **核心功能**：六大事项模板 + 单专家内部六阶段；三级风险清单与整改优先级；制度可落地性、专题咨询口径结论与执业安全红线机检
+- **适用场景**：常年法律顾问律师与企业法务的中国大陆常法事项：法治体检、制度建设、专题咨询、非合同法律文书、法律培训与新法资讯、服务报告与续约
+- **知识 / 数据来源**：核心 SOP 与知识库；按阶段调用已绑定的能力技能
+- **外部依赖**：按阶段调用绑定技能（OCR、要素抽取、尽调、报告与续约沟通等）；阶段 F 运行 check_compliance_guardrails.py 机检
+- **底层模型**：—
+- **输入 → 输出**：文本 → 其他
+- **接入方式**：桌面客户端
+- **许可证**：—
+- **Star / 最近更新**：— / —
+- **获取入口**：WorkBuddy 技能市场：搜索「企业常法合规核心方法论」（内部名称 enterprise-compliance-counsel；技能 ID skill_2084462330700386304）
+
+> **风险提示**：仅限中国大陆中文常法；单份合同审查、诉讼仲裁、刑事、知识产权、数据与个人信息、劳动争议实体条款等须转交其他专家；绝对化措辞与对抗输入一律阻断；报告类首部须含免责声明
+
+<details>
+<summary>信息来源</summary>
+
+本地技能包：C:\Users\苏萌\.workbuddy\skills\enterprise-compliance-counsel\SKILL.md；元数据：C:\Users\苏萌\.workbuddy\skills\enterprise-compliance-counsel\_skillhub_meta.json（来源 marketplace，version 1.0.0，skillId skill_2084462330700386304）；技能市场文档：；<https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market>
+
+</details>
+
+### 29. [Contract Review Pro（专业合同审核 Skill）](https://github.com/CSlawyer1985/contract-review-pro)
+
+- **开发主体**：CSlawyer1985
+- **产品 / 平台**：contract-review-pro（Claude Skill）
+- **领域 / 法域**：非诉业务 / 中国大陆
+- **能力规模**：30 种合同类型、7 大业务领域、7 步工作流、5 类通用门禁 + 16 个专项门禁、15 个风险标签；V4.0 完全自包含
+- **核心功能**：7 步审核工作流 + 5 类通用门禁与 16 个专项门禁；三层方法论（宏观交易结构→中观合同形式→微观条款）；终稿三件套为批注版合同、法律意见书、法律分析，均为 docx；支持 Track Changes 原生修订
+- **适用场景**：中国大陆民商事合同审核，覆盖买卖、租赁、服务、金融、劳动、技术、建设工程等 30 种合同类型
+- **知识 / 数据来源**：自包含合同审核方法论与风险模板，不依赖外部规则文件或知识库路径
+- **外部依赖**：V4.0 起不依赖外部规则文件、知识库路径或工具；批注版生成使用 docx skill / ooxml_lite 双引擎
+- **底层模型**：—
+- **输入 → 输出**：文件 → 法律文书
+- **接入方式**：其他
+- **许可证**：MIT（README 标注；GitHub API 未识别）
+- **Star / 最近更新**：319 / 2026-08-14
+- **项目入口**：<https://github.com/CSlawyer1985/contract-review-pro>
+
+> **风险提示**：README 标注 MIT，GitHub API 未识别许可证；审核意见须由执业律师复核，不构成法律意见；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/CSlawyer1985/contract-review-pro>；项目 README：；<https://raw.githubusercontent.com/CSlawyer1985/contract-review-pro/main/README.md>
+
+</details>
+
+### 30. [China Lawyer Analyst（中国法律分析 Skill）](https://github.com/CSlawyer1985/china-lawyer-analyst)
+
+- **开发主体**：CSlawyer1985
+- **产品 / 平台**：china-lawyer-analyst（Claude Skill，v4.2.0）
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：SQLite 数据库约 228KB；担保制度解释 71 条、合同编通则解释 69 条均 100% 覆盖；v4.2.0
+- **核心功能**：基于成文法方法论与请求权基础分析法；三阶段自动化工作流程（初步分析→法律校验→反思修正）；三级智能路由；司法解释索引精准匹配条文
+- **适用场景**：中国大陆民商事案件分析，案件类型识别、六段式要件清单生成、法律研究与法律校验
+- **知识 / 数据来源**：国家法律法规数据库、最高人民法院官网、裁判文书网、人民法院案例库等 11 个官方数据源（索引）
+- **外部依赖**：本地 SQLite 数据库；未标注外部 MCP 或 API 依赖
+- **底层模型**：—
+- **输入 → 输出**：文本 → 文本答复
+- **接入方式**：其他
+- **许可证**：MIT（README 标注；GitHub API 未识别）
+- **Star / 最近更新**：215 / 2026-02-02
+- **项目入口**：<https://github.com/CSlawyer1985/china-lawyer-analyst>
+
+> **风险提示**：README 标注 MIT，GitHub API 未识别许可证；案例与条文须回查现行有效版本；不构成法律意见，未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/CSlawyer1985/china-lawyer-analyst>；项目 README：；<https://raw.githubusercontent.com/CSlawyer1985/china-lawyer-analyst/main/README.md>
+
+</details>
+
+### 31. [CN Law Hub（中国法条检索 Skill）](https://github.com/ZongziForu/cn-law-hub)
+
+- **开发主体**：ZongziForu
+- **产品 / 平台**：cn-law-hub（Agent Skill + 脚本）
+- **领域 / 法域**：法律检索 / 中国大陆
+- **能力规模**：覆盖 10 个官方法律数据源
+- **核心功能**：直接检索全国人大、国务院、司法部、最高人民法院等 10 个官方来源；支持具体条文检索、跨法规正文搜索、现行有效筛选与官方原文下载；自然语言驱动，也可用 /cn-law-hub 显式调用
+- **适用场景**：需查询、核验、下载或引用中国法律法规、规章、条约与具体法条的场景；支持 Claude Code、Codex、Kimi 等 Agent
+- **知识 / 数据来源**：国家法律法规数据库（flk.npc.gov.cn）、司法部行政法规库（xzfg.moj.gov.cn）等 10 个官方来源
+- **外部依赖**：需联网访问官方数据源；脚本需安装（macOS / Debian / Ubuntu 一键安装）
+- **底层模型**：—
+- **输入 → 输出**：文本 → 检索结果
+- **接入方式**：其他
+- **许可证**：Apache-2.0
+- **Star / 最近更新**：102 / 2026-10-15
+- **项目入口**：<https://github.com/ZongziForu/cn-law-hub>
+
+> **风险提示**：官方站点结构变化可能影响可用性；检索结果须回查原文；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/ZongziForu/cn-law-hub>；项目 README：；<https://raw.githubusercontent.com/ZongziForu/cn-law-hub/main/README.md>
+
+</details>
+
+### 32. [优秀裁判文书 Skill](https://github.com/CSlawyer1985/excellent-judgment-doc-skill)
+
+- **开发主体**：CSlawyer1985
+- **产品 / 平台**：excellent-judgment-doc-skill（Claude Skill，v1.1.0）
+- **领域 / 法域**：司法裁判 / 中国大陆
+- **能力规模**：v1.1.0；收录案例时间跨度 2018—2021 年
+- **核心功能**：六项功能：裁判文书生成指引、文书质量评判、裁判思维体系学习、裁判方法论掌握、庭审实务操作、说理技巧提升
+- **适用场景**：裁判文书写作指引、文书质量评判、裁判思维与方法论学习；仅限学习方法论，不作案例检索或法律依据查询
+- **知识 / 数据来源**：基于最高人民法院权威文献整理的裁判思维与方法论体系
+- **外部依赖**：未标注外部 MCP 或 API 依赖
+- **底层模型**：—
+- **输入 → 输出**：文本 → 文本答复
+- **接入方式**：其他
+- **许可证**：MIT（README 标注；GitHub API 未识别）
+- **Star / 最近更新**：43 / 2026-02-08
+- **项目入口**：<https://github.com/CSlawyer1985/excellent-judgment-doc-skill>
+
+> **风险提示**：README 明确警示：不得作为案例检索工具、法律依据查询工具或司法裁判参考；案例跨度 2018—2021 年，可能引用已失效法规或已被后续司法解释取代，使用时须独立核对现行有效条文；README 标注 MIT，GitHub API 未识别；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/CSlawyer1985/excellent-judgment-doc-skill>；项目 README：；<https://raw.githubusercontent.com/CSlawyer1985/excellent-judgment-doc-skill/main/README.md>
+
+</details>
+
+### 33. [Legal SkillHub（法律 Skill 聚合站）](https://github.com/CSlawyer1985/legal-skillhub)
+
+- **开发主体**：CSlawyer1985
+- **产品 / 平台**：legal-skillhub（目录站 + 部署入口）
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：2303 个法律 Agent Skill、8 维标签体系、10 段详情页信息架构、七讲课程
+- **核心功能**：收录法律 Agent Skill 目录与说明书；每项详情页含一句话用途、工作逻辑、输入输出、适用与不适用场景、风险等级；学习中心提供七讲课程；支持 curl、git sparse-checkout、AI 代装三种安装方式
+- **适用场景**：法律人检索、学习与部署法律 Agent Skill；按法域、领域、任务、角色、语言、授权、类型、自动化等级筛选
+- **知识 / 数据来源**：公开数据与获授权本地材料整理的 Skill 目录
+- **外部依赖**：各 Skill 依赖不同，站点自身为静态目录与部署入口
+- **底层模型**：—
+- **输入 → 输出**：文本 → 检索结果
+- **接入方式**：其他
+- **许可证**：见各 Skill 单独许可（README 标注）
+- **Star / 最近更新**：42 / 2026-09-23
+- **项目入口**：<https://github.com/CSlawyer1985/legal-skillhub>
+
+> **风险提示**：聚合站自身许可标注为“见各 Skill 单独许可”，各技能授权条件不一，商用前须逐项核对；仅作目录与学习用途，未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/CSlawyer1985/legal-skillhub>；项目 README：；<https://raw.githubusercontent.com/CSlawyer1985/legal-skillhub/main/README.md>
+
+</details>
+
+### 34. [中国民商事诉讼工具箱（cn-litigation-toolkit）](https://github.com/Youchu-lawhub/cn-litigation-toolkit)
+
+- **开发主体**：Youchu-lawhub
+- **产品 / 平台**：cn-litigation-toolkit（MCP 兼容 Agent 套件）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **能力规模**：23 项技能；主诉与被诉双视角；输出侧质控围栏
+- **核心功能**：基于请求权基础方法与法庭报告技术，覆盖案件分析、文档解析、法律核验、主诉诉状、被诉答辩状、证据装册、质证意见、法律研究报告、诉讼可视化、财产线索调查；输出前设质控闸门；首次使用需跑冷启动访谈配置实践画像
+- **适用场景**：执业律师与公司法务的民商事诉讼全流程，覆盖主诉与被诉双视角；适用于 Cursor、Claude Code、Gemini CLI、OpenCode 等 MCP 运行时
+- **知识 / 数据来源**：诉讼知识库（后端可选）；法律核验检索后端
+- **外部依赖**：MCP 依赖为可选增强，平台无关、支持多供应商灾备；依赖支持 MCP 协议的 Agent 运行时
+- **底层模型**：—
+- **输入 → 输出**：文件 → 法律文书
+- **接入方式**：其他
+- **许可证**：CC BY-NC-ND 4.0（README；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：35 / 2026-07-11
+- **项目入口**：<https://github.com/Youchu-lawhub/cn-litigation-toolkit>
+
+> **风险提示**：README 标注 CC BY-NC-ND 4.0，GitHub API 显示 NOASSERTION；跳过冷启动仍可用但无个性化推荐；法律核验依赖检索后端；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/cn-litigation-toolkit>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/cn-litigation-toolkit/main/README.md>
+
+</details>
+
+### 35. [类案办案要件指南智能辅助系统（case-type-guide）](https://github.com/CSlawyer1985/case-type-guide)
+
+- **开发主体**：CSlawyer1985
+- **产品 / 平台**：case-type-guide（本地智能辅助工具）
+- **领域 / 法域**：司法裁判 / 中国大陆
+- **能力规模**：SQLite 数据库约 2025 条记录；45 类案件覆盖
+- **核心功能**：基于《上海法院类案办案要件指南》（全 8 册）开发；案件类型智能识别、六段式审判框架、双向视角分析、智能问答、要件清单生成；支持 PDF/Word/图片材料解析与语义相似度兜底匹配
+- **适用场景**：律师、法官与法律从业者的案件办理全流程指引，覆盖民间借贷、买卖、股权转让、建设工程、劳动争议等 45 类案件
+- **知识 / 数据来源**：《上海法院类案办案要件指南》全 8 册及配套结构化知识图谱
+- **外部依赖**：SQLite 本地数据库；安装需克隆仓库、安装依赖并初始化数据库（已含预生成库）
+- **底层模型**：—
+- **输入 → 输出**：混合 → 文本答复
+- **接入方式**：其他
+- **许可证**：MIT（README 标注；GitHub API 未识别）
+- **Star / 最近更新**：21 / 2026-01-24
+- **项目入口**：<https://github.com/CSlawyer1985/case-type-guide>
+
+> **风险提示**：以《上海法院类案办案要件指南》为据，地域适用范围须自行判断；法律法规实时更新机制的实际效果未核验；README 标注 MIT，GitHub API 未识别；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/CSlawyer1985/case-type-guide>；项目 README：；<https://raw.githubusercontent.com/CSlawyer1985/case-type-guide/main/README.md>
+
+</details>
+
+### 36. [爽律 Skill（律师专业工作流系统）](https://github.com/zj-ai-lab/shuanglv-legal-skills)
+
+- **开发主体**：蔡诗爽律师发起 / zj-ai-lab
+- **产品 / 平台**：shuanglv-legal-skills（Agent Skills 工作流系统，v0.51）
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：多模块工作流系统；v0.51 全模块操作手册
+- **核心功能**：按律师工作逻辑处理事实、证据、法律、策略与文书；按任务选择最小必要能力集合；以事实状态、来源定位和正式交付检查支撑复核与回查；支持显式调用“爽律skill / ShuangLaw”
+- **适用场景**：中国律师实务的事实与证据分析、法律研究与推理、策略比较、文书工作、质量控制与对抗性审查
+- **知识 / 数据来源**：不自带法律数据库，法律研究与来源核验依赖宿主可用工具
+- **外部依赖**：不自带法律数据库、OCR、Office、PDF 或项目管理系统，相关能力由宿主提供
+- **底层模型**：—
+- **输入 → 输出**：混合 → 法律文书
+- **接入方式**：其他
+- **许可证**：文本 CC BY-SA 4.0 / 代码 Apache-2.0（README；GitHub API 未识别）
+- **Star / 最近更新**：13 / 2026-08-20
+- **项目入口**：<https://github.com/zj-ai-lab/shuanglv-legal-skills>
+
+> **风险提示**：README 明示敏感案件与材料应先脱敏、外发材料需授权；不代替律师专业判断，输出不当然构成正式法律意见；重要法律依据须核验当前有效性；文本 CC BY-SA 4.0 / 代码 Apache-2.0，GitHub API 未识别；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/zj-ai-lab/shuanglv-legal-skills>；项目 README：；<https://raw.githubusercontent.com/zj-ai-lab/shuanglv-legal-skills/main/README.md>
+
+</details>
+
+### 37. [Legal Agent Skills（合同审查与法律研究 Skill 包）](https://github.com/code-lawyer/Legal-Agent-Skills)
+
+- **开发主体**：code-lawyer
+- **产品 / 平台**：Legal-Agent-Skills（文件系统类 Agent Skill）
+- **领域 / 法域**：非诉业务 / 其他
+- **能力规模**：3 个 Skill；三轴正交来源标签体系；法域中立可插拔规则包（中国法 / 美国法）
+- **核心功能**：三个边界互斥并互相路由的 Skill：contract-review、legal-research、document-fill；渐进式披露（SKILL.md 常驻底线，正文在 references/ 与 rules/ 中按需读取）；每条法律命题挂且仅挂一个来源标签；真实 Word 修订痕迹
+- **适用场景**：文件系统类 AI Agent（Claude Code、Codex、Cursor、Cline、Copilot CLI、Gemini CLI 等）的合同审查、法律论证与类案检索、案卷文书填充
+- **知识 / 数据来源**：不写死具体 MCP 名称，运行时实际发探测调用；规则包按合同法律选择条款判定加载
+- **外部依赖**：contract-review 的 MCP 法规核验为可选加速器；legal-research 将 MCP 作为硬前置，未接则暂停正式产出（除用户显式 opt-in 的水印降级草稿）
+- **底层模型**：—
+- **输入 → 输出**：文件 → 审查意见
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：7 / 2026-08-22
+- **项目入口**：<https://github.com/code-lawyer/Legal-Agent-Skills>
+
+> **风险提示**：交付单元为整个 Skill 文件夹而非单个 SKILL.md；明确不做合同起草、企业核验、尽调合规、续约提醒与流程图；legal-research 依赖可靠法律库 MCP；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/code-lawyer/Legal-Agent-Skills>；项目 README：；<https://raw.githubusercontent.com/code-lawyer/Legal-Agent-Skills/main/README.md>
+
+</details>
+
+### 38. [China M&A Legal Skills（中国并购法律 Skill）](https://github.com/12754271-maker/merger-acquisition-skill)
+
+- **开发主体**：12754271-maker
+- **产品 / 平台**：merger-acquisition-skill（QClaw Skill）
+- **领域 / 法域**：非诉业务 / 中国大陆
+- **能力规模**：以 skills/ma 下的总控与专项模块构成
+- **核心功能**：并购法律工作总控路由与质量门调度，下接尽职调查、交易文件等模块；安装后需编辑 practice-profile.md 填写身份信息
+- **适用场景**：中国并购法律实务：尽职调查、方案设计、交易文件、交割与整合
+- **知识 / 数据来源**：references 中的模板与输出头模板
+- **外部依赖**：复制到 QClaw skills 目录后使用；未标注外部 MCP 或 API 依赖
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：2 / 2026-07-14
+- **项目入口**：<https://github.com/12754271-maker/merger-acquisition-skill>
+
+> **风险提示**：需按实际身份修改 practice-profile.md；README 含免责声明；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/12754271-maker/merger-acquisition-skill>；项目 README：；<https://raw.githubusercontent.com/12754271-maker/merger-acquisition-skill/main/README.md>
 
 </details>
 
