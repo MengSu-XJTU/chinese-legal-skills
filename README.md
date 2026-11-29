@@ -1,14 +1,14 @@
 # 中国法律 Skill 调研清单
 
-> 面向中国法律实务的 AI Skill / Agent Skills 公开项目清单。共收录 **38** 个项目，信息依据项目仓库、SkillHub 项目页、公开推荐内容及本地技能包整理，登记日期 2026-11-26 至 2026-11-29。
+> 面向中国法律实务的 AI Skill / Agent Skills 公开项目清单。共收录 **39** 个项目，信息依据项目仓库、SkillHub 项目页、公开推荐内容及本地技能包整理，登记日期 2026-11-26 至 2026-11-29。
 >
 > 本清单仅作调研索引，不构成法律意见；各项目输出均需由执业人员复核。
 
 ## 概览
 
-- 收录项目：**38** 个
-- 来源分布：github检索 22 个、小红书 10 个、WorkBuddy技能商店 6 个
-- 领域分布：其他 14 个、非诉业务 6 个、民商事 5 个、诉讼仲裁 3 个、法律检索 3 个、劳动法 2 个、合规 2 个、司法裁判 2 个、知识产权 1 个
+- 收录项目：**39** 个
+- 来源分布：github检索 23 个、小红书 10 个、WorkBuddy技能商店 6 个
+- 领域分布：其他 15 个、非诉业务 6 个、民商事 5 个、诉讼仲裁 3 个、法律检索 3 个、劳动法 2 个、合规 2 个、司法裁判 2 个、知识产权 1 个
 
 ## 快速索引
 
@@ -52,6 +52,7 @@
 | 36 | [爽律 Skill（律师专业工作流系统）](https://github.com/zj-ai-lab/shuanglv-legal-skills) | 其他 | 中国大陆 | github检索 | 13 | 2026-08-20 | 文本 CC BY-SA 4.0 / 代码 Apache-2.0（README；GitHub API 未识别） |
 | 37 | [Legal Agent Skills（合同审查与法律研究 Skill 包）](https://github.com/code-lawyer/Legal-Agent-Skills) | 非诉业务 | 其他 | github检索 | 7 | 2026-08-22 | MIT |
 | 38 | [China M&A Legal Skills（中国并购法律 Skill）](https://github.com/12754271-maker/merger-acquisition-skill) | 非诉业务 | 中国大陆 | github检索 | 2 | 2026-07-14 | MIT |
+| 39 | [Legal AI Skills（法律 AI 技能集）](https://github.com/NEU-ZHA/legal-ai-skills) | 其他 | 中国大陆 | github检索 | 72 | 2026-11-25 | MIT（GitHub API 识别；随附《法学引注手册》保留自身版权，见 NOTICE.md） |
 
 ## 项目详情
 
@@ -1040,6 +1041,32 @@ GitHub API：；<https://api.github.com/repos/code-lawyer/Legal-Agent-Skills>；
 <summary>信息来源</summary>
 
 GitHub API：；<https://api.github.com/repos/12754271-maker/merger-acquisition-skill>；项目 README：；<https://raw.githubusercontent.com/12754271-maker/merger-acquisition-skill/main/README.md>
+
+</details>
+
+### 39. [Legal AI Skills（法律 AI 技能集）](https://github.com/NEU-ZHA/legal-ai-skills)
+
+- **开发主体**：NEU-ZHA（个人开发者）
+- **产品 / 平台**：legal-ai-skills（遵循 SKILL.md 规范的 Agent Skill 技能集）
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：README 列示约 30 个技能（北大法宝工作流 19 项 + 法律写作与引注 7 项 + DOCX 辅助 3 项）；含 150 条引注规则索引
+- **核心功能**：三类技能：①北大法宝 MCP 与法律检索（成本感知总路由、法规/法条/案例检索、法条引用核验、可追溯链接、 grounded 答复、类案报告、合同初筛、案号识别等）；②法律写作与引注（事实核查、引注诊断补全与格式化、脚注写入、法学作业排版、TOA 点号对齐、证据目录生成、案例展示表）；③DOCX 辅助（保格式编辑、中文文档处理、内容抽取）。随附《法学引注手册（第二版，2025）》PDF 与 150 条规则索引
+- **适用场景**：法学生与法律研究者；法律检索回源、法学引注核验与格式化、Word/DOCX 文书处理、法律写作事实核查；面向 Codex / Claude Code / WorkBuddy 等本地 Agent 运行时
+- **知识 / 数据来源**：随附《法学引注手册（第二版，2025）》PDF 及 150 条规则索引；北大法宝 MCP 检索结果（需用户提供 token）；用户提供的草稿、PDF、网页与数据库截图
+- **外部依赖**：北大法宝 MCP（用户本地提供 token，默认安装全部 10 项服务；普通检索约 25 积分，语义/溯源/超链等约 125 积分）；部分 DOCX 技能依赖 Node.js 与 @usejunior/safe-docx，高级操作可能依赖 LibreOffice / pandoc / Poppler / docx-js
+- **底层模型**：未绑定特定模型；遵循 SKILL.md 技能目录规范，可在 Codex / Claude Code / WorkBuddy 等本地 Agent 运行时使用
+- **输入 → 输出**：混合 → 其他
+- **接入方式**：其他
+- **许可证**：MIT（GitHub API 识别；随附《法学引注手册》保留自身版权，见 NOTICE.md）
+- **Star / 最近更新**：72 / 2026-11-25
+- **项目入口**：<https://github.com/NEU-ZHA/legal-ai-skills>
+
+> **风险提示**：北大法宝相关工作流为社区/个人依据公开资料与个人经验整理，非北大法宝官方产品说明，服务名称、开关状态与积分价格以用户当时 MCP 控制台为准；引注缺项一律用 [待补: ...] 占位，不猜测硬补；技能为辅助工具，不构成法律意见，不替代律师/教师/权威数据库复核；公开版不得包含真实 token 与个人信息、案件/证据材料；随附《法学引注手册》保留自身版权（见 NOTICE.md）；GitHub API 识别仓库许可证为 MIT，手册版权独立；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/NEU-ZHA/legal-ai-skills>；项目 README：；<https://raw.githubusercontent.com/NEU-ZHA/legal-ai-skills/main/README.md>
 
 </details>
 
