@@ -1,14 +1,14 @@
 # 中国法律 Skill 调研清单
 
-> 面向中国法律实务的 AI Skill / Agent Skills 公开项目清单。共收录 **39** 个项目，信息依据项目仓库、SkillHub 项目页、公开推荐内容及本地技能包整理，登记日期 2026-11-26 至 2026-11-29。
+> 面向中国法律实务的 AI Skill / Agent Skills 公开项目清单。共收录 **51** 个项目，信息依据项目仓库、SkillHub 项目页、公开推荐内容及本地技能包整理，登记日期 2026-11-26 至 2026-12-02。
 >
 > 本清单仅作调研索引，不构成法律意见；各项目输出均需由执业人员复核。
 
 ## 概览
 
-- 收录项目：**39** 个
-- 来源分布：github检索 23 个、小红书 10 个、WorkBuddy技能商店 6 个
-- 领域分布：其他 15 个、非诉业务 6 个、民商事 5 个、诉讼仲裁 3 个、法律检索 3 个、劳动法 2 个、合规 2 个、司法裁判 2 个、知识产权 1 个
+- 收录项目：**51** 个
+- 来源分布：github检索 23 个、https://legalaiskill.com/推荐 12 个、小红书 10 个、WorkBuddy技能商店 6 个
+- 领域分布：其他 18 个、非诉业务 7 个、民商事 6 个、诉讼仲裁 5 个、劳动法 3 个、法律检索 3 个、合规 3 个、司法裁判 2 个、知识产权 1 个、涉外法律 1 个、行政 1 个、刑事 1 个
 
 ## 快速索引
 
@@ -53,6 +53,18 @@
 | 37 | [Legal Agent Skills（合同审查与法律研究 Skill 包）](https://github.com/code-lawyer/Legal-Agent-Skills) | 非诉业务 | 其他 | github检索 | 7 | 2026-08-22 | MIT |
 | 38 | [China M&A Legal Skills（中国并购法律 Skill）](https://github.com/12754271-maker/merger-acquisition-skill) | 非诉业务 | 中国大陆 | github检索 | 2 | 2026-07-14 | MIT |
 | 39 | [Legal AI Skills（法律 AI 技能集）](https://github.com/NEU-ZHA/legal-ai-skills) | 其他 | 中国大陆 | github检索 | 72 | 2026-11-25 | MIT（GitHub API 识别；随附《法学引注手册》保留自身版权，见 NOTICE.md） |
+| 40 | [Legal Scholarship Skills（法律学术写作 Skills）](https://github.com/kennethkhoocy/legal-scholarship-skills) | 其他 | 其他 | https://legalaiskill.com/推荐 | 4 | 2026-09-04 | MIT |
+| 41 | [Chinese Legal Codex Skills（中国法律 Codex Skills）](https://github.com/yiw62455-bit/cn-legal-codex-claude-skills) | 诉讼仲裁 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-06-11 | MIT |
+| 42 | [CRE Agent Skills（商业地产 AI Agent Skills）](https://github.com/ahacker-1/cre-agent-skills) | 非诉业务 | 其他 | https://legalaiskill.com/推荐 | 149 | 2026-09-02 | Apache-2.0 |
+| 43 | [AI Legal Assistant（AI 法律助手 Skill）](https://github.com/zubair-trabzada/ai-legal-claude) | 其他 | 其他 | https://legalaiskill.com/推荐 | 1,873 | 2026-03-27 | — |
+| 44 | [新诉讼可视化（New Litigation Visualization）](https://github.com/MiaoQichuan/new-litigation-visualization) | 诉讼仲裁 | 中国大陆 | https://legalaiskill.com/推荐 | 182 | 2026-11-10 | AGPL-3.0（v3.0.0 起；v2.5.0 及以前为 MIT） |
+| 45 | [APP 个人信息保护合规审查 Skill](https://github.com/Youchu-lawhub/app-compliance-review) | 合规 | 中国大陆 | https://legalaiskill.com/推荐 | 5 | 2026-07-06 | CC BY-NC-ND 4.0 + 附加条款（README；GitHub API 显示 NOASSERTION） |
+| 46 | [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite) | 涉外法律 | 其他 | https://legalaiskill.com/推荐 | 0 | 2026-11-29 | CC BY-NC 4.0 + 补充授权（非 OSI 开源；README；GitHub API 显示 NOASSERTION） |
+| 47 | [行政法鉴定式案例研习 Skill（gutachten-admin-case）](https://github.com/Youchu-lawhub/gutachten-admin-case) | 行政 | 中国大陆 | https://legalaiskill.com/推荐 | 7 | 2026-07-03 | CC BY-NC-ND 4.0 + 附加条款（README；GitHub API 显示 NOASSERTION） |
+| 48 | [民法典请求权基础鉴定式案例研习 Skill（gutachten-civil-case）](https://github.com/Youchu-lawhub/gutachten-civil-case) | 民商事 | 中国大陆 | https://legalaiskill.com/推荐 | 91 | 2026-08-01 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
+| 49 | [鉴定式刑法案例研习超级工作流（gutachten-criminal-case）](https://github.com/Youchu-lawhub/gutachten-criminal-case) | 刑事 | 中国大陆 | https://legalaiskill.com/推荐 | 20 | 2026-06-15 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
+| 50 | [鉴定式劳动法案例分析工作流（gutachten-labor-case）](https://github.com/Youchu-lawhub/gutachten-labor-case) | 劳动法 | 中国大陆 | https://legalaiskill.com/推荐 | 3 | 2026-10-11 | CC BY-NC-ND 4.0 + 附加条款（README；GitHub API 显示 NOASSERTION） |
+| 51 | [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop) | 其他 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-12-01 | Apache-2.0（README；GitHub API 显示 NOASSERTION） |
 
 ## 项目详情
 
@@ -1067,6 +1079,318 @@ GitHub API：；<https://api.github.com/repos/12754271-maker/merger-acquisition-
 <summary>信息来源</summary>
 
 GitHub API：；<https://api.github.com/repos/NEU-ZHA/legal-ai-skills>；项目 README：；<https://raw.githubusercontent.com/NEU-ZHA/legal-ai-skills/main/README.md>
+
+</details>
+
+### 40. [Legal Scholarship Skills（法律学术写作 Skills）](https://github.com/kennethkhoocy/legal-scholarship-skills)
+
+- **开发主体**：kennethkhoocy（个人开发者）
+- **产品 / 平台**：legal-scholarship-skills（Claude Code / Codex Skill）
+- **领域 / 法域**：其他 / 其他
+- **能力规模**：7 个自包含 Skill（无跨 Skill 依赖）；另有 lit-review-orchestrator、applied-micro-skills 两个配套仓库与 Windows 独立引注重排工具
+- **核心功能**：旗舰 cite-placement 仅从用户预筛选并设置好格式的文献表放置引注，经 OpenAlex / CrossRef 核验（可选 Google Scholar 交叉核验），不生成来源；改写时判例与立法引注逐字保留；另含 writing-article-plans、word-docx（批注/修订/回复审稿）、latex-to-word、pdf（脚注感知抽取）、download-gated-pdfs、markdown-to-pdf
+- **适用场景**：法学学术写作：已筛选参考文献的引注放置与规范化、法学期刊论文规划、Word/LaTeX 稿件往返、PDF 交付；面向英美法学术出版（美国 law review / 英国期刊 / McGill 风格）
+- **知识 / 数据来源**：用户预筛选文献表；OpenAlex、CrossRef 书目核验（可选 Google Scholar）
+- **外部依赖**：需联网访问 OpenAlex / CrossRef；LaTeX（pdflatex/xelatex、bibtex/biber）、pandoc、LibreOffice、Chrome、可选本地 GPU OCR 模型；Google Scholar 交叉核验需 API key
+- **底层模型**：—
+- **输入 → 输出**：混合 → 其他
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：4 / 2026-09-04
+- **项目入口**：<https://github.com/kennethkhoocy/legal-scholarship-skills>
+
+> **风险提示**：面向英美法引注体系（Bluebook 21、OSCOLA 4、Chicago notes 17、APA 7、McGill 9），README 未声明支持中国法或中文引注规范；机器生成正文须按期刊 AI 披露政策处理；引注验证为可选步骤，未确认条目会标记；独立 exe 未签名触发 SmartScreen 警告；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/kennethkhoocy/legal-scholarship-skills>；项目 README：；<https://raw.githubusercontent.com/kennethkhoocy/legal-scholarship-skills/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 41. [Chinese Legal Codex Skills（中国法律 Codex Skills）](https://github.com/yiw62455-bit/cn-legal-codex-claude-skills)
+
+- **开发主体**：yiw62455-bit（个人开发者）
+- **产品 / 平台**：cn-legal-codex-claude-skills（Codex Skill）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **能力规模**：2 个 Skill；另提供 .skill 分发包
+- **核心功能**：两个 Skill 配套使用：cn-legal-doc-drafting-review 负责事实、请求、证据、程序、结构与风险的上层文书工作流（不替代法律检索）；cn-legal-citation-check 为引用闸门，凡输出具体法条条号、司法解释条文、案例编号均须当次核验、不凭记忆写
+- **适用场景**：中国律师实务：起诉状/答辩状/上诉状/执行申请等文书中的法条核验与文书起草审查；法律意见书、律师函条号核对；高风险修法领域的版本与效力状态检查
+- **知识 / 数据来源**：未标注内置法规库；法条核验须经实时检索渠道
+- **外部依赖**：README 未标注具体外部 MCP 或 API；两个 Skill 建议同时安装，核验依赖可用的检索渠道
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-06-11
+- **项目入口**：<https://github.com/yiw62455-bit/cn-legal-codex-claude-skills>
+
+> **风险提示**：README 明示不构成法律意见、不替代律师基于完整事实与程序的专业判断；法律法规与裁判规则变化，条号/版本/施行日期/效力状态须实时核验；不得向不可信环境输入客户隐私与案卷材料；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/yiw62455-bit/cn-legal-codex-claude-skills>；项目 README：；<https://raw.githubusercontent.com/yiw62455-bit/cn-legal-codex-claude-skills/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 42. [CRE Agent Skills（商业地产 AI Agent Skills）](https://github.com/ahacker-1/cre-agent-skills)
+
+- **开发主体**：ahacker-1（个人开发者）
+- **产品 / 平台**：cre-agent-skills（独立 Prompt 文件，v1.6.0）
+- **领域 / 法域**：非诉业务 / 其他
+- **能力规模**：90 个 Skill、35 个知识库、14 个插件（README 标注 v1.6.0）
+- **核心功能**：90 个独立 .md Skill、35 个知识库、14 个 Claude Code 插件，无编排器依赖；覆盖多户型、工业、经纪、资产管理、办公、资本市场、零售、贷方信用、开发建设九类包；法律与交割为其中一个工作流方向，非专门法律 Skill 集
+- **适用场景**：商业地产（CRE）业务场景，含法律与交割工作流；面向承销、尽调、融资、经纪、资产管理等从业者；为美国市场导向（U.S.-focused）
+- **知识 / 数据来源**：35 个内置知识库，标注每项基准均有引用来源
+- **外部依赖**：无 API key、无安装、无依赖；每个 .md 文件独立可用；需 Claude Code / ChatGPT / Cursor 等宿主环境
+- **底层模型**：—
+- **输入 → 输出**：混合 → 其他
+- **接入方式**：其他
+- **许可证**：Apache-2.0
+- **Star / 最近更新**：149 / 2026-09-02
+- **项目入口**：<https://github.com/ahacker-1/cre-agent-skills>
+
+> **风险提示**：美国商业地产导向，法律仅为工作流之一，非中国法工具；README 明示仅教育与信息用途，不构成财务、法律、投资、税务建议，不替代持牌律师、CPA、经纪人与财务顾问；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/ahacker-1/cre-agent-skills>；项目 README：；<https://raw.githubusercontent.com/ahacker-1/cre-agent-skills/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 43. [AI Legal Assistant（AI 法律助手 Skill）](https://github.com/zubair-trabzada/ai-legal-claude)
+
+- **开发主体**：zubair-trabzada（个人开发者）
+- **产品 / 平台**：ai-legal-claude（Claude Code Skill 包）
+- **领域 / 法域**：其他 / 其他
+- **能力规模**：14 个 Skill、5 个并行 Agent、PDF 生成脚本
+- **核心功能**：14 个 Skill 与 5 个并行 Agent：合同审查、风险分析、NDA 生成、合规审计、谈判策略与 PDF 报告生成；提供一键安装脚本与卸载脚本
+- **适用场景**：合同审查与法律文书生成：风险标记、NDA 生成、合规审计、谈判策略、客户就绪 PDF 报告；README 未明示适用法域
+- **知识 / 数据来源**：README 未标注具体法规库或知识库；含示例合同与模板目录
+- **外部依赖**：通过 install.sh 一键安装；README 未披露外部 MCP 或 API 依赖
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：—
+- **Star / 最近更新**：1,873 / 2026-03-27
+- **项目入口**：<https://github.com/zubair-trabzada/ai-legal-claude>
+
+> **风险提示**：README 明示仅教育与信息用途，不构成法律意见、不替代持牌律师，签署前须律师复核；适用法域未明示；仓库含商业课程推广内容；GitHub API 未识别许可证（license 字段为 null）；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/zubair-trabzada/ai-legal-claude>；项目 README：；<https://raw.githubusercontent.com/zubair-trabzada/ai-legal-claude/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 44. [新诉讼可视化（New Litigation Visualization）](https://github.com/MiaoQichuan/new-litigation-visualization)
+
+- **开发主体**：缪奇川（律师，MiaoQichuan）
+- **产品 / 平台**：new-litigation-visualization（Claude Code / DeepSeek Harness Skill 集，v3.1.0）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **能力规模**：8 个模块（V1–V8），v3.1.0；共享几何内核置于 V1，其余模块引用
+- **核心功能**：八个模块：V1 诉讼可视化重画、V2 时间轴大师、V3 法律关系图大师、V4 大事记表大师、V5 庭审对抗图大师、V6 法律图表大师、V7 法律课件大师、V8 案件看板大师；照录原文、每项可追溯、几何由确定性脚本计算、全程不联网；各模块可单独安装
+- **适用场景**：诉讼律师的诉讼可视化：把判决书、起诉状、合同、转账记录、聊天记录等案件材料做成可直接入卷的图、表与看板
+- **知识 / 数据来源**：案件材料本身；V1 内置几何、字体、换行、导出共享内核（单模块分发时随包附 SHA-256 记录）
+- **外部依赖**：Python 3.9+；导出 PPTX / 光栅化等可选依赖 Pillow、LibreOffice；明确不联网；支持 Claude Code 与 DeepSeek Harness 插件
+- **底层模型**：—
+- **输入 → 输出**：文件 → 其他
+- **接入方式**：其他
+- **许可证**：AGPL-3.0（v3.0.0 起；v2.5.0 及以前为 MIT）
+- **Star / 最近更新**：182 / 2026-11-10
+- **项目入口**：<https://github.com/MiaoQichuan/new-litigation-visualization>
+
+> **风险提示**：只呈现材料中已写明的事实、各方说法不一则并列、不替用户择一、不下结论；AGPL-3.0 要求分发修改版或经网络提供服务时公开源码；结构校验通过不等于逐页版式已目检；案件看板页面结构参照 Anthropic Legal Artifacts；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/MiaoQichuan/new-litigation-visualization>；项目 README：；<https://raw.githubusercontent.com/MiaoQichuan/new-litigation-visualization/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 45. [APP 个人信息保护合规审查 Skill](https://github.com/Youchu-lawhub/app-compliance-review)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：app-compliance-review（Skill 包）
+- **领域 / 法域**：合规 / 中国大陆
+- **能力规模**：11 大合规模块、53 检查项、72 个法规锚点、24 部法规依据（法律 4、部门规章 8、国家标准 6、团体标准 2 类、其他 4）
+- **核心功能**：两阶段审查：先由文本取证与技术取证查明合规事实，再核验声明与事实一致性；11 大模块 53 检查项；APK 静态分析解包提取权限、识别第三方 SDK、提取内嵌隐私政策并与文本声明交叉比对；合规报告与整改清单模板闭环
+- **适用场景**：公司法务、数据合规律师与合规顾问对中国移动应用开展个人信息保护合规评审，直接面向业务部门交付合规报告与整改清单
+- **知识 / 数据来源**：references 中 24 部法规依据库与 72 个条文锚定表；每项运行经 MCP 后端实时核验现行有效性
+- **外部依赖**：法规核验 MCP 后端可插拔，首选华宇元典（需 API Key），备选其他已连接法律检索 MCP；APK 分析可选 androguard；scripts 仅用标准库
+- **底层模型**：—
+- **输入 → 输出**：混合 → 审查意见
+- **接入方式**：其他
+- **许可证**：CC BY-NC-ND 4.0 + 附加条款（README；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：5 / 2026-07-06
+- **项目入口**：<https://github.com/Youchu-lawhub/app-compliance-review>
+
+> **风险提示**：技术取证仅反映声明了什么、内嵌了什么、疑似接入了什么，不等同运行时实际调用；法规有效性依赖外部 MCP 实时核验；CC BY-NC-ND 4.0 + 附加条款（禁 AI 训练、禁上架收费平台、企业与行政机关使用视为商用），GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/app-compliance-review>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/app-compliance-review/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 46. [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：commercial-arbitration-suite（15 子技能套件）
+- **领域 / 法域**：涉外法律 / 其他
+- **能力规模**：15 个子技能；含 suite.yaml、agents、skills、references、scripts 目录
+- **核心功能**：15 个子技能覆盖条款诊断、案件构建、仲裁程序与跨境执行；配套 Word 渲染、中文审阅说明与交付前质量闸门；运行时数据缓存机构规则全文与来源凭证，缓存不随技能包分发
+- **适用场景**：出海企业法务与涉外律师的仲裁文书起草与程序陪伴；覆盖仲裁条款诊断、案件构建、仲裁程序与跨境执行（HKIAC / ICC / SIAC 等机构）
+- **知识 / 数据来源**：data/official 机构规则全文与 data/_provenance 来源凭证，运行时抓取后跨案件只读复用
+- **外部依赖**：Python 3.9+、PyYAML；可选 xmllint（OOXML 校验）、python-docx；规则全文抓取需联网，只读安装需设置 RULESUITE_DATA_DIR 指向可写目录
+- **底层模型**：—
+- **输入 → 输出**：混合 → 法律文书
+- **接入方式**：其他
+- **许可证**：CC BY-NC 4.0 + 补充授权（非 OSI 开源；README；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：0 / 2026-11-29
+- **项目入口**：<https://github.com/Youchu-lawhub/commercial-arbitration-suite>
+
+> **风险提示**：提供法律信息、流程与工具，不构成具体案件执业法律意见，不建立律师—委托人关系；机构规则与法源结论须回官方一手文本按案件适用版本逐条核验；单有文件与哈希不等于官方真实性已确认；CC BY-NC 4.0 + 补充授权（非 OSI 开源，对外商业化另需书面许可），GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/commercial-arbitration-suite>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/commercial-arbitration-suite/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 47. [行政法鉴定式案例研习 Skill（gutachten-admin-case）](https://github.com/Youchu-lawhub/gutachten-admin-case)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：gutachten-admin-case（Skill 包，v1.0.0）
+- **领域 / 法域**：行政 / 中国大陆
+- **能力规模**：单一 Skill 包；含 methodology、workflow、suit-types、format、examples 目录
+- **核心功能**：内置行政行为合法性审查引擎与比例原则、裁量审查等工具包；含方法论、工作流、格式模板与样板报告目录
+- **适用场景**：提交行政诉讼案例后按鉴定式方法输出学术品位案例分析报告；亦可用于律师、法务与行政机关实务场景
+- **知识 / 数据来源**：内置方法论与格式模板；README 未标注外部法规库
+- **外部依赖**：README 未标注外部 MCP 或 API 依赖
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：CC BY-NC-ND 4.0 + 附加条款（README；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：7 / 2026-07-03
+- **项目入口**：<https://github.com/Youchu-lawhub/gutachten-admin-case>
+
+> **风险提示**：不构成法律意见，仅教学与分析框架，输出用于真实法律事务前须执业人士独立核实；CC BY-NC-ND 4.0 + 附加条款（禁 AI 训练、禁上架收费平台、企业与行政机关使用视为商用），GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/gutachten-admin-case>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/gutachten-admin-case/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 48. [民法典请求权基础鉴定式案例研习 Skill（gutachten-civil-case）](https://github.com/Youchu-lawhub/gutachten-civil-case)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：gutachten-civil-case（Skill 包，v3.1.0）
+- **领域 / 法域**：民商事 / 中国大陆
+- **能力规模**：v3.1.0 技能包；含 workflow 目录与请求权基础检视框架
+- **核心功能**：内置大纲引擎（outline-engine）独立完成法律分析；设空白能力槽供配置第三方 MCP 与本地知识库；参考吴香香《请求权基础》《民事案由请求权基础》与 Wank《法律解释》等方法论著作
+- **适用场景**：依德国鉴定式案例分析方法结合中国民法典请求权基础检视框架，对民事案例作鉴定式研习
+- **知识 / 数据来源**：内置方法论框架，不依赖外部知识库即可运行；学术参考著作需用户自行研读
+- **外部依赖**：预留空白能力槽由用户自行配置第三方 MCP 与本地知识库
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：91 / 2026-08-01
+- **项目入口**：<https://github.com/Youchu-lawhub/gutachten-civil-case>
+
+> **风险提示**：作为学习与实务辅助工具，用户自负学术诚信；参考著作知识产权归各自作者及出版社；Apache-2.0 + 附加条款（署名、非背书），GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/gutachten-civil-case>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/gutachten-civil-case/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 49. [鉴定式刑法案例研习超级工作流（gutachten-criminal-case）](https://github.com/Youchu-lawhub/gutachten-criminal-case)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：gutachten-criminal-case（Skill 包）
+- **领域 / 法域**：刑事 / 中国大陆
+- **能力规模**：单一 Skill 包；含 methodology、workflow、format、examples 目录
+- **核心功能**：覆盖案情解析→罪名发现→预选确认→大纲确认→并行写作→三维核验→Word 输出全流程；内置罪名大纲生成引擎，独立完成法律分析无需外部知识库；学派中立，提供学派开关，未选择时默认行为无价值二元论（立场 A）
+- **适用场景**：提交刑事案例后按三阶层犯罪论与鉴定式方法输出学术品位案例分析报告
+- **知识 / 数据来源**：内置罪名检视引擎；README 未标注外部法规库
+- **外部依赖**：MCP 能力槽解耦，由用户按需配置
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：20 / 2026-06-15
+- **项目入口**：<https://github.com/Youchu-lawhub/gutachten-criminal-case>
+
+> **风险提示**：仅教学与实务辅助，输出须执业人士核验；学派中立不背书特定学说，默认立场为软件兜底而非规范推荐；Apache-2.0 + 附加条款（署名、非背书、学术诚信、学派中立），GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/gutachten-criminal-case>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/gutachten-criminal-case/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 50. [鉴定式劳动法案例分析工作流（gutachten-labor-case）](https://github.com/Youchu-lawhub/gutachten-labor-case)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：gutachten-labor-case（Skill 包，v1.0.0）
+- **领域 / 法域**：劳动法 / 中国大陆
+- **能力规模**：单一 Skill 包；含 claim-types、methodology、workflow、format、references、examples 目录
+- **核心功能**：含请求权类型（claim-types）、方法论、工作流、格式与样例目录；按鉴定式案例分析法组织劳动法律争议的请求权检视
+- **适用场景**：按鉴定式方法对中国劳动法案例作学术品位分析，面向法学生、律师、法务与仲裁实务
+- **知识 / 数据来源**：内置方法论与格式模板；README 未标注外部法规库
+- **外部依赖**：README 未标注外部 MCP 或 API 依赖
+- **底层模型**：—
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：CC BY-NC-ND 4.0 + 附加条款（README；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：3 / 2026-10-11
+- **项目入口**：<https://github.com/Youchu-lawhub/gutachten-labor-case>
+
+> **风险提示**：不构成法律意见，仅教学与分析框架，输出用于真实法律事务前须执业人士独立核实；CC BY-NC-ND 4.0 + 附加条款（禁 AI 训练、禁上架收费平台、企业与行政机关使用视为商用），GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/gutachten-labor-case>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/gutachten-labor-case/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
+
+</details>
+
+### 51. [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop)
+
+- **开发主体**：游初（Youchu-lawhub）
+- **产品 / 平台**：law-commentary-workshop（Skill 包）
+- **领域 / 法域**：其他 / 中国大陆
+- **能力规模**：单一 Skill 包；含 references、assets/format-profiles、assets/templates、scripts、agents 目录
+- **核心功能**：把法条评注拆为可执行、可核验、可交付工序：注/评双层方法、检索与证据账本、境外法核验、版式与 Word 交付、质量门禁；提供通道注册表、能力槽探测、版式预设、DOCX 导出、审计、打包与复验脚本；正式放行须 44 项人工签署
+- **适用场景**：法学条文评注写作：完整条文评注、争点型评注、规范群评注，以及服务于评注的外语材料检索、翻译与核验
+- **知识 / 数据来源**：本地知识库默认只读（不修改 Zotero 库、不回写 Obsidian）；境外法与学术通道登记表
+- **外部依赖**：法律检索、学术检索与本地知识库由用户自行配置 MCP/API/本地目录；Python 3.9+，DOCX 优先 pandoc、回退 python-docx，逐页目检需 LibreOffice/Word；foreign_sources.py check 须显式 --allow-network
+- **底层模型**：—
+- **输入 → 输出**：混合 → 法律文书
+- **接入方式**：其他
+- **许可证**：Apache-2.0（README；GitHub API 显示 NOASSERTION）
+- **Star / 最近更新**：0 / 2026-12-01
+- **项目入口**：<https://github.com/Youchu-lawhub/law-commentary-workshop>
+
+> **风险提示**：不提供法律意见，结论须具资格者核验；通道表中 UNVERIFIED 条目未实测，MCP 端点须客户端握手；交付哈希只证明打包后未变，不证明学术创新或文献真实；含商业使用需另授权的第三方端点指针；GitHub API 显示 NOASSERTION；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop>；项目 README：；<https://raw.githubusercontent.com/Youchu-lawhub/law-commentary-workshop/main/README.md>；推荐来源：；<https://legalaiskill.com/推荐>
 
 </details>
 
