@@ -272,16 +272,6 @@ tracker/
 | 22 | [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | [拆解最高法的完美skill，超详细步骤解析](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 153 | 199 |
 | 23 | [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | [拆解最高法的完美skill，超详细步骤解析](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 153 | 199 |
 | 24 | [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 大理寺ai法师 | 2026-12-17 | [量大管饱的非诉法律skill集合开源了～](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 40 | 46 |
-| 25 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | THUYRan（胡伊然，个人及执业法律专业人员团队维护） | 2026-11-26 | — | — | — |
-| 26 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | CSlawyer1985（中国法版本维护者） | 2026-11-26 | — | — | — |
-| 27 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 杨卫薪律师（cat-xierluo） | 2026-11-26 | — | — | — |
-| 28 | [China Law Case Analysis Skills（中国法律类案分析 Skills）](https://github.com/wesky820/china-law-case-analysis-skills) | wesky820 | 2026-11-26 | — | — | — |
-| 29 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 杨卫薪律师（cat-xierluo） | 2026-11-26 | — | — | — |
-| 30 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | hoangkiann-debug（Gardner's Vault） | 2026-11-26 | — | — | — |
-| 31 | [本地法律知识库建设一体化工厂｜legal-kb-builder](https://github.com/Youchu-lawhub/legal-kb-builder) | 游初（Youchu-lawhub） | 2026-11-26 | — | — | — |
-| 32 | [DPA Review｜dpa-review](https://github.com/The-Data-Galaxy/dpa-review-skill) | The-Data-Galaxy（出品人：朱玲凤，据小红书推荐文案） | 2026-11-26 | — | — | — |
-| 33 | [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai) | 资深民商事诉讼律师团队（SkillHub 用户 @user_b1d080a7） | 2026-11-26 | — | — | — |
-| 34 | [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot) | 金莉珊律师（SkillHub 用户 @user_fb542783） | 2026-11-26 | — | — | — |
 
 ## 项目详情
 
