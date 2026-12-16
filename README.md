@@ -244,44 +244,44 @@ tracker/
 
 ## 小红书渠道条目（笔记热度）
 
-> 热度为技能挂载/推荐笔记的互动数据（点赞/收藏），采集于 2026-12-17。「—」表示暂无采集数据；「作者本人笔记」表示笔记作者与技能作者相同；同一作者多条技能共用一条代表性笔记的，热度为作者级归因而非单技能精确数据。
+> 热度为技能挂载/推荐笔记的互动数据（点赞/收藏），采集于 2026-12-17。「—」表示暂无采集数据。
 
-| # | Skill 名称 | 开发主体 | 登记日期 | 点赞 | 收藏 | 热度归因 |
-| --- | --- | --- | --- | ---: | ---: | --- |
-| 1 | [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | -吴律（Ai严肃使用中 | 2026-12-17 | 941 | 1494 | 作者本人笔记 |
-| 2 | [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | -吴律（Ai严肃使用中 | 2026-12-17 | 941 | 1494 | 标题匹配（作者本人笔记） |
-| 3 | [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | -吴律（Ai严肃使用中 | 2026-12-17 | 941 | 1494 | 作者本人笔记 |
-| 4 | [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=) | Kate的跨境AI学习笔记 | 2026-12-17 | 133 | 247 | 作者本人笔记 |
-| 5 | [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 6 | [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 7 | [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 8 | [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 9 | [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 10 | [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 11 | [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 12 | [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 13 | [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 14 | [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 15 | [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 16 | [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 17 | [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 18 | [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 19 | [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 20 | [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 21 | [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 22 | [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 23 | [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 | 作者本人笔记 |
-| 24 | [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 大理寺ai法师 | 2026-12-17 | 40 | 46 | 作者本人笔记（单技能） |
-| 25 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | THUYRan（胡伊然，个人及执业法律专业人员团队维护） | 2026-11-26 | — | — | — |
-| 26 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | CSlawyer1985（中国法版本维护者） | 2026-11-26 | — | — | — |
-| 27 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 杨卫薪律师（cat-xierluo） | 2026-11-26 | — | — | — |
-| 28 | [China Law Case Analysis Skills（中国法律类案分析 Skills）](https://github.com/wesky820/china-law-case-analysis-skills) | wesky820 | 2026-11-26 | — | — | — |
-| 29 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 杨卫薪律师（cat-xierluo） | 2026-11-26 | — | — | — |
-| 30 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | hoangkiann-debug（Gardner's Vault） | 2026-11-26 | — | — | — |
-| 31 | [本地法律知识库建设一体化工厂｜legal-kb-builder](https://github.com/Youchu-lawhub/legal-kb-builder) | 游初（Youchu-lawhub） | 2026-11-26 | — | — | — |
-| 32 | [DPA Review｜dpa-review](https://github.com/The-Data-Galaxy/dpa-review-skill) | The-Data-Galaxy（出品人：朱玲凤，据小红书推荐文案） | 2026-11-26 | — | — | — |
-| 33 | [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai) | 资深民商事诉讼律师团队（SkillHub 用户 @user_b1d080a7） | 2026-11-26 | — | — | — |
-| 34 | [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot) | 金莉珊律师（SkillHub 用户 @user_fb542783） | 2026-11-26 | — | — | — |
+| # | Skill 名称 | 开发主体 | 登记日期 | 点赞 | 收藏 |
+| --- | --- | --- | --- | ---: | ---: |
+| 1 | [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | -吴律（Ai严肃使用中 | 2026-12-17 | 941 | 1494 |
+| 2 | [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | -吴律（Ai严肃使用中 | 2026-12-17 | 941 | 1494 |
+| 3 | [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | -吴律（Ai严肃使用中 | 2026-12-17 | 941 | 1494 |
+| 4 | [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=) | Kate的跨境AI学习笔记 | 2026-12-17 | 133 | 247 |
+| 5 | [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 6 | [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 7 | [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 8 | [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 9 | [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 10 | [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 11 | [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 12 | [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 13 | [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 14 | [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 15 | [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 16 | [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 17 | [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 18 | [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 19 | [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 20 | [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 21 | [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 22 | [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 23 | [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 大理寺ai法师 | 2026-12-17 | 153 | 199 |
+| 24 | [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 大理寺ai法师 | 2026-12-17 | 40 | 46 |
+| 25 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | THUYRan（胡伊然，个人及执业法律专业人员团队维护） | 2026-11-26 | — | — |
+| 26 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | CSlawyer1985（中国法版本维护者） | 2026-11-26 | — | — |
+| 27 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 杨卫薪律师（cat-xierluo） | 2026-11-26 | — | — |
+| 28 | [China Law Case Analysis Skills（中国法律类案分析 Skills）](https://github.com/wesky820/china-law-case-analysis-skills) | wesky820 | 2026-11-26 | — | — |
+| 29 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 杨卫薪律师（cat-xierluo） | 2026-11-26 | — | — |
+| 30 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | hoangkiann-debug（Gardner's Vault） | 2026-11-26 | — | — |
+| 31 | [本地法律知识库建设一体化工厂｜legal-kb-builder](https://github.com/Youchu-lawhub/legal-kb-builder) | 游初（Youchu-lawhub） | 2026-11-26 | — | — |
+| 32 | [DPA Review｜dpa-review](https://github.com/The-Data-Galaxy/dpa-review-skill) | The-Data-Galaxy（出品人：朱玲凤，据小红书推荐文案） | 2026-11-26 | — | — |
+| 33 | [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai) | 资深民商事诉讼律师团队（SkillHub 用户 @user_b1d080a7） | 2026-11-26 | — | — |
+| 34 | [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot) | 金莉珊律师（SkillHub 用户 @user_fb542783） | 2026-11-26 | — | — |
 
 ## 项目详情
 
