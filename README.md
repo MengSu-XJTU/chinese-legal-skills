@@ -1,12 +1,12 @@
 # 中国法律 AI Skills Tracker 数据集
 
-> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-16 10:54:05）。共收录 **112** 个项目，其中人工调研登记 **51** 个（登记日期 2026-11-26 至 2026-12-02），GitHub 自动采集 **61** 个。
+> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-17 02:08:40）。共收录 **136** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **61** 个。
 >
 > 本清单仅作调研索引，不构成法律意见；自动采集条目的领域与法域标注尚未人工复核，各项目输出均需由执业人员复核。
 
 ## 项目说明
 
-本项目在《中国法律 Skill 调研清单》51 条人工调研成果的基础上，通过 GitHub Search API 自动发现新增项目、跟踪已有项目的 Star 与更新动态，由 WorkBuddy 每日 09:00 定时触发，持续产出可检索的数据集、可视化页面与本 README。
+本项目在《中国法律 Skill 调研清单》人工调研成果（早期 51 条，含后续小红书 RedSkill 渠道补充登记）的基础上，通过 GitHub Search API 自动发现新增项目、跟踪已有项目的 Star 与更新动态，由 WorkBuddy 每日 09:00 定时触发，持续产出可检索的数据集、可视化页面与本 README。
 
 ### 流水线与使用方法
 
@@ -54,12 +54,12 @@ tracker/
 
 ## 概览
 
-- 收录项目：**112** 个（人工调研 51 个、自动采集 61 个）
+- 收录项目：**136** 个（人工调研 75 个、自动采集 61 个）
 - Star 合计：**8,464**
-- 来源分布：GitHub 自动采集 61 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、小红书 10 个、WorkBuddy技能商店 6 个
-- 领域分布：其他 44 个、非诉业务 20 个、法律检索 16 个、诉讼仲裁 7 个、民商事 6 个、合规 5 个、劳动法 4 个、司法裁判 3 个、涉外法律 3 个、知识产权 2 个、刑事 1 个、行政 1 个
-- 法域分布：中国大陆 89 个、其他 18 个、待确认 4 个、— 1 个
-- 核心功能分布（按主能力标签）：综合技能库/工作流 25 个、法律推理/案例分析 14 个、法律检索 14 个、合同审查 11 个、文书/文件起草 9 个、其他工具 9 个、学术写作支持 7 个、法规库/知识库 7 个、诉讼辅助 5 个、合规审查 5 个、数据集/调研工具 2 个、条文/引注核验 2 个、诉讼可视化 1 个、法律翻译 1 个
+- 来源分布：GitHub 自动采集 61 个、小红书 34 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、WorkBuddy技能商店 6 个
+- 领域分布：其他 48 个、非诉业务 21 个、法律检索 20 个、民商事 13 个、诉讼仲裁 11 个、司法裁判 5 个、合规 5 个、劳动法 5 个、涉外法律 3 个、刑事 2 个、知识产权 2 个、行政 1 个
+- 法域分布：中国大陆 113 个、其他 18 个、待确认 4 个、— 1 个
+- 核心功能分布（按主能力标签）：综合技能库/工作流 25 个、未标注 24 个、法律推理/案例分析 14 个、法律检索 14 个、合同审查 11 个、文书/文件起草 9 个、其他工具 9 个、学术写作支持 7 个、法规库/知识库 7 个、诉讼辅助 5 个、合规审查 5 个、数据集/调研工具 2 个、条文/引注核验 2 个、诉讼可视化 1 个、法律翻译 1 个
 - 边缘功能频次（辅助性能力，含 OCR 等文档处理环节）：格式转换/Office 编辑 21 个、OCR/文档解析 11 个、网页采集 7 个、文书模板库 5 个、金额计算 4 个、消息推送 3 个、统计/可视化 3 个
 - 功能分层覆盖：主链路条目 99 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 13 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
 - 数据文件：`data/tracker.json`（主数据）、`data/tracker.csv`（Excel 兼容）、`data/snapshots/`（按日快照）、`data/changes.log`（变更日志）、`index.html`（可视化页面）
@@ -84,21 +84,21 @@ tracker/
 
 行=法律领域，列=核心功能标签，单元格为条目数（空白为 0）。用于定位「领域 × 功能」覆盖缺口：
 
-| 核心功能 \ 领域 | 其他 | 非诉业务 | 法律检索 | 诉讼仲裁 | 民商事 | 合规 | 劳动法 | 司法裁判 | 涉外法律 | 知识产权 | 刑事 | 行政 |
+| 核心功能 \ 领域 | 其他 | 非诉业务 | 法律检索 | 民商事 | 诉讼仲裁 | 司法裁判 | 合规 | 劳动法 | 涉外法律 | 刑事 | 知识产权 | 行政 |
 |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 综合技能库/工作流 | 19 | 5 |   |   |   |   |   |   |   | 1 |   |   |
-| 法律推理/案例分析 | 5 |   |   | 1 | 3 |   | 2 | 1 |   |   | 1 | 1 |
-| 法律检索 | 1 |   | 10 |   | 1 | 1 |   | 1 |   |   |   |   |
-| 合同审查 |   | 10 |   |   | 1 |   |   |   |   |   |   |   |
-| 文书/文件起草 | 1 | 5 |   | 2 |   |   |   | 1 |   |   |   |   |
-| 其他工具 | 7 |   |   |   |   |   |   |   | 1 | 1 |   |   |
+| 综合技能库/工作流 | 19 | 5 |   |   |   |   |   |   |   |   | 1 |   |
+| 法律推理/案例分析 | 5 |   |   | 3 | 1 | 1 |   | 2 |   | 1 |   | 1 |
+| 法律检索 | 1 |   | 10 | 1 |   | 1 | 1 |   |   |   |   |   |
+| 合同审查 |   | 10 |   | 1 |   |   |   |   |   |   |   |   |
+| 文书/文件起草 | 1 | 5 |   |   | 2 | 1 |   |   |   |   |   |   |
+| 其他工具 | 7 |   |   |   |   |   |   |   | 1 |   | 1 |   |
 | 学术写作支持 | 7 |   |   |   |   |   |   |   |   |   |   |   |
-| 法规库/知识库 | 2 |   | 4 |   |   |   | 1 |   |   |   |   |   |
-| 诉讼辅助 |   |   |   | 3 | 1 |   |   |   | 1 |   |   |   |
-| 合规审查 |   |   |   |   |   | 4 | 1 |   |   |   |   |   |
+| 法规库/知识库 | 2 |   | 4 |   |   |   |   | 1 |   |   |   |   |
+| 诉讼辅助 |   |   |   | 1 | 3 |   |   |   | 1 |   |   |   |
+| 合规审查 |   |   |   |   |   |   | 4 | 1 |   |   |   |   |
 | 数据集/调研工具 | 2 |   |   |   |   |   |   |   |   |   |   |   |
 | 条文/引注核验 |   |   | 2 |   |   |   |   |   |   |   |   |   |
-| 诉讼可视化 |   |   |   | 1 |   |   |   |   |   |   |   |   |
+| 诉讼可视化 |   |   |   |   | 1 |   |   |   |   |   |   |   |
 | 法律翻译 |   |   |   |   |   |   |   |   | 1 |   |   |   |
 
 ## 快速索引
@@ -217,6 +217,30 @@ tracker/
 | 110 | [cn-legal-omniskill（rebeccareyesfsx-cmd/cn-legal-omniskill）](https://github.com/rebeccareyesfsx-cmd/cn-legal-omniskill) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | — |
 | 111 | [International-Water-Law-skill（guoyu010114/International-Water-Law-skill）](https://github.com/guoyu010114/International-Water-Law-skill) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-12-14 | MIT |
 | 112 | [cn-nonlit-legal-skills（wesky820/cn-nonlit-legal-skills）](https://github.com/wesky820/cn-nonlit-legal-skills) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-12-15 | Apache-2.0 |
+| 113 | [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 非诉业务 | 中国大陆 | 小红书 | — | 2026-12-15 | — |
+| 114 | [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 115 | [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 司法裁判 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 116 | [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-03 | — |
+| 117 | [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-12-08 | — |
+| 118 | [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-09-22 | — |
+| 119 | [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-11-10 | — |
+| 120 | [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 121 | [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 122 | [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-17 | — |
+| 123 | [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-08-15 | — |
+| 124 | [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-07-24 | — |
+| 125 | [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 劳动法 | 中国大陆 | 小红书 | — | 2026-12-09 | — |
+| 126 | [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 127 | [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-10-24 | — |
+| 128 | [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 129 | [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-08-20 | — |
+| 130 | [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 司法裁判 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 131 | [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 132 | [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 133 | [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 134 | [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 刑事 | 中国大陆 | 小红书 | — | 2026-10-27 | — |
+| 135 | [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-08-18 | — |
+| 136 | [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-08-13 | — |
 
 ## 项目详情
 
@@ -2758,3 +2782,510 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 - **项目入口**：<https://github.com/wesky820/cn-nonlit-legal-skills>
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
+
+### 113. [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：非诉业务 / 中国大陆
+- **核心功能**：商事合同起草审查比对（4）、公司治理股权激励与新公司法（4）、法律尽调与专项核查（3）、私募投融资并购重组与特殊交易（3）、企业合规数据安全与劳动人事（6）、常法意见书与非诉函件（3）、确定性核算与文档脱敏工具（1，含26个CLI子命令），共24项中文非诉技能
+- **能力规模**：7类场景 / 24项技能 / 547文件 / 26个确定性CLI子命令+17组自测
+- **适用场景 / 用户**：中国执业律师与企业法务的非诉实务
+- **外部依赖**：联网核验现行法规/监管口径依赖权威法规数据库与官方渠道（仅发抽象法律概念词，禁外发合同原文）
+- **输入 → 输出**：混合 → 法律文书
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-15
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu>
+
+> **风险提示**：包内未标注作者与开源许可证；经小红书RedSkill口令分发需自行核验内容；脚本需本地Python 3.10+
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu
+
+</details>
+
+### 114. [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
+
+- **开发主体**：-吴律（Ai严肃使用中
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：审查合同并出具带法条依据和执业安全防护的审查意见,覆盖从定性到交付的完整工作流。当用户说「审合同」「帮我看这份合同」「审查这份协议」「这份合同有没有坑」时触发。内置示范文本对标、结构预检、红线扫描、按合同类型(买卖/租赁/借款/服务/承揽/知产)专项审查、法条锚定、多Agent对抗核验(独立Veri
+- **适用场景 / 用户**：律师合同审查工作流
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-14
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《5万人看过的法律周报skill，视频教程版》941赞/1494藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=
+
+</details>
+
+### 115. [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
+
+- **开发主体**：-吴律（Ai严肃使用中
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：司法裁判 / 中国大陆
+- **核心功能**：用户说「生成法律周报」「帮我筛法院公众号文章」「法律简报」「案例入库」时触发。从四个法院公众号（上海一中院/二中院/山东高法/中国应用法学）文章中用可解释的 k-NN 评分引擎（八判据驱动）筛出 12 条精品（AI+法律 5 + 纯法律 7，AI 部分国外优先），其余实务文章全量入库 IMA 知识库
+- **适用场景 / 用户**：法律从业者资讯周报筛选
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-16
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：标题匹配（作者本人笔记）（挂载笔记《5万人看过的法律周报skill，视频教程版》941赞/1494藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=
+
+</details>
+
+### 116. [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
+
+- **开发主体**：-吴律（Ai严肃使用中
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：法律检索 / 中国大陆
+- **核心功能**：研究用户提供的案件材料。输入判决书、合同、法规文本、案件文件，按五层递进产出结构化材料清单：要素提取、出处标注、同类归集、完整性核查、缺口清单。每项标注材料出处，不添加材料外内容，未见的项目标注「材料中未见」。用户说「研究一下这个问题」「帮我研究一下」「整理这份材料」「把这份材料理一下」时触发。
+- **适用场景 / 用户**：律师案件材料研究整理
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-03
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《5万人看过的法律周报skill，视频教程版》941赞/1494藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=
+
+</details>
+
+### 117. [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **核心功能**：1. 庭审前预备训练：在庭前会议、证据交换或开庭前，把案件骨架、诉请、证据和法官可能追问的问题练扎实。案件是否已经立案、起诉状是否符合受理条件不在本技能训练范围内。；2. 诉中一问一答：当用户正在准备开庭、庭审中被问到问题，或拿到法官、法官助理的具体问题时，给出可直接口头回答的版本。；3. 诉讼后期
+- **适用场景 / 用户**：律师庭审问答训练与复盘
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-08
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 118. [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：其他 / 中国大陆
+- **核心功能**：better call ai for law
+- **适用场景 / 用户**：通用法律咨询问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-09-22
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 119. [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：其他 / 中国大陆
+- **核心功能**：根据harvey-lab的专用skill，进行蒸馏改变，适用于ai进行法律框架学习。
+- **适用场景 / 用户**：面向AI的法律框架学习
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-11-10
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 120. [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：法律检索 / 中国大陆
+- **核心功能**：通过阶梯式搜索，找寻中国法律案例检索
+- **适用场景 / 用户**：中国法律案例检索
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-16
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 121. [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：这不是一套“背法条”的提示词合集。；它更像一个面向中国法场景的 law-as-prompt toolkit：把类案办案要件、常见争点、举证责任、证据清单、裁判风险和下一步行动，拆成 AI 可以稳定调用的问答模块。；目标很简单：；让 AI 先说人话，再讲法律。；让用户先知道“卡点在哪里”，而不是被法条
+- **适用场景 / 用户**：面向普通人的类案裁判问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-14
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 122. [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：法律检索 / 中国大陆
+- **核心功能**：中国法律问题检索答复与检索纪律融合版（Ultra + Discipline）
+- **适用场景 / 用户**：中国法律问题检索答复
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-17
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 123. [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：中国法下买卖合同纠纷的普通人问答skill，背后是人民法院案例库80个入库案例提炼的裁判规则。用于回答买东西遇到质量问题、卖方不发货、买方不付款、二手车/新车欺诈三倍赔偿、食品十倍赔偿、网购纠纷、跨境买卖、所有权保留、定金与订金、违约金过高、合同解除、检验期间、表见代理、关联公司混同连带、债权转让、
+- **适用场景 / 用户**：面向普通人的买卖合同纠纷问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-08-15
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 124. [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：中国法下借款合同纠纷的普通人问答skill，背后是人民法院案例库94个入库案例提炼的裁判规则。用于回答朋友借钱、亲戚借款、借条欠条、转账记录、现金交付、利息多少合法、砍头息、担保人要不要还、债权转让后谁还钱、借款算不算夫妻共同债务、公司借款股东要不要还、虚假借款诉讼、套路贷风险、去哪个法院起诉等问题
+- **适用场景 / 用户**：面向普通人的借款合同纠纷问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-07-24
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 125. [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：劳动法 / 中国大陆
+- **核心功能**：档处理中国劳动合同解除、终止、辞退、裁员、离职问题时——包括协商解除、员工辞职、被迫解除、试用期不合格、严重违纪、严重失职、不胜任工作、医疗期、客观情况重大变化、经济性裁员、合同到期终止,三期/工伤/职业病/高管/工会干部/派遣/平台/外籍/超龄等特殊身份;或需要计算 N/N+1/2N 经济补偿、评
+- **适用场景 / 用户**：劳动合同解除补偿与仲裁咨询
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-09
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 126. [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：Word 合同审查与修订批注工作流（docx-contract-review）
+- **适用场景 / 用户**：Word合同审查修订批注
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-16
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 127. [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：其他 / 中国大陆
+- **核心功能**：法学学习的常驻教学助手，覆盖课程设计、教学大纲、课堂讨论、案例选用、作业与考核设计、讲义与标准答案撰写
+- **适用场景 / 用户**：法学教学与课程设计助手
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-10-24
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 128. [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **核心功能**：使用本技能时，你要站在中国诉讼或仲裁案件中“对方律师”的位置，专门寻找用户材料中最容易被攻击、拆穿、削弱的地方。目标不是安慰作者，也不是温和润色，而是判断对方如何打掉这套主张。；除非用户另有要求，一律使用简体中文。
+- **适用场景 / 用户**：诉讼抗辩红队攻击演练
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-14
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 129. [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：中国房屋租赁合同纠纷法律咨询与案件初筛，综合裁判要件和律师办案方法。用于房东、租客、次承租人、房屋受让人就租赁合同成立与效力、欠租、交付、维修、减租、押金、装修、转租、一房数租、房屋买卖、优先购买或承租、合同解除、退房腾退、占有使用费、违约金、损害赔偿、诉讼或仲裁等问题进行一问一答咨询、材料审查、证
+- **适用场景 / 用户**：房东租客租赁纠纷问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-08-20
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 130. [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：司法裁判 / 中国大陆
+- **核心功能**：每日对法律动态进行速览
+- **适用场景 / 用户**：法律动态每日速览
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-14
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 131. [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：法律检索 / 中国大陆
+- **核心功能**：法律检索透明纪律。调用任何法律数据库 / 法律 MCP / 法律检索 API 检索案例与法规时，强制执行五道纪律——定性矩阵、计划门、参数显式化、查询→命中对照表、原文引用，把检索黑箱逼成可检查工件。当需要用检索工具做类案或法规检索、审查 AI 的检索过程与结果、检索结论受案由定性影响、或用户要求"
+- **适用场景 / 用户**：类案法规检索纪律审查
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-16
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 132. [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：其他 / 中国大陆
+- **核心功能**：适用于回答法律问题、分析案件策略、起草法律文书、处理诉讼或仲裁问题，以及用户陈述可能存在事实争议、证据缺失、自造法律术语、诱导性前提、单方叙事或强行要求得出特定法律结论的场景。
+- **适用场景 / 用户**：法律问答与案件策略把关
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-14
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 133. [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：民商事 / 中国大陆
+- **核心功能**：这是一个面向中国民商事争议问答的裁判规则 skill 集合。每个 skill 对应一个具体案由，背后以人民法院案例库入库案例提炼的裁判规则为支撑，把专业裁判要旨转化为普通人听得懂、能行动的法律问答。
+- **适用场景 / 用户**：面向普通人的民商事纠纷问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-12-14
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 134. [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：刑事 / 中国大陆
+- **核心功能**：蒸馏自罗翔使用ai的流程，让ai自审式进化，更精准的问答。
+- **适用场景 / 用户**：蒸馏罗翔流程的刑法问答
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-10-27
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 135. [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+
+- **开发主体**：大理寺ai法师
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **核心功能**：一个真正审核你材料的人员
+- **适用场景 / 用户**：诉讼材料审核把关
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-08-18
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《拆解最高法的完美skill，超详细步骤解析》153赞/199藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=
+
+</details>
+
+### 136. [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=)
+
+- **开发主体**：Kate的跨境AI学习笔记
+- **产品 / 平台**：RedSkill（小红书技能商店）
+- **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **核心功能**：用于中国大陆民商事案件的庭前预演与风险倒推，默认先进入交互引导模式，帮助律师、法学生选择快速体检、标准预演、深度打磨、单点训练或实战手册整理。聚焦一审准备，优先覆盖合同纠纷、公司纠纷和一般侵权。当用户提供脱敏案情、证据目录、起诉或答辩思路，想做争议焦点归纳、程序闸门筛查、请求权基础拆解、举证责任与证
+- **适用场景 / 用户**：律师与法学生庭前预演
+- **接入方式**：其他
+- **Star / 最近更新**：— / 2026-08-13
+- **登记来源**：人工调研（登记日期 2026-12-17）
+- **项目入口**：<https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=>
+
+> **风险提示**：商店元数据登记，未下载包核验；热度归因：单技能+作者级（挂载笔记《清华版Claude for Legal对比原版改了哪里？》133赞/247藏）
+
+<details>
+<summary>信息来源</summary>
+
+https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=
+
+</details>
