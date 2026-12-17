@@ -1,6 +1,6 @@
 # 中国法律 AI Skills Tracker 数据集
 
-> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-17 02:12:22）。共收录 **136** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **61** 个。
+> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-17 11:12:43）。共收录 **136** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **61** 个。
 >
 > 本清单仅作调研索引，不构成法律意见；自动采集条目的领域与法域标注尚未人工复核，各项目输出均需由执业人员复核。
 
@@ -55,13 +55,13 @@ tracker/
 ## 概览
 
 - 收录项目：**136** 个（人工调研 75 个、自动采集 61 个）
-- Star 合计：**8,464**
+- Star 合计：**8,476**
 - 来源分布：GitHub 自动采集 61 个、小红书 34 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、WorkBuddy技能商店 6 个
 - 领域分布：其他 48 个、非诉业务 21 个、法律检索 20 个、民商事 13 个、诉讼仲裁 11 个、司法裁判 5 个、合规 5 个、劳动法 5 个、涉外法律 3 个、刑事 2 个、知识产权 2 个、行政 1 个
 - 法域分布：中国大陆 113 个、其他 18 个、待确认 4 个、— 1 个
-- 核心功能分布（按主能力标签）：综合技能库/工作流 25 个、未标注 24 个、法律推理/案例分析 14 个、法律检索 14 个、合同审查 11 个、文书/文件起草 9 个、其他工具 9 个、学术写作支持 7 个、法规库/知识库 7 个、诉讼辅助 5 个、合规审查 5 个、数据集/调研工具 2 个、条文/引注核验 2 个、诉讼可视化 1 个、法律翻译 1 个
-- 边缘功能频次（辅助性能力，含 OCR 等文档处理环节）：格式转换/Office 编辑 21 个、OCR/文档解析 11 个、网页采集 7 个、文书模板库 5 个、金额计算 4 个、消息推送 3 个、统计/可视化 3 个
-- 功能分层覆盖：主链路条目 99 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 13 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
+- 核心功能分布（按主能力标签）：综合技能库/工作流 27 个、法律推理/案例分析 24 个、法律检索 17 个、合同审查 13 个、其他工具 12 个、文书/文件起草 9 个、诉讼辅助 9 个、学术写作支持 7 个、法规库/知识库 7 个、合规审查 5 个、数据集/调研工具 2 个、条文/引注核验 2 个、诉讼可视化 1 个、法律翻译 1 个
+- 边缘功能频次（辅助性能力，含 OCR 等文档处理环节）：格式转换/Office 编辑 22 个、OCR/文档解析 11 个、网页采集 8 个、金额计算 6 个、文书模板库 5 个、消息推送 5 个、统计/可视化 3 个
+- 功能分层覆盖：主链路条目 119 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 17 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
 - 数据文件：`data/tracker.json`（主数据）、`data/tracker.csv`（Excel 兼容）、`data/snapshots/`（按日快照）、`data/changes.log`（变更日志）、`index.html`（可视化页面）
 - 运行状态：每日 09:00 自动化运行；已登记项目的 Star 与推送时间每日自动比对更新，全程记录于 `changes.log`
 
@@ -71,14 +71,14 @@ tracker/
 
 - **核心功能标签 / 次级功能标签**：主能力单选 + 次要组成，构成法律 AI 主链路的能力；领域分布统计以主标签为准。主标签 14 类白名单：法律推理/案例分析、法律检索、条文/引注核验、合同审查、文书/文件起草、合规审查、法规库/知识库、法律翻译、学术写作支持、诉讼辅助、诉讼可视化、综合技能库/工作流、数据集/调研工具、其他工具。
 - **边缘功能 + 边缘功能依赖**：OCR/文档解析、格式转换/Office 编辑、网页采集、消息推送、金额计算、文书模板库等辅助环节单独登记（不参与功能分层，不混入法律能力统计），并逐项标注实现依赖（本地引擎 / 外部 API / 付费接口 / 未确认——描述未说明处如实标「未确认」）。
-- **项目形态**：区分「单一功能」（73 个）与「聚合型」（39 个）。聚合型指多技能集合、目录站或大颗粒度套件（如 Legal SkillHub、CRE Agent Skills、Claude for Legal 中国法版本、Greater China Legal），统计口径与单一功能 Skill 区分，按子技能抽样拆分登记留待人工复核。
-- **功能分层**（三层体系，参照 [Legal-Skills-Chinese](https://github.com/THUYRan/Legal-Skills-Chinese) 的「输入 → 处理 → 输出」架构）：输入层=信息检索（案例检索、法条/法规检索、扩展信息检索、规范效力核验、法律概念理解、事实澄清与发问）；处理层=事实与要素处理、法律解释、法律推理、风险评估与价值判断（要素提取与结构化、争点识别、证据评估、法律解释论证、演绎推理与涵摄、类比与类案比对、归纳提炼裁判规则、规范竞合与冲突解决、风险评估、合规风险识别、判决与结果预测、价值判断）；输出层=论证组织与评估、文书与事务管理（论证链构建、论证强度评估、证据主张映射、风险分级排序、文书起草、文书摘要、术语与文体审校、引注核验与规范、案件流程规划、期限与计费管理）。每个项目按其实际具备的能力拆入对应层；非主链路工具（目录站、素材库、调研登记、教学/元工具等）标「不适用」（当前 13 条）。
+- **项目形态**：区分「单一功能」（93 个）与「聚合型」（43 个）。聚合型指多技能集合、目录站或大颗粒度套件（如 Legal SkillHub、CRE Agent Skills、Claude for Legal 中国法版本、Greater China Legal），统计口径与单一功能 Skill 区分，按子技能抽样拆分登记留待人工复核。
+- **功能分层**（三层体系，参照 [Legal-Skills-Chinese](https://github.com/THUYRan/Legal-Skills-Chinese) 的「输入 → 处理 → 输出」架构）：输入层=信息检索（案例检索、法条/法规检索、扩展信息检索、规范效力核验、法律概念理解、事实澄清与发问）；处理层=事实与要素处理、法律解释、法律推理、风险评估与价值判断（要素提取与结构化、争点识别、证据评估、法律解释论证、演绎推理与涵摄、类比与类案比对、归纳提炼裁判规则、规范竞合与冲突解决、风险评估、合规风险识别、判决与结果预测、价值判断）；输出层=论证组织与评估、文书与事务管理（论证链构建、论证强度评估、证据主张映射、风险分级排序、文书起草、文书摘要、术语与文体审校、引注核验与规范、案件流程规划、期限与计费管理）。每个项目按其实际具备的能力拆入对应层；非主链路工具（目录站、素材库、调研登记、教学/元工具等）标「不适用」（当前 17 条）。
 
 ### 三层功能覆盖频次（输入 → 处理 → 输出）
 
-- **输入层 · 信息检索**：法条/法规检索 52、案例检索 34、扩展信息检索 17、规范效力核验 16、法律概念理解 6、事实澄清与发问 4
-- **处理层 · 事实处理/解释/推理/风险评估**：要素提取与结构化 55、风险评估 43、演绎推理与涵摄 32、合规风险识别 19、争点识别 19、法律解释论证 19、证据评估 9、类比与类案比对 8、规范竞合与冲突解决 6、归纳提炼裁判规则 3、价值判断 2、判决与结果预测 1
-- **输出层 · 论证组织/文书与事务**：文书起草 62、论证链构建 28、风险分级排序 22、案件流程规划 13、引注核验与规范 12、术语与文体审校 7、期限与计费管理 4、论证强度评估 2、文书摘要 2、证据主张映射 1
+- **输入层 · 信息检索**：法条/法规检索 56、案例检索 38、扩展信息检索 17、规范效力核验 16、法律概念理解 15、事实澄清与发问 10
+- **处理层 · 事实处理/解释/推理/风险评估**：要素提取与结构化 60、风险评估 51、演绎推理与涵摄 33、法律解释论证 32、争点识别 30、合规风险识别 20、证据评估 15、类比与类案比对 11、规范竞合与冲突解决 6、归纳提炼裁判规则 3、价值判断 2、判决与结果预测 1
+- **输出层 · 论证组织/文书与事务**：文书起草 67、论证链构建 40、风险分级排序 29、引注核验与规范 14、案件流程规划 13、术语与文体审校 7、期限与计费管理 4、论证强度评估 3、证据主张映射 2、文书摘要 2
 
 ### 领域 × 核心功能交叉表
 
@@ -86,15 +86,15 @@ tracker/
 
 | 核心功能 \ 领域 | 其他 | 非诉业务 | 法律检索 | 民商事 | 诉讼仲裁 | 司法裁判 | 合规 | 劳动法 | 涉外法律 | 刑事 | 知识产权 | 行政 |
 |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 综合技能库/工作流 | 19 | 5 |   |   |   |   |   |   |   |   | 1 |   |
-| 法律推理/案例分析 | 5 |   |   | 3 | 1 | 1 |   | 2 |   | 1 |   | 1 |
-| 法律检索 | 1 |   | 10 | 1 |   | 1 | 1 |   |   |   |   |   |
-| 合同审查 |   | 10 |   | 1 |   |   |   |   |   |   |   |   |
+| 综合技能库/工作流 | 20 | 6 |   |   |   |   |   |   |   |   | 1 |   |
+| 法律推理/案例分析 | 7 |   | 1 | 8 | 1 | 1 |   | 3 |   | 2 |   | 1 |
+| 法律检索 | 1 |   | 13 | 1 |   | 1 | 1 |   |   |   |   |   |
+| 合同审查 |   | 10 |   | 3 |   |   |   |   |   |   |   |   |
+| 其他工具 | 8 |   |   |   |   | 2 |   |   | 1 |   | 1 |   |
 | 文书/文件起草 | 1 | 5 |   |   | 2 | 1 |   |   |   |   |   |   |
-| 其他工具 | 7 |   |   |   |   |   |   |   | 1 |   | 1 |   |
+| 诉讼辅助 |   |   |   | 1 | 7 |   |   |   | 1 |   |   |   |
 | 学术写作支持 | 7 |   |   |   |   |   |   |   |   |   |   |   |
 | 法规库/知识库 | 2 |   | 4 |   |   |   |   | 1 |   |   |   |   |
-| 诉讼辅助 |   |   |   | 1 | 3 |   |   |   | 1 |   |   |   |
 | 合规审查 |   |   |   |   |   |   | 4 | 1 |   |   |   |   |
 | 数据集/调研工具 | 2 |   |   |   |   |   |   |   |   |   |   |   |
 | 条文/引注核验 |   |   | 2 |   |   |   |   |   |   |   |   |   |
@@ -106,8 +106,8 @@ tracker/
 | # | Skill 名称 | 法律领域 | 适用法域 | 来源 | Star | 最近更新 | 许可证 |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | 1 | [AI Legal Assistant（AI 法律助手 Skill）](https://github.com/zubair-trabzada/ai-legal-claude) | 其他 | 其他 | https://legalaiskill.com/推荐 | 1873 | 2026-03-27 | — |
-| 2 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | 其他 | 中国大陆 | 小红书 | 1054 | 2026-11-15 | CC BY-NC-ND 4.0 |
-| 3 | [awesome-legal-skills（lawve-ai/awesome-legal-skills）](https://github.com/lawve-ai/awesome-legal-skills) | 其他 | 其他 | GitHub 自动采集 | 1024 | 2026-12-15 | Other |
+| 2 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | 其他 | 中国大陆 | 小红书 | 1062 | 2026-11-15 | CC BY-NC-ND 4.0 |
+| 3 | [awesome-legal-skills（lawve-ai/awesome-legal-skills）](https://github.com/lawve-ai/awesome-legal-skills) | 其他 | 其他 | GitHub 自动采集 | 1027 | 2026-12-16 | Other |
 | 4 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | 其他 | 中国大陆 | 小红书 | 957 | 2026-09-28 | Apache-2.0 |
 | 5 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 869 | 2026-12-16 | MIT / CC-BY-NC（按技能区分） |
 | 6 | [Contract Review Pro（专业合同审核 Skill）](https://github.com/CSlawyer1985/contract-review-pro) | 非诉业务 | 中国大陆 | github检索 | 319 | 2026-08-14 | MIT（README 标注；GitHub API 未识别） |
@@ -117,13 +117,13 @@ tracker/
 | 10 | [新诉讼可视化（New Litigation Visualization）](https://github.com/MiaoQichuan/new-litigation-visualization) | 诉讼仲裁 | 中国大陆 | https://legalaiskill.com/推荐 | 182 | 2026-11-10 | AGPL-3.0（v3.0.0 起；v2.5.0 及以前为 MIT） |
 | 11 | [CRE Agent Skills（商业地产 AI Agent Skills）](https://github.com/ahacker-1/cre-agent-skills) | 非诉业务 | 其他 | https://legalaiskill.com/推荐 | 156 | 2026-12-09 | Apache-2.0 |
 | 12 | [Legal Skills（pa1nrui1）](https://github.com/pa1nrui1/legal-skills) | 其他 | 中国大陆 | github检索 | 121 | 2026-07-03 | MIT |
-| 13 | [CN Law Hub（中国法条检索 Skill）](https://github.com/ZongziForu/cn-law-hub) | 法律检索 | 中国大陆 | github检索 | 114 | 2026-10-15 | Apache-2.0 |
+| 13 | [CN Law Hub（中国法条检索 Skill）](https://github.com/ZongziForu/cn-law-hub) | 法律检索 | 中国大陆 | github检索 | 115 | 2026-10-15 | Apache-2.0 |
 | 14 | [mike-skills（open-legal-products/mike-skills）](https://github.com/open-legal-products/mike-skills) | 非诉业务 | 其他 | GitHub 自动采集 | 107 | 2026-12-13 | MIT |
 | 15 | [China Law Case Analysis Skills（中国法律类案分析 Skills）](https://github.com/wesky820/china-law-case-analysis-skills) | 民商事 | 中国大陆 | 小红书 | 102 | 2026-07-30 | — |
 | 16 | [民法典请求权基础鉴定式案例研习 Skill（gutachten-civil-case）](https://github.com/Youchu-lawhub/gutachten-civil-case) | 民商事 | 中国大陆 | https://legalaiskill.com/推荐 | 91 | 2026-08-01 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
 | 17 | [Legal AI Skills（法律 AI 技能集）](https://github.com/NEU-ZHA/legal-ai-skills) | 其他 | 中国大陆 | github检索 | 72 | 2026-11-25 | MIT（GitHub API 识别；随附《法学引注手册》保留自身版权，见 NOTICE.md） |
 | 18 | [dingduff-public（DingDuff/dingduff-public）](https://github.com/DingDuff/dingduff-public) | 法律检索 | 其他 | GitHub 自动采集 | 66 | 2026-12-13 | Other |
-| 19 | [law-paper-writing（deborahbennet636-rgb/law-paper-writing）](https://github.com/deborahbennet636-rgb/law-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | 55 | 2026-12-05 | Other |
+| 19 | [law-paper-writing（deborahbennet636-rgb/law-paper-writing）](https://github.com/deborahbennet636-rgb/law-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | 56 | 2026-12-05 | Other |
 | 20 | [bettercallclaude（fedec65/bettercallclaude）](https://github.com/fedec65/bettercallclaude) | 其他 | 其他 | GitHub 自动采集 | 54 | 2026-12-10 | AGPL-3.0 |
 | 21 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 民商事 | 中国大陆 | 小红书 | 53 | 2026-06-13 | CC BY-NC 4.0（README；GitHub API 显示 NOASSERTION） |
 | 22 | [Greater China Legal（大中华区法律 Agent Skills）](https://github.com/vivy-yi/Greater-China-Legal) | 其他 | 其他 | github检索 | 52 | 2026-08-20 | — |
@@ -137,7 +137,7 @@ tracker/
 | 30 | [类案办案要件指南智能辅助系统（case-type-guide）](https://github.com/CSlawyer1985/case-type-guide) | 司法裁判 | 中国大陆 | github检索 | 21 | 2026-01-24 | MIT（README 标注；GitHub API 未识别） |
 | 31 | [鉴定式刑法案例研习超级工作流（gutachten-criminal-case）](https://github.com/Youchu-lawhub/gutachten-criminal-case) | 刑事 | 中国大陆 | https://legalaiskill.com/推荐 | 20 | 2026-06-15 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
 | 32 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | 非诉业务 | 中国大陆 | 小红书 | 18 | 2026-08-10 | Apache-2.0 |
-| 33 | [西格玛小鬼律师投标工作流](https://github.com/kwf18423059038-pixel/sigma-legal-bid-workflow) | 非诉业务 | 中国大陆 | github检索 | 18 | 2026-09-14 | Apache-2.0 |
+| 33 | [西格玛小鬼律师投标工作流](https://github.com/kwf18423059038-pixel/sigma-legal-bid-workflow) | 非诉业务 | 中国大陆 | github检索 | 17 | 2026-09-14 | Apache-2.0 |
 | 34 | [爽律 Skill（律师专业工作流系统）](https://github.com/zj-ai-lab/shuanglv-legal-skills) | 其他 | 中国大陆 | github检索 | 13 | 2026-08-20 | 文本 CC BY-SA 4.0 / 代码 Apache-2.0（README；GitHub API 未识别） |
 | 35 | [律锥·legalskill（法律技能开源社区）](https://github.com/legalskill/legalskill) | 其他 | 中国大陆 | github检索 | 12 | 2026-06-24 | Apache-2.0（代码）/ CC BY-SA 4.0（内容）双许可 |
 | 36 | [本地法律知识库建设一体化工厂｜legal-kb-builder](https://github.com/Youchu-lawhub/legal-kb-builder) | 法律检索 | 中国大陆 | 小红书 | 10 | 2026-10-11 | CC BY-NC-ND 4.0＋6 附加条款（README；GitHub API 显示 NOASSERTION） |
@@ -160,9 +160,9 @@ tracker/
 | 53 | [法律自助助手 · legal-selfhelp](https://github.com/zzggccqwedsa-afk/legal-selfhelp-skill) | 民商事 | 中国大陆 | github检索 | 2 | 2026-08-01 | — |
 | 54 | [China M&A Legal Skills（中国并购法律 Skill）](https://github.com/12754271-maker/merger-acquisition-skill) | 非诉业务 | 中国大陆 | github检索 | 2 | 2026-07-14 | MIT |
 | 55 | [chinese-civil-litigation-skill（christyxk-ship-it/chinese-civil-litigation-skill）](https://github.com/christyxk-ship-it/chinese-civil-litigation-skill) | 诉讼仲裁 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-01 | Apache-2.0 |
-| 56 | [chinese-law-skills（lttxzmj/chinese-law-skills）](https://github.com/lttxzmj/chinese-law-skills) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-11-17 | MIT |
+| 56 | [chinese-law-skills（lttxzmj/chinese-law-skills）](https://github.com/lttxzmj/chinese-law-skills) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-16 | MIT |
 | 57 | [openlawkit（qwertyzhu/openlawkit）](https://github.com/qwertyzhu/openlawkit) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 2 | 2026-08-29 | Apache-2.0 |
-| 58 | [cn-law-verify（songoao25/cn-law-verify）](https://github.com/songoao25/cn-law-verify) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-14 | MIT |
+| 58 | [cn-law-verify（songoao25/cn-law-verify）](https://github.com/songoao25/cn-law-verify) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-16 | MIT |
 | 59 | [dknowc-legal-assistant（dylanzhangzx/dknowc-legal-assistant）](https://github.com/dylanzhangzx/dknowc-legal-assistant) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-15 | — |
 | 60 | [Chinese Legal Skills（中国诉讼全流程 Skills）](https://github.com/wesky820/Chinese-legal-skills) | 诉讼仲裁 | 中国大陆 | github检索 | 1 | 2026-07-29 | — |
 | 61 | [legal-writing-samples（liujunchao-nju/legal-writing-samples）](https://github.com/liujunchao-nju/legal-writing-samples) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-24 | MIT |
@@ -188,7 +188,7 @@ tracker/
 | 81 | [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite) | 涉外法律 | 其他 | https://legalaiskill.com/推荐 | 0 | 2026-11-29 | CC BY-NC 4.0 + 补充授权（非 OSI 开源；README；GitHub API 显示 NOASSERTION） |
 | 82 | [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop) | 其他 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-12-01 | Apache-2.0（README；GitHub API 显示 NOASSERTION） |
 | 83 | [gxls（Huatao-1/gxls）](https://github.com/Huatao-1/gxls) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-07 | MIT |
-| 84 | [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-14 | — |
+| 84 | [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-16 | — |
 | 85 | [chinese-legal-paper-writing（jyou19750-a11y/chinese-legal-paper-writing）](https://github.com/jyou19750-a11y/chinese-legal-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-02 | — |
 | 86 | [chinese-legal-drafting-skill（haopeiran1/chinese-legal-drafting-skill）](https://github.com/haopeiran1/chinese-legal-drafting-skill) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-11-28 | — |
 | 87 | [cn-scc-filing-skill（dzg1986/cn-scc-filing-skill）](https://github.com/dzg1986/cn-scc-filing-skill) | 合规 | 中国大陆 | GitHub 自动采集 | — | 2026-11-09 | Other |
@@ -202,7 +202,7 @@ tracker/
 | 95 | [legal-skill-forge（dayueyue/legal-skill-forge）](https://github.com/dayueyue/legal-skill-forge) | 其他 | 待确认 | GitHub 自动采集 | — | 2026-12-04 | — |
 | 96 | [anhui-legal-tender-radar（137330246/anhui-legal-tender-radar）](https://github.com/137330246/anhui-legal-tender-radar) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-27 | MIT |
 | 97 | [legal-tender-radar（137330246/legal-tender-radar）](https://github.com/137330246/legal-tender-radar) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-20 | MIT |
-| 98 | [skills（bezierC0/skills）](https://github.com/bezierC0/skills) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-13 | MIT |
+| 98 | [skills（bezierC0/skills）](https://github.com/bezierC0/skills) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-16 | MIT |
 | 99 | [jp-law-search（tsxcn/jp-law-search）](https://github.com/tsxcn/jp-law-search) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-11-17 | MIT |
 | 100 | [uslaw-legal-search（tsxcn/uslaw-legal-search）](https://github.com/tsxcn/uslaw-legal-search) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-11-17 | MIT |
 | 101 | [lawyer-svg-kit（XJHwxjb/lawyer-svg-kit）](https://github.com/XJHwxjb/lawyer-svg-kit) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-16 | MIT |
@@ -319,7 +319,7 @@ GitHub API：https://api.github.com/repos/zubair-trabzada/ai-legal-claude；项�
 - **功能结构**：核心：法律推理/案例分析（次：法律检索、文书/文件起草）；边缘：无
 - **功能分层**：输入：案例检索、法条/法规检索、扩展信息检索、规范效力核验、法律概念理解；处理：要素提取与结构化、争点识别、证据评估、法律解释论证、演绎推理与涵摄、类比与类案比对、归纳提炼裁判规则、规范竞合与冲突解决、风险评估、合规风险识别、判决与结果预测、价值判断；输出：论证链构建、论证强度评估、证据主张映射、风险分级排序、文书起草、文书摘要、术语与文体审校、案件流程规划、期限与计费管理
 - **边缘功能依赖**：无
-- **Star / 最近更新**：1054 / 2026-11-15
+- **Star / 最近更新**：1062 / 2026-11-15
 - **登记来源**：人工调研（登记日期 2026-11-26）
 - **项目入口**：<https://github.com/THUYRan/Legal-Skills-Chinese>
 
@@ -344,7 +344,7 @@ https://github.com/THUYRan/Legal-Skills-Chinese ; https://api.github.com/repos/T
 - **功能结构**：核心：综合技能库/工作流（次：合同审查、合规审查、文书/文件起草、法律检索）；边缘：文书模板库
 - **功能分层**：不适用（技能目录/聚合分发仓库，非单一法律主链路工具）
 - **边缘功能依赖**：文书模板库：本地引擎
-- **Star / 最近更新**：1024 / 2026-12-15
+- **Star / 最近更新**：1027 / 2026-12-16
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-12）
 - **项目入口**：<https://github.com/lawve-ai/awesome-legal-skills>
 
@@ -606,7 +606,7 @@ https://github.com/pa1nrui1/legal-skills ; https://api.github.com/repos/pa1nrui1
 - **功能结构**：核心：法律检索（次：条文/引注核验）；边缘：无
 - **功能分层**：输入：法条/法规检索、规范效力核验
 - **边缘功能依赖**：无
-- **Star / 最近更新**：114 / 2026-10-15
+- **Star / 最近更新**：115 / 2026-10-15
 - **登记来源**：人工调研（登记日期 2026-11-29）
 - **项目入口**：<https://github.com/ZongziForu/cn-law-hub>
 
@@ -753,7 +753,7 @@ GitHub API：https://api.github.com/repos/NEU-ZHA/legal-ai-skills；项目 READM
 - **功能结构**：核心：学术写作支持（次：条文/引注核验）；边缘：无
 - **功能分层**：输出：论证链构建、文书起草、引注核验与规范
 - **边缘功能依赖**：无
-- **Star / 最近更新**：55 / 2026-12-05
+- **Star / 最近更新**：56 / 2026-12-05
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/deborahbennet636-rgb/law-paper-writing>
 
@@ -1117,7 +1117,7 @@ https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review ; https://api.
 - **功能结构**：核心：文书/文件起草；边缘：无
 - **功能分层**：处理：要素提取与结构化、争点识别；输出：文书起草、案件流程规划
 - **边缘功能依赖**：无
-- **Star / 最近更新**：18 / 2026-09-14
+- **Star / 最近更新**：17 / 2026-09-14
 - **登记来源**：人工调研（登记日期 2026-11-26）
 - **项目入口**：<https://github.com/kwf18423059038-pixel/sigma-legal-bid-workflow>
 
@@ -1692,7 +1692,7 @@ GitHub API：https://api.github.com/repos/12754271-maker/merger-acquisition-skil
 - **功能结构**：核心：条文/引注核验（次：法律检索）；边缘：金额计算
 - **功能分层**：输入：规范效力核验；输出：期限与计费管理
 - **边缘功能依赖**：金额计算：本地引擎
-- **Star / 最近更新**：2 / 2026-11-17
+- **Star / 最近更新**：2 / 2026-12-16
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/lttxzmj/chinese-law-skills>
 
@@ -1728,7 +1728,7 @@ GitHub API：https://api.github.com/repos/12754271-maker/merger-acquisition-skil
 - **功能结构**：核心：条文/引注核验（次：法律检索）；边缘：无
 - **功能分层**：输入：规范效力核验
 - **边缘功能依赖**：无
-- **Star / 最近更新**：2 / 2026-12-14
+- **Star / 最近更新**：2 / 2026-12-16
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/songoao25/cn-law-verify>
 
@@ -2314,7 +2314,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 - **功能结构**：核心：数据集/调研工具；边缘：无
 - **功能分层**：不适用（调研登记工具，非主链路法律能力）
 - **边缘功能依赖**：无
-- **Star / 最近更新**：— / 2026-12-14
+- **Star / 最近更新**：— / 2026-12-16
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/MengSu-XJTU/chinese-legal-skills>
 
@@ -2560,7 +2560,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 - **功能结构**：核心：综合技能库/工作流（次：法律检索）；边缘：无
 - **功能分层**：输入：案例检索、法条/法规检索；处理：演绎推理与涵摄；输出：文书起草
 - **边缘功能依赖**：无
-- **Star / 最近更新**：— / 2026-12-13
+- **Star / 最近更新**：— / 2026-12-16
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/bezierC0/skills>
 
@@ -2819,12 +2819,16 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：非诉业务 / 中国大陆
+- **项目形态**：聚合型
 - **核心功能**：商事合同起草审查比对（4）、公司治理股权激励与新公司法（4）、法律尽调与专项核查（3）、私募投融资并购重组与特殊交易（3）、企业合规数据安全与劳动人事（6）、常法意见书与非诉函件（3）、确定性核算与文档脱敏工具（1，含26个CLI子命令），共24项中文非诉技能
 - **能力规模**：7类场景 / 24项技能 / 547文件 / 26个确定性CLI子命令+17组自测
 - **适用场景 / 用户**：中国执业律师与企业法务的非诉实务
 - **外部依赖**：联网核验现行法规/监管口径依赖权威法规数据库与官方渠道（仅发抽象法律概念词，禁外发合同原文）
 - **输入 → 输出**：混合 → 法律文书
 - **接入方式**：其他
+- **功能结构**：核心：综合技能库/工作流（次：合同审查、合规审查、文书/文件起草、法律推理/案例分析）；边缘：金额计算
+- **功能分层**：输入：法条/法规检索；处理：要素提取与结构化、合规风险识别、风险评估；输出：文书起草、风险分级排序
+- **边缘功能依赖**：金额计算：本地引擎
 - **Star / 最近更新**：— / 2026-12-15
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu>
@@ -2843,9 +2847,13 @@ https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&ap
 - **开发主体**：-吴律（Ai严肃使用中
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：审查合同并出具带法条依据和执业安全防护的审查意见,覆盖从定性到交付的完整工作流。当用户说「审合同」「帮我看这份合同」「审查这份协议」「这份合同有没有坑」时触发。内置示范文本对标、结构预检、红线扫描、按合同类型(买卖/租赁/借款/服务/承揽/知产)专项审查、法条锚定、多Agent对抗核验(独立Veri
 - **适用场景 / 用户**：律师合同审查工作流
 - **接入方式**：其他
+- **功能结构**：核心：合同审查（次：法律推理/案例分析、条文/引注核验）；边缘：无
+- **功能分层**：输入：法条/法规检索；处理：要素提取与结构化、争点识别、法律解释论证、风险评估；输出：论证链构建、风险分级排序、文书起草
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-14
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=>
@@ -2864,9 +2872,13 @@ https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW
 - **开发主体**：-吴律（Ai严肃使用中
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：司法裁判 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：用户说「生成法律周报」「帮我筛法院公众号文章」「法律简报」「案例入库」时触发。从四个法院公众号（上海一中院/二中院/山东高法/中国应用法学）文章中用可解释的 k-NN 评分引擎（八判据驱动）筛出 12 条精品（AI+法律 5 + 纯法律 7，AI 部分国外优先），其余实务文章全量入库 IMA 知识库
 - **适用场景 / 用户**：法律从业者资讯周报筛选
 - **接入方式**：其他
+- **功能结构**：核心：其他工具；边缘：网页采集、消息推送
+- **功能分层**：不适用（信息聚合推送类，非法律主链路）
+- **边缘功能依赖**：网页采集：未确认；消息推送：未确认
 - **Star / 最近更新**：— / 2026-12-16
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=>
@@ -2885,9 +2897,13 @@ https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW
 - **开发主体**：-吴律（Ai严肃使用中
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：法律检索 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：研究用户提供的案件材料。输入判决书、合同、法规文本、案件文件，按五层递进产出结构化材料清单：要素提取、出处标注、同类归集、完整性核查、缺口清单。每项标注材料出处，不添加材料外内容，未见的项目标注「材料中未见」。用户说「研究一下这个问题」「帮我研究一下」「整理这份材料」「把这份材料理一下」时触发。
 - **适用场景 / 用户**：律师案件材料研究整理
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：处理：要素提取与结构化、证据评估；输出：证据主张映射
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-03
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=>
@@ -2906,9 +2922,13 @@ https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：1. 庭审前预备训练：在庭前会议、证据交换或开庭前，把案件骨架、诉请、证据和法官可能追问的问题练扎实。案件是否已经立案、起诉状是否符合受理条件不在本技能训练范围内。；2. 诉中一问一答：当用户正在准备开庭、庭审中被问到问题，或拿到法官、法官助理的具体问题时，给出可直接口头回答的版本。；3. 诉讼后期
 - **适用场景 / 用户**：律师庭审问答训练与复盘
 - **接入方式**：其他
+- **功能结构**：核心：诉讼辅助（次：法律推理/案例分析）；边缘：无
+- **功能分层**：输入：事实澄清与发问；处理：争点识别、法律解释论证；输出：论证链构建
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-08
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -2927,9 +2947,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：其他 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：better call ai for law
 - **适用场景 / 用户**：通用法律咨询问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：法律概念理解、事实澄清与发问；处理：法律解释论证；输出：论证链构建
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-09-22
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -2948,9 +2972,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：其他 / 中国大陆
+- **项目形态**：聚合型
 - **核心功能**：根据harvey-lab的专用skill，进行蒸馏改变，适用于ai进行法律框架学习。
 - **适用场景 / 用户**：面向AI的法律框架学习
 - **接入方式**：其他
+- **功能结构**：核心：综合技能库/工作流（次：法律推理/案例分析）；边缘：无
+- **功能分层**：不适用（教学/框架学习类，描述不足以拆解主链路）
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-11-10
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -2969,9 +2997,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：法律检索 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：通过阶梯式搜索，找寻中国法律案例检索
 - **适用场景 / 用户**：中国法律案例检索
 - **接入方式**：其他
+- **功能结构**：核心：法律检索；边缘：无
+- **功能分层**：输入：案例检索
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-16
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -2990,9 +3022,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：聚合型
 - **核心功能**：这不是一套“背法条”的提示词合集。；它更像一个面向中国法场景的 law-as-prompt toolkit：把类案办案要件、常见争点、举证责任、证据清单、裁判风险和下一步行动，拆成 AI 可以稳定调用的问答模块。；目标很简单：；让 AI 先说人话，再讲法律。；让用户先知道“卡点在哪里”，而不是被法条
 - **适用场景 / 用户**：面向普通人的类案裁判问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：法律概念理解；处理：争点识别、证据评估、法律解释论证、风险评估；输出：论证链构建、风险分级排序
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-14
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3011,9 +3047,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：法律检索 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：中国法律问题检索答复与检索纪律融合版（Ultra + Discipline）
 - **适用场景 / 用户**：中国法律问题检索答复
 - **接入方式**：其他
+- **功能结构**：核心：法律检索（次：条文/引注核验）；边缘：无
+- **功能分层**：输入：案例检索、法条/法规检索；输出：引注核验与规范
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-17
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3032,9 +3072,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：中国法下买卖合同纠纷的普通人问答skill，背后是人民法院案例库80个入库案例提炼的裁判规则。用于回答买东西遇到质量问题、卖方不发货、买方不付款、二手车/新车欺诈三倍赔偿、食品十倍赔偿、网购纠纷、跨境买卖、所有权保留、定金与订金、违约金过高、合同解除、检验期间、表见代理、关联公司混同连带、债权转让、
 - **适用场景 / 用户**：面向普通人的买卖合同纠纷问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：法律概念理解；处理：争点识别、类比与类案比对、法律解释论证、风险评估；输出：论证链构建、风险分级排序
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-08-15
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3053,9 +3097,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：中国法下借款合同纠纷的普通人问答skill，背后是人民法院案例库94个入库案例提炼的裁判规则。用于回答朋友借钱、亲戚借款、借条欠条、转账记录、现金交付、利息多少合法、砍头息、担保人要不要还、债权转让后谁还钱、借款算不算夫妻共同债务、公司借款股东要不要还、虚假借款诉讼、套路贷风险、去哪个法院起诉等问题
 - **适用场景 / 用户**：面向普通人的借款合同纠纷问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：法律概念理解；处理：争点识别、类比与类案比对、法律解释论证、风险评估；输出：论证链构建、风险分级排序
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-07-24
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3074,9 +3122,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：劳动法 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：档处理中国劳动合同解除、终止、辞退、裁员、离职问题时——包括协商解除、员工辞职、被迫解除、试用期不合格、严重违纪、严重失职、不胜任工作、医疗期、客观情况重大变化、经济性裁员、合同到期终止,三期/工伤/职业病/高管/工会干部/派遣/平台/外籍/超龄等特殊身份;或需要计算 N/N+1/2N 经济补偿、评
 - **适用场景 / 用户**：劳动合同解除补偿与仲裁咨询
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：金额计算
+- **功能分层**：输入：法律概念理解；处理：法律解释论证、风险评估；输出：风险分级排序
+- **边缘功能依赖**：金额计算：未确认
 - **Star / 最近更新**：— / 2026-12-09
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3095,9 +3147,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：Word 合同审查与修订批注工作流（docx-contract-review）
 - **适用场景 / 用户**：Word合同审查修订批注
 - **接入方式**：其他
+- **功能结构**：核心：合同审查；边缘：格式转换/Office 编辑
+- **功能分层**：处理：要素提取与结构化、争点识别、风险评估；输出：文书起草
+- **边缘功能依赖**：格式转换/Office 编辑：未确认
 - **Star / 最近更新**：— / 2026-12-16
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3116,9 +3172,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：其他 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：法学学习的常驻教学助手，覆盖课程设计、教学大纲、课堂讨论、案例选用、作业与考核设计、讲义与标准答案撰写
 - **适用场景 / 用户**：法学教学与课程设计助手
 - **接入方式**：其他
+- **功能结构**：核心：其他工具；边缘：无
+- **功能分层**：不适用（教学类，非实务主链路）
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-10-24
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3137,9 +3197,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：使用本技能时，你要站在中国诉讼或仲裁案件中“对方律师”的位置，专门寻找用户材料中最容易被攻击、拆穿、削弱的地方。目标不是安慰作者，也不是温和润色，而是判断对方如何打掉这套主张。；除非用户另有要求，一律使用简体中文。
 - **适用场景 / 用户**：诉讼抗辩红队攻击演练
 - **接入方式**：其他
+- **功能结构**：核心：诉讼辅助（次：法律推理/案例分析）；边缘：无
+- **功能分层**：处理：争点识别、证据评估、法律解释论证；输出：论证链构建、论证强度评估
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-14
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3158,9 +3222,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：中国房屋租赁合同纠纷法律咨询与案件初筛，综合裁判要件和律师办案方法。用于房东、租客、次承租人、房屋受让人就租赁合同成立与效力、欠租、交付、维修、减租、押金、装修、转租、一房数租、房屋买卖、优先购买或承租、合同解除、退房腾退、占有使用费、违约金、损害赔偿、诉讼或仲裁等问题进行一问一答咨询、材料审查、证
 - **适用场景 / 用户**：房东租客租赁纠纷问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：法律概念理解、事实澄清与发问；处理：争点识别、证据评估、法律解释论证；输出：论证链构建
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-08-20
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3179,9 +3247,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：司法裁判 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：每日对法律动态进行速览
 - **适用场景 / 用户**：法律动态每日速览
 - **接入方式**：其他
+- **功能结构**：核心：其他工具；边缘：消息推送
+- **功能分层**：不适用（信息聚合推送类，非法律主链路）
+- **边缘功能依赖**：消息推送：未确认
 - **Star / 最近更新**：— / 2026-12-14
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3200,9 +3272,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：法律检索 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：法律检索透明纪律。调用任何法律数据库 / 法律 MCP / 法律检索 API 检索案例与法规时，强制执行五道纪律——定性矩阵、计划门、参数显式化、查询→命中对照表、原文引用，把检索黑箱逼成可检查工件。当需要用检索工具做类案或法规检索、审查 AI 的检索过程与结果、检索结论受案由定性影响、或用户要求"
 - **适用场景 / 用户**：类案法规检索纪律审查
 - **接入方式**：其他
+- **功能结构**：核心：法律检索（次：条文/引注核验）；边缘：无
+- **功能分层**：输入：案例检索、法条/法规检索；输出：引注核验与规范
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-16
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3221,9 +3297,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：其他 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：适用于回答法律问题、分析案件策略、起草法律文书、处理诉讼或仲裁问题，以及用户陈述可能存在事实争议、证据缺失、自造法律术语、诱导性前提、单方叙事或强行要求得出特定法律结论的场景。
 - **适用场景 / 用户**：法律问答与案件策略把关
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析（次：文书/文件起草）；边缘：无
+- **功能分层**：输入：法律概念理解、事实澄清与发问；处理：争点识别、法律解释论证；输出：论证链构建、文书起草
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-14
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3242,9 +3322,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：民商事 / 中国大陆
+- **项目形态**：聚合型
 - **核心功能**：这是一个面向中国民商事争议问答的裁判规则 skill 集合。每个 skill 对应一个具体案由，背后以人民法院案例库入库案例提炼的裁判规则为支撑，把专业裁判要旨转化为普通人听得懂、能行动的法律问答。
 - **适用场景 / 用户**：面向普通人的民商事纠纷问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：案例检索、法律概念理解；处理：类比与类案比对、争点识别、法律解释论证；输出：论证链构建
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-12-14
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3263,9 +3347,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：刑事 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：蒸馏自罗翔使用ai的流程，让ai自审式进化，更精准的问答。
 - **适用场景 / 用户**：蒸馏罗翔流程的刑法问答
 - **接入方式**：其他
+- **功能结构**：核心：法律推理/案例分析；边缘：无
+- **功能分层**：输入：法律概念理解、事实澄清与发问；处理：法律解释论证；输出：论证链构建
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-10-27
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3284,9 +3372,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：一个真正审核你材料的人员
 - **适用场景 / 用户**：诉讼材料审核把关
 - **接入方式**：其他
+- **功能结构**：核心：诉讼辅助；边缘：无
+- **功能分层**：处理：要素提取与结构化、证据评估；输出：风险分级排序
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-08-18
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=>
@@ -3305,9 +3397,13 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 - **开发主体**：Kate的跨境AI学习笔记
 - **产品 / 平台**：RedSkill（小红书技能商店）
 - **领域 / 法域**：诉讼仲裁 / 中国大陆
+- **项目形态**：单一功能
 - **核心功能**：用于中国大陆民商事案件的庭前预演与风险倒推，默认先进入交互引导模式，帮助律师、法学生选择快速体检、标准预演、深度打磨、单点训练或实战手册整理。聚焦一审准备，优先覆盖合同纠纷、公司纠纷和一般侵权。当用户提供脱敏案情、证据目录、起诉或答辩思路，想做争议焦点归纳、程序闸门筛查、请求权基础拆解、举证责任与证
 - **适用场景 / 用户**：律师与法学生庭前预演
 - **接入方式**：其他
+- **功能结构**：核心：诉讼辅助（次：法律推理/案例分析）；边缘：无
+- **功能分层**：输入：事实澄清与发问；处理：争点识别、证据评估、法律解释论证、演绎推理与涵摄、风险评估；输出：论证链构建、文书起草
+- **边缘功能依赖**：无
 - **Star / 最近更新**：— / 2026-08-13
 - **登记来源**：人工调研（登记日期 2026-12-17）
 - **项目入口**：<https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=>
