@@ -1,6 +1,6 @@
 # 中国法律 AI Skills Tracker 数据集
 
-> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-23 21:09:33）。共收录 **144** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **69** 个。
+> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-24 13:14:02）。共收录 **146** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **71** 个。
 >
 > 本清单仅作调研索引，不构成法律意见；自动采集条目的领域与法域标注尚未人工复核，各项目输出均需由执业人员复核。
 
@@ -54,14 +54,14 @@ tracker/
 
 ## 概览
 
-- 收录项目：**144** 个（人工调研 75 个、自动采集 69 个）
-- Star 合计：**9,534**
-- 来源分布：GitHub 自动采集 69 个、小红书 34 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、WorkBuddy技能商店 6 个
-- 领域分布：其他 52 个、法律检索 22 个、非诉业务 21 个、民商事 13 个、诉讼仲裁 12 个、合规 6 个、司法裁判 5 个、劳动法 5 个、涉外法律 3 个、刑事 2 个、知识产权 2 个、行政 1 个
-- 法域分布：中国大陆 117 个、其他 20 个、待确认 6 个、— 1 个
-- 核心功能分布（按主能力标签）：综合技能库/工作流 28 个、法律推理/案例分析 25 个、法律检索 18 个、其他工具 14 个、合同审查 13 个、文书/文件起草 9 个、诉讼辅助 9 个、法规库/知识库 8 个、学术写作支持 7 个、合规审查 6 个、条文/引注核验 3 个、数据集/调研工具 2 个、诉讼可视化 1 个、法律翻译 1 个
+- 收录项目：**146** 个（人工调研 75 个、自动采集 71 个）
+- Star 合计：**9,554**
+- 来源分布：GitHub 自动采集 71 个、小红书 34 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、WorkBuddy技能商店 6 个
+- 领域分布：其他 52 个、法律检索 22 个、非诉业务 22 个、诉讼仲裁 13 个、民商事 13 个、合规 6 个、司法裁判 5 个、劳动法 5 个、涉外法律 3 个、刑事 2 个、知识产权 2 个、行政 1 个
+- 法域分布：中国大陆 118 个、其他 21 个、待确认 6 个、— 1 个
+- 核心功能分布（按主能力标签）：综合技能库/工作流 28 个、法律推理/案例分析 25 个、法律检索 18 个、合同审查 14 个、其他工具 14 个、诉讼辅助 10 个、文书/文件起草 9 个、法规库/知识库 8 个、学术写作支持 7 个、合规审查 6 个、条文/引注核验 3 个、数据集/调研工具 2 个、诉讼可视化 1 个、法律翻译 1 个
 - 边缘功能频次（辅助性能力，含 OCR 等文档处理环节）：格式转换/Office 编辑 23 个、OCR/文档解析 11 个、网页采集 9 个、金额计算 6 个、文书模板库 5 个、消息推送 5 个、统计/可视化 3 个
-- 功能分层覆盖：主链路条目 123 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 21 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
+- 功能分层覆盖：主链路条目 125 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 21 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
 - 数据文件：`data/tracker.json`（主数据）、`data/tracker.csv`（Excel 兼容）、`data/snapshots/`（按日快照）、`data/changes.log`（变更日志）、`index.html`（可视化页面）
 - 运行状态：每日 09:00 自动化运行；已登记项目的 Star 与推送时间每日自动比对更新，全程记录于 `changes.log`
 
@@ -71,34 +71,34 @@ tracker/
 
 - **核心功能标签 / 次级功能标签**：主能力单选 + 次要组成，构成法律 AI 主链路的能力；领域分布统计以主标签为准。主标签 14 类白名单：法律推理/案例分析、法律检索、条文/引注核验、合同审查、文书/文件起草、合规审查、法规库/知识库、法律翻译、学术写作支持、诉讼辅助、诉讼可视化、综合技能库/工作流、数据集/调研工具、其他工具。
 - **边缘功能 + 边缘功能依赖**：OCR/文档解析、格式转换/Office 编辑、网页采集、消息推送、金额计算、文书模板库等辅助环节单独登记（不参与功能分层，不混入法律能力统计），并逐项标注实现依赖（本地引擎 / 外部 API / 付费接口 / 未确认——描述未说明处如实标「未确认」）。
-- **项目形态**：区分「单一功能」（99 个）与「聚合型」（45 个）。聚合型指多技能集合、目录站或大颗粒度套件（如 Legal SkillHub、CRE Agent Skills、Claude for Legal 中国法版本、Greater China Legal），统计口径与单一功能 Skill 区分，按子技能抽样拆分登记留待人工复核。
+- **项目形态**：区分「单一功能」（100 个）与「聚合型」（46 个）。聚合型指多技能集合、目录站或大颗粒度套件（如 Legal SkillHub、CRE Agent Skills、Claude for Legal 中国法版本、Greater China Legal），统计口径与单一功能 Skill 区分，按子技能抽样拆分登记留待人工复核。
 - **功能分层**（三层体系，参照 [Legal-Skills-Chinese](https://github.com/THUYRan/Legal-Skills-Chinese) 的「输入 → 处理 → 输出」架构）：输入层=信息检索（案例检索、法条/法规检索、扩展信息检索、规范效力核验、法律概念理解、事实澄清与发问）；处理层=事实与要素处理、法律解释、法律推理、风险评估与价值判断（要素提取与结构化、争点识别、证据评估、法律解释论证、演绎推理与涵摄、类比与类案比对、归纳提炼裁判规则、规范竞合与冲突解决、风险评估、合规风险识别、判决与结果预测、价值判断）；输出层=论证组织与评估、文书与事务管理（论证链构建、论证强度评估、证据主张映射、风险分级排序、文书起草、文书摘要、术语与文体审校、引注核验与规范、案件流程规划、期限与计费管理）。每个项目按其实际具备的能力拆入对应层；非主链路工具（目录站、素材库、调研登记、教学/元工具等）标「不适用」（当前 21 条）。
 
 ### 三层功能覆盖频次（输入 → 处理 → 输出）
 
-- **输入层 · 信息检索**：法条/法规检索 59、案例检索 39、扩展信息检索 18、规范效力核验 16、法律概念理解 16、事实澄清与发问 10
-- **处理层 · 事实处理/解释/推理/风险评估**：要素提取与结构化 62、风险评估 53、法律解释论证 34、演绎推理与涵摄 33、争点识别 31、合规风险识别 21、证据评估 15、类比与类案比对 11、规范竞合与冲突解决 6、归纳提炼裁判规则 3、价值判断 2、判决与结果预测 1
-- **输出层 · 论证组织/文书与事务**：文书起草 69、论证链构建 40、风险分级排序 30、引注核验与规范 15、案件流程规划 14、术语与文体审校 7、论证强度评估 4、期限与计费管理 4、证据主张映射 2、文书摘要 2
+- **输入层 · 信息检索**：法条/法规检索 60、案例检索 40、扩展信息检索 18、法律概念理解 17、规范效力核验 16、事实澄清与发问 11
+- **处理层 · 事实处理/解释/推理/风险评估**：要素提取与结构化 63、风险评估 55、法律解释论证 35、演绎推理与涵摄 33、争点识别 31、合规风险识别 22、证据评估 16、类比与类案比对 11、规范竞合与冲突解决 6、归纳提炼裁判规则 3、价值判断 2、判决与结果预测 1
+- **输出层 · 论证组织/文书与事务**：文书起草 71、论证链构建 41、风险分级排序 31、案件流程规划 15、引注核验与规范 15、术语与文体审校 7、期限与计费管理 5、论证强度评估 4、文书摘要 3、证据主张映射 2
 
 ### 领域 × 核心功能交叉表
 
 行=法律领域，列=核心功能标签，单元格为条目数（空白为 0）。用于定位「领域 × 功能」覆盖缺口：
 
-| 核心功能 \ 领域 | 其他 | 法律检索 | 非诉业务 | 民商事 | 诉讼仲裁 | 合规 | 司法裁判 | 劳动法 | 涉外法律 | 刑事 | 知识产权 | 行政 |
+| 核心功能 \ 领域 | 其他 | 法律检索 | 非诉业务 | 诉讼仲裁 | 民商事 | 合规 | 司法裁判 | 劳动法 | 涉外法律 | 刑事 | 知识产权 | 行政 |
 |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 综合技能库/工作流 | 21 |   | 6 |   |   |   |   |   |   |   | 1 |   |
-| 法律推理/案例分析 | 8 | 1 |   | 8 | 1 |   | 1 | 3 |   | 2 |   | 1 |
-| 法律检索 | 1 | 14 |   | 1 |   | 1 | 1 |   |   |   |   |   |
+| 法律推理/案例分析 | 8 | 1 |   | 1 | 8 |   | 1 | 3 |   | 2 |   | 1 |
+| 法律检索 | 1 | 14 |   |   | 1 | 1 | 1 |   |   |   |   |   |
+| 合同审查 |   |   | 11 |   | 3 |   |   |   |   |   |   |   |
 | 其他工具 | 10 |   |   |   |   |   | 2 |   | 1 |   | 1 |   |
-| 合同审查 |   |   | 10 | 3 |   |   |   |   |   |   |   |   |
-| 文书/文件起草 | 1 |   | 5 |   | 2 |   | 1 |   |   |   |   |   |
-| 诉讼辅助 |   |   |   | 1 | 7 |   |   |   | 1 |   |   |   |
+| 诉讼辅助 |   |   |   | 8 | 1 |   |   |   | 1 |   |   |   |
+| 文书/文件起草 | 1 |   | 5 | 2 |   |   | 1 |   |   |   |   |   |
 | 法规库/知识库 | 2 | 5 |   |   |   |   |   | 1 |   |   |   |   |
 | 学术写作支持 | 7 |   |   |   |   |   |   |   |   |   |   |   |
 | 合规审查 |   |   |   |   |   | 5 |   | 1 |   |   |   |   |
-| 条文/引注核验 |   | 2 |   |   | 1 |   |   |   |   |   |   |   |
+| 条文/引注核验 |   | 2 |   | 1 |   |   |   |   |   |   |   |   |
 | 数据集/调研工具 | 2 |   |   |   |   |   |   |   |   |   |   |   |
-| 诉讼可视化 |   |   |   |   | 1 |   |   |   |   |   |   |   |
+| 诉讼可视化 |   |   |   | 1 |   |   |   |   |   |   |   |   |
 | 法律翻译 |   |   |   |   |   |   |   |   | 1 |   |   |   |
 
 ## 快速索引
@@ -108,9 +108,9 @@ tracker/
 | 1 | [AI Legal Assistant（AI 法律助手 Skill）](https://github.com/zubair-trabzada/ai-legal-claude) | 其他 | 其他 | https://legalaiskill.com/推荐 | 1873 | 2026-03-27 | — |
 | 2 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | 其他 | 中国大陆 | 小红书 | 1081 | 2026-11-15 | CC BY-NC-ND 4.0 |
 | 3 | [awesome-legal-skills（lawve-ai/awesome-legal-skills）](https://github.com/lawve-ai/awesome-legal-skills) | 其他 | 其他 | GitHub 自动采集 | 1040 | 2026-12-19 | Other |
-| 4 | [devnors-data-mcp（DevnorsAI/devnors-data-mcp）](https://github.com/DevnorsAI/devnors-data-mcp) | 法律检索 | 中国大陆 | GitHub 自动采集 | 978 | 2026-12-22 | MIT |
+| 4 | [devnors-data-mcp（DevnorsAI/devnors-data-mcp）](https://github.com/DevnorsAI/devnors-data-mcp) | 法律检索 | 中国大陆 | GitHub 自动采集 | 983 | 2026-12-22 | MIT |
 | 5 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | 其他 | 中国大陆 | 小红书 | 957 | 2026-09-28 | Apache-2.0 |
-| 6 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 869 | 2026-12-16 | MIT / CC-BY-NC（按技能区分） |
+| 6 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 880 | 2026-12-23 | MIT / CC-BY-NC（按技能区分） |
 | 7 | [Contract Review Pro（专业合同审核 Skill）](https://github.com/CSlawyer1985/contract-review-pro) | 非诉业务 | 中国大陆 | github检索 | 319 | 2026-08-14 | MIT（README 标注；GitHub API 未识别） |
 | 8 | [legal-ai-skills（rohasnagpal/legal-ai-skills）](https://github.com/rohasnagpal/legal-ai-skills) | 其他 | 其他 | GitHub 自动采集 | 226 | 2026-12-07 | MIT |
 | 9 | [China Lawyer Analyst（中国法律分析 Skill）](https://github.com/CSlawyer1985/china-lawyer-analyst) | 其他 | 中国大陆 | github检索 | 215 | 2026-02-02 | MIT（README 标注；GitHub API 未识别） |
@@ -124,18 +124,18 @@ tracker/
 | 17 | [民法典请求权基础鉴定式案例研习 Skill（gutachten-civil-case）](https://github.com/Youchu-lawhub/gutachten-civil-case) | 民商事 | 中国大陆 | https://legalaiskill.com/推荐 | 91 | 2026-08-01 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
 | 18 | [Legal AI Skills（法律 AI 技能集）](https://github.com/NEU-ZHA/legal-ai-skills) | 其他 | 中国大陆 | github检索 | 72 | 2026-11-25 | MIT（GitHub API 识别；随附《法学引注手册》保留自身版权，见 NOTICE.md） |
 | 19 | [dingduff-public（DingDuff/dingduff-public）](https://github.com/DingDuff/dingduff-public) | 法律检索 | 其他 | GitHub 自动采集 | 66 | 2026-12-13 | Other |
-| 20 | [law-paper-writing（deborahbennet636-rgb/law-paper-writing）](https://github.com/deborahbennet636-rgb/law-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | 59 | 2026-12-05 | Other |
+| 20 | [law-paper-writing（deborahbennet636-rgb/law-paper-writing）](https://github.com/deborahbennet636-rgb/law-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | 60 | 2026-12-05 | Other |
 | 21 | [bettercallclaude（fedec65/bettercallclaude）](https://github.com/fedec65/bettercallclaude) | 其他 | 其他 | GitHub 自动采集 | 54 | 2026-12-10 | AGPL-3.0 |
 | 22 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 民商事 | 中国大陆 | 小红书 | 53 | 2026-06-13 | CC BY-NC 4.0（README；GitHub API 显示 NOASSERTION） |
-| 23 | [legal-research-skills（danepps/legal-research-skills）](https://github.com/danepps/legal-research-skills) | 其他 | 其他 | GitHub 自动采集 | 53 | 2026-12-20 | MIT |
+| 23 | [legal-research-skills（danepps/legal-research-skills）](https://github.com/danepps/legal-research-skills) | 其他 | 其他 | GitHub 自动采集 | 53 | 2026-12-23 | MIT |
 | 24 | [Greater China Legal（大中华区法律 Agent Skills）](https://github.com/vivy-yi/Greater-China-Legal) | 其他 | 其他 | github检索 | 52 | 2026-08-20 | — |
 | 25 | [Legal SkillHub（法律 Skill 聚合站）](https://github.com/CSlawyer1985/legal-skillhub) | 其他 | 中国大陆 | github检索 | 51 | 2026-12-15 | 见各 Skill 单独许可（README 标注） |
 | 26 | [优秀裁判文书 Skill](https://github.com/CSlawyer1985/excellent-judgment-doc-skill) | 司法裁判 | 中国大陆 | github检索 | 43 | 2026-02-08 | MIT（README 标注；GitHub API 未识别） |
 | 27 | [Legal Document Assistant（中国法律文书撰写助手）](https://github.com/fayayy888/legal-document-assistant) | 诉讼仲裁 | 中国大陆 | github检索 | 37 | 2026-06-24 | — |
 | 28 | [中国民商事诉讼工具箱（cn-litigation-toolkit）](https://github.com/Youchu-lawhub/cn-litigation-toolkit) | 诉讼仲裁 | 中国大陆 | github检索 | 35 | 2026-07-11 | CC BY-NC-ND 4.0（README；GitHub API 显示 NOASSERTION） |
 | 29 | [refine-legal-chinese（katejianglaw/refine-legal-chinese）](https://github.com/katejianglaw/refine-legal-chinese) | 其他 | 中国大陆 | GitHub 自动采集 | 31 | 2026-08-17 | Other |
-| 30 | [Legal Agent Skills](https://github.com/Decikingship/legal-agent-skills) | 其他 | 中国大陆 | github检索 | 24 | 2026-10-14 | MIT |
-| 31 | [china-laws（whthomas/china-laws）](https://github.com/whthomas/china-laws) | 法律检索 | 中国大陆 | GitHub 自动采集 | 24 | 2026-12-22 | MIT |
+| 30 | [china-laws（whthomas/china-laws）](https://github.com/whthomas/china-laws) | 法律检索 | 中国大陆 | GitHub 自动采集 | 25 | 2026-12-23 | MIT |
+| 31 | [Legal Agent Skills](https://github.com/Decikingship/legal-agent-skills) | 其他 | 中国大陆 | github检索 | 24 | 2026-10-14 | MIT |
 | 32 | [类案办案要件指南智能辅助系统（case-type-guide）](https://github.com/CSlawyer1985/case-type-guide) | 司法裁判 | 中国大陆 | github检索 | 21 | 2026-01-24 | MIT（README 标注；GitHub API 未识别） |
 | 33 | [鉴定式刑法案例研习超级工作流（gutachten-criminal-case）](https://github.com/Youchu-lawhub/gutachten-criminal-case) | 刑事 | 中国大陆 | https://legalaiskill.com/推荐 | 20 | 2026-06-15 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
 | 34 | [PE/VC 交易文件审阅 Skill](https://github.com/hoangkiann-debug/PE_VC_transaction_docs_review) | 非诉业务 | 中国大陆 | 小红书 | 18 | 2026-08-10 | Apache-2.0 |
@@ -168,87 +168,89 @@ tracker/
 | 61 | [dknowc-legal-assistant（dylanzhangzx/dknowc-legal-assistant）](https://github.com/dylanzhangzx/dknowc-legal-assistant) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-23 | — |
 | 62 | [legal-writing-deai（qwertyzhu/legal-writing-deai）](https://github.com/qwertyzhu/legal-writing-deai) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-13 | Apache-2.0 |
 | 63 | [cn-law-paper-studio（wesky820/cn-law-paper-studio）](https://github.com/wesky820/cn-law-paper-studio) | 其他 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-14 | MIT |
-| 64 | [Chinese Legal Skills（中国诉讼全流程 Skills）](https://github.com/wesky820/Chinese-legal-skills) | 诉讼仲裁 | 中国大陆 | github检索 | 1 | 2026-07-29 | — |
-| 65 | [legal-writing-samples（liujunchao-nju/legal-writing-samples）](https://github.com/liujunchao-nju/legal-writing-samples) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-24 | MIT |
-| 66 | [contract-review-checklist（liujunchao-nju/contract-review-checklist）](https://github.com/liujunchao-nju/contract-review-checklist) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-24 | MIT |
-| 67 | [legal-literature-analysis（jm2332855007/legal-literature-analysis）](https://github.com/jm2332855007/legal-literature-analysis) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-10-19 | — |
-| 68 | [dknowc-trusted-search（dylanzhangzx/dknowc-trusted-search）](https://github.com/dylanzhangzx/dknowc-trusted-search) | 法律检索 | 中国大陆 | GitHub 自动采集 | 1 | 2026-12-23 | MIT |
-| 69 | [legal-case-matching（symbolccc/legal-case-matching）](https://github.com/symbolccc/legal-case-matching) | 司法裁判 | 中国大陆 | GitHub 自动采集 | 1 | 2026-12-02 | MIT |
-| 70 | [my-skills（dainch/my-skills）](https://github.com/dainch/my-skills) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-04 | MIT |
-| 71 | [contract-redflag（zhbehx/contract-redflag）](https://github.com/zhbehx/contract-redflag) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-10-28 | MIT |
-| 72 | [Chinese-Legal-Provisions-Memorization-Tool（dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool）](https://github.com/dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-14 | — |
-| 73 | [law-exam-prep（star1-top/law-exam-prep）](https://github.com/star1-top/law-exam-prep) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-12-17 | MIT |
-| 74 | [legal-agent（xiaobuqiao710-cmd/legal-agent）](https://github.com/xiaobuqiao710-cmd/legal-agent) | 诉讼仲裁 | 待确认 | GitHub 自动采集 | 1 | 2026-12-23 | MIT |
-| 75 | [Legal IP Skills CN](https://github.com/wenxin097-ship-it/legal-ip-skills-cn) | 知识产权 | 中国大陆 | github检索 | 0 | 2026-06-16 | — |
-| 76 | [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai) | 民商事 | 中国大陆 | 小红书 | — | — | — |
-| 77 | [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot) | 劳动法 | 中国大陆 | 小红书 | — | — | — |
-| 78 | Legal Logic Analysis（legal-logic-analysis） | 其他 | — | WorkBuddy技能商店 | — | — | — |
-| 79 | 合同审查（contract-check） | 非诉业务 | 中国大陆 | WorkBuddy技能商店 | — | — | MIT（SKILL.md frontmatter 标注） |
-| 80 | 法律研究（legal-research-skill） | 法律检索 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
-| 81 | 用工文件劳动法合规审查（employment-contract-compliance-review） | 劳动法 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
-| 82 | 基于「AI工程造价+法律知识（ai-engineering-legal-knowledge） | 其他 | 中国大陆 | WorkBuddy技能商店 | — | — | MIT-0（SKILL.md frontmatter 标注） |
-| 83 | 企业常法合规核心方法论（enterprise-compliance-counsel） | 合规 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
-| 84 | [Chinese Legal Codex Skills（中国法律 Codex Skills）](https://github.com/yiw62455-bit/cn-legal-codex-claude-skills) | 诉讼仲裁 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-06-11 | MIT |
-| 85 | [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite) | 涉外法律 | 其他 | https://legalaiskill.com/推荐 | 0 | 2026-11-29 | CC BY-NC 4.0 + 补充授权（非 OSI 开源；README；GitHub API 显示 NOASSERTION） |
-| 86 | [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop) | 其他 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-12-01 | Apache-2.0（README；GitHub API 显示 NOASSERTION） |
-| 87 | [gxls（Huatao-1/gxls）](https://github.com/Huatao-1/gxls) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-07 | MIT |
-| 88 | [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-20 | — |
-| 89 | [chinese-legal-paper-writing（jyou19750-a11y/chinese-legal-paper-writing）](https://github.com/jyou19750-a11y/chinese-legal-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-02 | — |
-| 90 | [chinese-legal-drafting-skill（haopeiran1/chinese-legal-drafting-skill）](https://github.com/haopeiran1/chinese-legal-drafting-skill) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-11-28 | — |
-| 91 | [cn-scc-filing-skill（dzg1986/cn-scc-filing-skill）](https://github.com/dzg1986/cn-scc-filing-skill) | 合规 | 中国大陆 | GitHub 自动采集 | — | 2026-11-09 | Other |
-| 92 | [legal-article-retrieval-kimi-webbridge（Z-rrsss/legal-article-retrieval-kimi-webbridge）](https://github.com/Z-rrsss/legal-article-retrieval-kimi-webbridge) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-10-18 | — |
-| 93 | [labor-law-cn（yizhi-shi/labor-law-cn）](https://github.com/yizhi-shi/labor-law-cn) | 劳动法 | 中国大陆 | GitHub 自动采集 | — | 2026-11-10 | Other |
-| 94 | [chinese-law-agent（lizhengyang-byte/chinese-law-agent）](https://github.com/lizhengyang-byte/chinese-law-agent) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-04 | — |
-| 95 | [property-fee-lawsuit-defense（liudehuaddgg/property-fee-lawsuit-defense）](https://github.com/liudehuaddgg/property-fee-lawsuit-defense) | 诉讼仲裁 | 中国大陆 | GitHub 自动采集 | — | 2026-10-26 | MIT |
-| 96 | [contract-legal-review（827827sy-design/contract-legal-review）](https://github.com/827827sy-design/contract-legal-review) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-10-13 | MIT |
-| 97 | [china-law-verified（gelibing8-rgb/china-law-verified）](https://github.com/gelibing8-rgb/china-law-verified) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-09-30 | MIT |
-| 98 | [interview-guide-maker（nemoyang9616811/interview-guide-maker）](https://github.com/nemoyang9616811/interview-guide-maker) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-04 | MIT |
-| 99 | [legal-skill-forge（dayueyue/legal-skill-forge）](https://github.com/dayueyue/legal-skill-forge) | 其他 | 待确认 | GitHub 自动采集 | — | 2026-12-04 | — |
-| 100 | [anhui-legal-tender-radar（137330246/anhui-legal-tender-radar）](https://github.com/137330246/anhui-legal-tender-radar) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-27 | MIT |
-| 101 | [legal-tender-radar（137330246/legal-tender-radar）](https://github.com/137330246/legal-tender-radar) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-20 | MIT |
-| 102 | [skills（bezierC0/skills）](https://github.com/bezierC0/skills) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-18 | MIT |
-| 103 | [jp-law-search（tsxcn/jp-law-search）](https://github.com/tsxcn/jp-law-search) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-11-17 | MIT |
-| 104 | [uslaw-legal-search（tsxcn/uslaw-legal-search）](https://github.com/tsxcn/uslaw-legal-search) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-11-17 | MIT |
-| 105 | [lawyer-svg-kit（XJHwxjb/lawyer-svg-kit）](https://github.com/XJHwxjb/lawyer-svg-kit) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-16 | MIT |
-| 106 | [company-dd-report（qin-221/company-dd-report）](https://github.com/qin-221/company-dd-report) | 非诉业务 | 待确认 | GitHub 自动采集 | — | 2026-11-09 | MIT |
-| 107 | [patent-query-skills（freshrainny/patent-query-skills）](https://github.com/freshrainny/patent-query-skills) | 知识产权 | 中国大陆 | GitHub 自动采集 | — | 2026-10-30 | — |
-| 108 | [ExpatRights（ExpatRights/ExpatRights）](https://github.com/ExpatRights/ExpatRights) | 涉外法律 | 中国大陆 | GitHub 自动采集 | — | 2026-09-08 | — |
-| 109 | [china-legal-ai-skills（ahussnain58k-droid/china-legal-ai-skills）](https://github.com/ahussnain58k-droid/china-legal-ai-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-07-10 | — |
-| 110 | [compare-contract-risk-migration-skill（liusite66-dev/compare-contract-risk-migration-skill）](https://github.com/liusite66-dev/compare-contract-risk-migration-skill) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-08-25 | MIT |
-| 111 | [china-civil-code（Jack13998/china-civil-code）](https://github.com/Jack13998/china-civil-code) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-12-09 | MIT |
-| 112 | [law-exam-review-skill（ZHOUqiyue666/law-exam-review-skill）](https://github.com/ZHOUqiyue666/law-exam-review-skill) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | MIT |
-| 113 | [china-legal-advisor（RayShaw86/china-legal-advisor）](https://github.com/RayShaw86/china-legal-advisor) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | — |
-| 114 | [cn-legal-omniskill（rebeccareyesfsx-cmd/cn-legal-omniskill）](https://github.com/rebeccareyesfsx-cmd/cn-legal-omniskill) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | — |
-| 115 | [International-Water-Law-skill（guoyu010114/International-Water-Law-skill）](https://github.com/guoyu010114/International-Water-Law-skill) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-12-14 | MIT |
-| 116 | [cn-nonlit-legal-skills（wesky820/cn-nonlit-legal-skills）](https://github.com/wesky820/cn-nonlit-legal-skills) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-12-15 | Apache-2.0 |
-| 117 | [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 非诉业务 | 中国大陆 | 小红书 | — | 2026-12-15 | — |
-| 118 | [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
-| 119 | [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 司法裁判 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
-| 120 | [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-03 | — |
-| 121 | [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-12-08 | — |
-| 122 | [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-09-22 | — |
-| 123 | [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-11-10 | — |
-| 124 | [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
-| 125 | [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
-| 126 | [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-17 | — |
-| 127 | [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-08-15 | — |
-| 128 | [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-07-24 | — |
-| 129 | [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 劳动法 | 中国大陆 | 小红书 | — | 2026-12-09 | — |
-| 130 | [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
-| 131 | [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-10-24 | — |
-| 132 | [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
-| 133 | [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-08-20 | — |
-| 134 | [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 司法裁判 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
-| 135 | [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
-| 136 | [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
-| 137 | [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
-| 138 | [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 刑事 | 中国大陆 | 小红书 | — | 2026-10-27 | — |
-| 139 | [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-08-18 | — |
-| 140 | [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-08-13 | — |
-| 141 | [life-bargaining-handbook-us（LeonMa199401/life-bargaining-handbook-us）](https://github.com/LeonMa199401/life-bargaining-handbook-us) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-17 | MIT |
-| 142 | [youren-bianwu-dual-use-verifier（Yorenke/youren-bianwu-dual-use-verifier）](https://github.com/Yorenke/youren-bianwu-dual-use-verifier) | 合规 | 中国大陆 | GitHub 自动采集 | — | 2026-12-22 | Other |
-| 143 | [multi-agent-collaboration（xiaobuqiao710-cmd/multi-agent-collaboration）](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration) | 其他 | 待确认 | GitHub 自动采集 | — | 2026-12-23 | — |
-| 144 | [benriya-skills（bezierC0/benriya-skills）](https://github.com/bezierC0/benriya-skills) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-22 | MIT |
+| 64 | [au-lawyer-complaint-skill（Reggie-Ashworth/au-lawyer-complaint-skill）](https://github.com/Reggie-Ashworth/au-lawyer-complaint-skill) | 诉讼仲裁 | 其他 | GitHub 自动采集 | 2 | 2026-12-24 | Other |
+| 65 | [Chinese Legal Skills（中国诉讼全流程 Skills）](https://github.com/wesky820/Chinese-legal-skills) | 诉讼仲裁 | 中国大陆 | github检索 | 1 | 2026-07-29 | — |
+| 66 | [legal-writing-samples（liujunchao-nju/legal-writing-samples）](https://github.com/liujunchao-nju/legal-writing-samples) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-24 | MIT |
+| 67 | [contract-review-checklist（liujunchao-nju/contract-review-checklist）](https://github.com/liujunchao-nju/contract-review-checklist) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-24 | MIT |
+| 68 | [legal-literature-analysis（jm2332855007/legal-literature-analysis）](https://github.com/jm2332855007/legal-literature-analysis) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-10-19 | — |
+| 69 | [dknowc-trusted-search（dylanzhangzx/dknowc-trusted-search）](https://github.com/dylanzhangzx/dknowc-trusted-search) | 法律检索 | 中国大陆 | GitHub 自动采集 | 1 | 2026-12-23 | MIT |
+| 70 | [legal-case-matching（symbolccc/legal-case-matching）](https://github.com/symbolccc/legal-case-matching) | 司法裁判 | 中国大陆 | GitHub 自动采集 | 1 | 2026-12-02 | MIT |
+| 71 | [my-skills（dainch/my-skills）](https://github.com/dainch/my-skills) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-04 | MIT |
+| 72 | [contract-redflag（zhbehx/contract-redflag）](https://github.com/zhbehx/contract-redflag) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 1 | 2026-10-28 | MIT |
+| 73 | [Chinese-Legal-Provisions-Memorization-Tool（dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool）](https://github.com/dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-11-14 | — |
+| 74 | [law-exam-prep（star1-top/law-exam-prep）](https://github.com/star1-top/law-exam-prep) | 其他 | 中国大陆 | GitHub 自动采集 | 1 | 2026-12-17 | MIT |
+| 75 | [legal-agent（xiaobuqiao710-cmd/legal-agent）](https://github.com/xiaobuqiao710-cmd/legal-agent) | 诉讼仲裁 | 待确认 | GitHub 自动采集 | 1 | 2026-12-23 | MIT |
+| 76 | [Legal IP Skills CN](https://github.com/wenxin097-ship-it/legal-ip-skills-cn) | 知识产权 | 中国大陆 | github检索 | 0 | 2026-06-16 | — |
+| 77 | [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai) | 民商事 | 中国大陆 | 小红书 | — | — | — |
+| 78 | [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot) | 劳动法 | 中国大陆 | 小红书 | — | — | — |
+| 79 | Legal Logic Analysis（legal-logic-analysis） | 其他 | — | WorkBuddy技能商店 | — | — | — |
+| 80 | 合同审查（contract-check） | 非诉业务 | 中国大陆 | WorkBuddy技能商店 | — | — | MIT（SKILL.md frontmatter 标注） |
+| 81 | 法律研究（legal-research-skill） | 法律检索 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
+| 82 | 用工文件劳动法合规审查（employment-contract-compliance-review） | 劳动法 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
+| 83 | 基于「AI工程造价+法律知识（ai-engineering-legal-knowledge） | 其他 | 中国大陆 | WorkBuddy技能商店 | — | — | MIT-0（SKILL.md frontmatter 标注） |
+| 84 | 企业常法合规核心方法论（enterprise-compliance-counsel） | 合规 | 中国大陆 | WorkBuddy技能商店 | — | — | — |
+| 85 | [Chinese Legal Codex Skills（中国法律 Codex Skills）](https://github.com/yiw62455-bit/cn-legal-codex-claude-skills) | 诉讼仲裁 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-06-11 | MIT |
+| 86 | [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite) | 涉外法律 | 其他 | https://legalaiskill.com/推荐 | 0 | 2026-11-29 | CC BY-NC 4.0 + 补充授权（非 OSI 开源；README；GitHub API 显示 NOASSERTION） |
+| 87 | [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop) | 其他 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-12-01 | Apache-2.0（README；GitHub API 显示 NOASSERTION） |
+| 88 | [gxls（Huatao-1/gxls）](https://github.com/Huatao-1/gxls) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-07 | MIT |
+| 89 | [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-23 | — |
+| 90 | [chinese-legal-paper-writing（jyou19750-a11y/chinese-legal-paper-writing）](https://github.com/jyou19750-a11y/chinese-legal-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-02 | — |
+| 91 | [chinese-legal-drafting-skill（haopeiran1/chinese-legal-drafting-skill）](https://github.com/haopeiran1/chinese-legal-drafting-skill) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-11-28 | — |
+| 92 | [cn-scc-filing-skill（dzg1986/cn-scc-filing-skill）](https://github.com/dzg1986/cn-scc-filing-skill) | 合规 | 中国大陆 | GitHub 自动采集 | — | 2026-11-09 | Other |
+| 93 | [legal-article-retrieval-kimi-webbridge（Z-rrsss/legal-article-retrieval-kimi-webbridge）](https://github.com/Z-rrsss/legal-article-retrieval-kimi-webbridge) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-10-18 | — |
+| 94 | [labor-law-cn（yizhi-shi/labor-law-cn）](https://github.com/yizhi-shi/labor-law-cn) | 劳动法 | 中国大陆 | GitHub 自动采集 | — | 2026-11-10 | Other |
+| 95 | [chinese-law-agent（lizhengyang-byte/chinese-law-agent）](https://github.com/lizhengyang-byte/chinese-law-agent) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-04 | — |
+| 96 | [property-fee-lawsuit-defense（liudehuaddgg/property-fee-lawsuit-defense）](https://github.com/liudehuaddgg/property-fee-lawsuit-defense) | 诉讼仲裁 | 中国大陆 | GitHub 自动采集 | — | 2026-10-26 | MIT |
+| 97 | [contract-legal-review（827827sy-design/contract-legal-review）](https://github.com/827827sy-design/contract-legal-review) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-10-13 | MIT |
+| 98 | [china-law-verified（gelibing8-rgb/china-law-verified）](https://github.com/gelibing8-rgb/china-law-verified) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-09-30 | MIT |
+| 99 | [interview-guide-maker（nemoyang9616811/interview-guide-maker）](https://github.com/nemoyang9616811/interview-guide-maker) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-04 | MIT |
+| 100 | [legal-skill-forge（dayueyue/legal-skill-forge）](https://github.com/dayueyue/legal-skill-forge) | 其他 | 待确认 | GitHub 自动采集 | — | 2026-12-04 | — |
+| 101 | [anhui-legal-tender-radar（137330246/anhui-legal-tender-radar）](https://github.com/137330246/anhui-legal-tender-radar) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-27 | MIT |
+| 102 | [legal-tender-radar（137330246/legal-tender-radar）](https://github.com/137330246/legal-tender-radar) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-20 | MIT |
+| 103 | [skills（bezierC0/skills）](https://github.com/bezierC0/skills) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-18 | MIT |
+| 104 | [jp-law-search（tsxcn/jp-law-search）](https://github.com/tsxcn/jp-law-search) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-11-17 | MIT |
+| 105 | [uslaw-legal-search（tsxcn/uslaw-legal-search）](https://github.com/tsxcn/uslaw-legal-search) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-11-17 | MIT |
+| 106 | [lawyer-svg-kit（XJHwxjb/lawyer-svg-kit）](https://github.com/XJHwxjb/lawyer-svg-kit) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-11-16 | MIT |
+| 107 | [company-dd-report（qin-221/company-dd-report）](https://github.com/qin-221/company-dd-report) | 非诉业务 | 待确认 | GitHub 自动采集 | — | 2026-11-09 | MIT |
+| 108 | [patent-query-skills（freshrainny/patent-query-skills）](https://github.com/freshrainny/patent-query-skills) | 知识产权 | 中国大陆 | GitHub 自动采集 | — | 2026-10-30 | — |
+| 109 | [ExpatRights（ExpatRights/ExpatRights）](https://github.com/ExpatRights/ExpatRights) | 涉外法律 | 中国大陆 | GitHub 自动采集 | — | 2026-09-08 | — |
+| 110 | [china-legal-ai-skills（ahussnain58k-droid/china-legal-ai-skills）](https://github.com/ahussnain58k-droid/china-legal-ai-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-07-10 | — |
+| 111 | [compare-contract-risk-migration-skill（liusite66-dev/compare-contract-risk-migration-skill）](https://github.com/liusite66-dev/compare-contract-risk-migration-skill) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-08-25 | MIT |
+| 112 | [china-civil-code（Jack13998/china-civil-code）](https://github.com/Jack13998/china-civil-code) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-12-09 | MIT |
+| 113 | [law-exam-review-skill（ZHOUqiyue666/law-exam-review-skill）](https://github.com/ZHOUqiyue666/law-exam-review-skill) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | MIT |
+| 114 | [china-legal-advisor（RayShaw86/china-legal-advisor）](https://github.com/RayShaw86/china-legal-advisor) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | — |
+| 115 | [cn-legal-omniskill（rebeccareyesfsx-cmd/cn-legal-omniskill）](https://github.com/rebeccareyesfsx-cmd/cn-legal-omniskill) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-13 | — |
+| 116 | [International-Water-Law-skill（guoyu010114/International-Water-Law-skill）](https://github.com/guoyu010114/International-Water-Law-skill) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-12-14 | MIT |
+| 117 | [cn-nonlit-legal-skills（wesky820/cn-nonlit-legal-skills）](https://github.com/wesky820/cn-nonlit-legal-skills) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-12-15 | Apache-2.0 |
+| 118 | [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu) | 非诉业务 | 中国大陆 | 小红书 | — | 2026-12-15 | — |
+| 119 | [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 120 | [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 司法裁判 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 121 | [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-03 | — |
+| 122 | [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-12-08 | — |
+| 123 | [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-09-22 | — |
+| 124 | [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-11-10 | — |
+| 125 | [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 126 | [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 127 | [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-17 | — |
+| 128 | [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-08-15 | — |
+| 129 | [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-07-24 | — |
+| 130 | [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 劳动法 | 中国大陆 | 小红书 | — | 2026-12-09 | — |
+| 131 | [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 132 | [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-10-24 | — |
+| 133 | [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 134 | [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-08-20 | — |
+| 135 | [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 司法裁判 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 136 | [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 法律检索 | 中国大陆 | 小红书 | — | 2026-12-16 | — |
+| 137 | [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 其他 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 138 | [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 民商事 | 中国大陆 | 小红书 | — | 2026-12-14 | — |
+| 139 | [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 刑事 | 中国大陆 | 小红书 | — | 2026-10-27 | — |
+| 140 | [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-08-18 | — |
+| 141 | [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=) | 诉讼仲裁 | 中国大陆 | 小红书 | — | 2026-08-13 | — |
+| 142 | [life-bargaining-handbook-us（LeonMa199401/life-bargaining-handbook-us）](https://github.com/LeonMa199401/life-bargaining-handbook-us) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-17 | MIT |
+| 143 | [youren-bianwu-dual-use-verifier（Yorenke/youren-bianwu-dual-use-verifier）](https://github.com/Yorenke/youren-bianwu-dual-use-verifier) | 合规 | 中国大陆 | GitHub 自动采集 | — | 2026-12-22 | Other |
+| 144 | [multi-agent-collaboration（xiaobuqiao710-cmd/multi-agent-collaboration）](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration) | 其他 | 待确认 | GitHub 自动采集 | — | 2026-12-23 | — |
+| 145 | [benriya-skills（bezierC0/benriya-skills）](https://github.com/bezierC0/benriya-skills) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-22 | MIT |
+| 146 | [legal-contract-skills（xianyu110/legal-contract-skills）](https://github.com/xianyu110/legal-contract-skills) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-12-23 | MIT |
 
 ## 小红书渠道条目（笔记热度）
 
@@ -370,7 +372,7 @@ https://github.com/THUYRan/Legal-Skills-Chinese ; https://api.github.com/repos/T
 - **功能结构**：核心：法律检索（次：法规库/知识库、数据集/调研工具）；边缘：无
 - **功能分层**：输入：案例检索、法条/法规检索、扩展信息检索
 - **边缘功能依赖**：无
-- **Star / 最近更新**：978 / 2026-12-22
+- **Star / 最近更新**：983 / 2026-12-22
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-23）
 - **项目入口**：<https://github.com/DevnorsAI/devnors-data-mcp>
 
@@ -421,7 +423,7 @@ https://github.com/CSlawyer1985/claude-for-legal-ZH ; https://api.github.com/rep
 - **功能结构**：核心：综合技能库/工作流（次：法律检索、诉讼辅助）；边缘：OCR/文档解析、格式转换/Office 编辑、消息推送
 - **功能分层**：输入：案例检索、法条/法规检索；处理：要素提取与结构化、争点识别、风险评估；输出：文书起草、风险分级排序
 - **边缘功能依赖**：OCR/文档解析：未确认；格式转换/Office 编辑：未确认；消息推送：未确认
-- **Star / 最近更新**：869 / 2026-12-16
+- **Star / 最近更新**：880 / 2026-12-23
 - **登记来源**：人工调研（登记日期 2026-11-26）
 - **项目入口**：<https://github.com/cat-xierluo/legal-skills>
 
@@ -779,7 +781,7 @@ GitHub API：https://api.github.com/repos/NEU-ZHA/legal-ai-skills；项目 READM
 - **功能结构**：核心：学术写作支持（次：条文/引注核验）；边缘：无
 - **功能分层**：输出：论证链构建、文书起草、引注核验与规范
 - **边缘功能依赖**：无
-- **Star / 最近更新**：59 / 2026-12-05
+- **Star / 最近更新**：60 / 2026-12-05
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/deborahbennet636-rgb/law-paper-writing>
 
@@ -844,7 +846,7 @@ GitHub API：https://api.github.com/repos/NEU-ZHA/legal-ai-skills；项目 READM
 - **功能结构**：核心：学术写作支持（次：条文/引注核验、法律检索、文书/文件起草）；边缘：网页采集、格式转换/Office 编辑
 - **功能分层**：输入：案例检索、法条/法规检索、扩展信息检索、规范效力核验；输出：文书起草、术语与文体审校、引注核验与规范
 - **边缘功能依赖**：网页采集：外部 API；格式转换/Office 编辑：本地引擎
-- **Star / 最近更新**：53 / 2026-12-20
+- **Star / 最近更新**：53 / 2026-12-23
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-13）
 - **项目入口**：<https://github.com/danepps/legal-research-skills>
 
@@ -1011,7 +1013,25 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/cn-litigation-toolkit；
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 30. [Legal Agent Skills](https://github.com/Decikingship/legal-agent-skills)
+### 30. [china-laws（whthomas/china-laws）](https://github.com/whthomas/china-laws)
+
+- **开发主体**：whthomas
+- **产品 / 平台**：whthomas/china-laws
+- **领域 / 法域**：法律检索 / 中国大陆
+- **项目形态**：单一功能
+- **核心功能**：中国法律法规全文数据集：每日从国家法律法规数据库（flk.npc.gov.cn）同步宪法、法律、行政法规、司法解释、地方性法规及部门规章，3.2 万+ 部，Markdown + YAML frontmatter，含时效性状态，Agent / RAG 可直接读取。Daily-synced open dataset of China's laws and regulations (NPC flk.npc.gov.cn) in Markdown with structured metadata.
+- **接入方式**：GitHub 仓库
+- **许可证**：MIT
+- **功能结构**：核心：法规库/知识库（次：法律检索、数据集/调研工具）；边缘：无
+- **功能分层**：不适用（法规全文数据集，属纯知识数据设施，无独立法律主链路处理能力）
+- **边缘功能依赖**：无
+- **Star / 最近更新**：25 / 2026-12-23
+- **登记来源**：GitHub 自动采集（首次采集 2026-12-23）
+- **项目入口**：<https://github.com/whthomas/china-laws>
+
+> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
+
+### 31. [Legal Agent Skills](https://github.com/Decikingship/legal-agent-skills)
 
 - **开发主体**：Decikingship（Skill 中心）
 - **产品 / 平台**：legal-agent-skills
@@ -1039,24 +1059,6 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/cn-litigation-toolkit；
 https://github.com/Decikingship/legal-agent-skills ; https://api.github.com/repos/Decikingship/legal-agent-skills ; https://raw.githubusercontent.com/Decikingship/legal-agent-skills/main/README.md ; https://skill.zhiexa.com/skills
 
 </details>
-
-### 31. [china-laws（whthomas/china-laws）](https://github.com/whthomas/china-laws)
-
-- **开发主体**：whthomas
-- **产品 / 平台**：whthomas/china-laws
-- **领域 / 法域**：法律检索 / 中国大陆
-- **项目形态**：单一功能
-- **核心功能**：中国法律法规全文数据集：每日从国家法律法规数据库（flk.npc.gov.cn）同步宪法、法律、行政法规、司法解释、地方性法规及部门规章，3.2 万+ 部，Markdown + YAML frontmatter，含时效性状态，Agent / RAG 可直接读取。Daily-synced open dataset of China's laws and regulations (NPC flk.npc.gov.cn) in Markdown with structured metadata.
-- **接入方式**：GitHub 仓库
-- **许可证**：MIT
-- **功能结构**：核心：法规库/知识库（次：法律检索、数据集/调研工具）；边缘：无
-- **功能分层**：不适用（法规全文数据集，属纯知识数据设施，无独立法律主链路处理能力）
-- **边缘功能依赖**：无
-- **Star / 最近更新**：24 / 2026-12-22
-- **登记来源**：GitHub 自动采集（首次采集 2026-12-23）
-- **项目入口**：<https://github.com/whthomas/china-laws>
-
-> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
 ### 32. [类案办案要件指南智能辅助系统（case-type-guide）](https://github.com/CSlawyer1985/case-type-guide)
 
@@ -1831,7 +1833,25 @@ GitHub API：https://api.github.com/repos/12754271-maker/merger-acquisition-skil
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 64. [Chinese Legal Skills（中国诉讼全流程 Skills）](https://github.com/wesky820/Chinese-legal-skills)
+### 64. [au-lawyer-complaint-skill（Reggie-Ashworth/au-lawyer-complaint-skill）](https://github.com/Reggie-Ashworth/au-lawyer-complaint-skill)
+
+- **开发主体**：Reggie-Ashworth
+- **产品 / 平台**：Reggie-Ashworth/au-lawyer-complaint-skill
+- **领域 / 法域**：诉讼仲裁 / 其他
+- **项目形态**：单一功能
+- **核心功能**：A practical Claude skill to help you find the right regulator, organise evidence and draft clear complaints about Australian lawyers. Covers all 8 states and territories. Not legal advice. 帮你找对监管机构、理清证据、写清投诉，覆盖澳洲八个州及领地，让投诉更有条理、有据可循。不构成法律意见
+- **接入方式**：GitHub 仓库
+- **许可证**：Other
+- **功能结构**：核心：诉讼辅助（次：文书/文件起草、法律推理/案例分析）；边缘：无
+- **功能分层**：输入：法律概念理解、事实澄清与发问；处理：证据评估、法律解释论证、风险评估；输出：论证链构建、文书起草、案件流程规划、期限与计费管理
+- **边缘功能依赖**：无
+- **Star / 最近更新**：2 / 2026-12-24
+- **登记来源**：GitHub 自动采集（首次采集 2026-12-24）
+- **项目入口**：<https://github.com/Reggie-Ashworth/au-lawyer-complaint-skill>
+
+> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
+
+### 65. [Chinese Legal Skills（中国诉讼全流程 Skills）](https://github.com/wesky820/Chinese-legal-skills)
 
 - **开发主体**：wesky820
 - **产品 / 平台**：Chinese-legal-skills
@@ -1859,7 +1879,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 </details>
 
-### 65. [legal-writing-samples（liujunchao-nju/legal-writing-samples）](https://github.com/liujunchao-nju/legal-writing-samples)
+### 66. [legal-writing-samples（liujunchao-nju/legal-writing-samples）](https://github.com/liujunchao-nju/legal-writing-samples)
 
 - **开发主体**：liujunchao-nju
 - **产品 / 平台**：liujunchao-nju/legal-writing-samples
@@ -1877,7 +1897,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 66. [contract-review-checklist（liujunchao-nju/contract-review-checklist）](https://github.com/liujunchao-nju/contract-review-checklist)
+### 67. [contract-review-checklist（liujunchao-nju/contract-review-checklist）](https://github.com/liujunchao-nju/contract-review-checklist)
 
 - **开发主体**：liujunchao-nju
 - **产品 / 平台**：liujunchao-nju/contract-review-checklist
@@ -1895,7 +1915,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 67. [legal-literature-analysis（jm2332855007/legal-literature-analysis）](https://github.com/jm2332855007/legal-literature-analysis)
+### 68. [legal-literature-analysis（jm2332855007/legal-literature-analysis）](https://github.com/jm2332855007/legal-literature-analysis)
 
 - **开发主体**：jm2332855007
 - **产品 / 平台**：jm2332855007/legal-literature-analysis
@@ -1912,7 +1932,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 68. [dknowc-trusted-search（dylanzhangzx/dknowc-trusted-search）](https://github.com/dylanzhangzx/dknowc-trusted-search)
+### 69. [dknowc-trusted-search（dylanzhangzx/dknowc-trusted-search）](https://github.com/dylanzhangzx/dknowc-trusted-search)
 
 - **开发主体**：dylanzhangzx
 - **产品 / 平台**：dylanzhangzx/dknowc-trusted-search
@@ -1930,7 +1950,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 69. [legal-case-matching（symbolccc/legal-case-matching）](https://github.com/symbolccc/legal-case-matching)
+### 70. [legal-case-matching（symbolccc/legal-case-matching）](https://github.com/symbolccc/legal-case-matching)
 
 - **开发主体**：symbolccc
 - **产品 / 平台**：symbolccc/legal-case-matching
@@ -1948,7 +1968,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 70. [my-skills（dainch/my-skills）](https://github.com/dainch/my-skills)
+### 71. [my-skills（dainch/my-skills）](https://github.com/dainch/my-skills)
 
 - **开发主体**：dainch
 - **产品 / 平台**：dainch/my-skills
@@ -1966,7 +1986,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 71. [contract-redflag（zhbehx/contract-redflag）](https://github.com/zhbehx/contract-redflag)
+### 72. [contract-redflag（zhbehx/contract-redflag）](https://github.com/zhbehx/contract-redflag)
 
 - **开发主体**：zhbehx
 - **产品 / 平台**：zhbehx/contract-redflag
@@ -1984,7 +2004,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 72. [Chinese-Legal-Provisions-Memorization-Tool（dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool）](https://github.com/dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool)
+### 73. [Chinese-Legal-Provisions-Memorization-Tool（dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool）](https://github.com/dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool)
 
 - **开发主体**：dmao65494-hue
 - **产品 / 平台**：dmao65494-hue/Chinese-Legal-Provisions-Memorization-Tool
@@ -2001,7 +2021,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 73. [law-exam-prep（star1-top/law-exam-prep）](https://github.com/star1-top/law-exam-prep)
+### 74. [law-exam-prep（star1-top/law-exam-prep）](https://github.com/star1-top/law-exam-prep)
 
 - **开发主体**：star1-top
 - **产品 / 平台**：star1-top/law-exam-prep
@@ -2019,7 +2039,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 74. [legal-agent（xiaobuqiao710-cmd/legal-agent）](https://github.com/xiaobuqiao710-cmd/legal-agent)
+### 75. [legal-agent（xiaobuqiao710-cmd/legal-agent）](https://github.com/xiaobuqiao710-cmd/legal-agent)
 
 - **开发主体**：xiaobuqiao710-cmd
 - **产品 / 平台**：xiaobuqiao710-cmd/legal-agent
@@ -2037,7 +2057,7 @@ https://github.com/wesky820/Chinese-legal-skills ; https://api.github.com/repos/
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 75. [Legal IP Skills CN](https://github.com/wenxin097-ship-it/legal-ip-skills-cn)
+### 76. [Legal IP Skills CN](https://github.com/wenxin097-ship-it/legal-ip-skills-cn)
 
 - **开发主体**：wenxin097-ship-it
 - **产品 / 平台**：legal-ip-skills-cn
@@ -2065,7 +2085,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 76. [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai)
+### 77. [KAI-民商事诉讼大师-Lite版](https://skillhub.cn/skills/user_b1d080a7/kai)
 
 - **开发主体**：资深民商事诉讼律师团队（SkillHub 用户 @user_b1d080a7）
 - **产品 / 平台**：KAI-民商事诉讼大师-Lite版（SkillHub Skill）
@@ -2092,7 +2112,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 77. [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot)
+### 78. [劳动争议智能办案引擎 LaborPilot（全国规则＋浙江口径）](https://skillhub.cn/skills/user_fb542783/laborpilot)
 
 - **开发主体**：金莉珊律师（SkillHub 用户 @user_fb542783）
 - **产品 / 平台**：LaborPilot（SkillHub Skill）
@@ -2119,7 +2139,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 78. Legal Logic Analysis（legal-logic-analysis）
+### 79. Legal Logic Analysis（legal-logic-analysis）
 
 - **产品 / 平台**：WorkBuddy 技能市场
 - **领域 / 法域**：其他 / —
@@ -2143,7 +2163,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 79. 合同审查（contract-check）
+### 80. 合同审查（contract-check）
 
 - **开发主体**：穆天膳、田紫薇（SKILL.md 标注）
 - **产品 / 平台**：WorkBuddy 技能市场
@@ -2171,7 +2191,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 80. 法律研究（legal-research-skill）
+### 81. 法律研究（legal-research-skill）
 
 - **开发主体**：wiley（SKILL.md frontmatter 标注）
 - **产品 / 平台**：WorkBuddy 技能市场
@@ -2198,7 +2218,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 81. 用工文件劳动法合规审查（employment-contract-compliance-review）
+### 82. 用工文件劳动法合规审查（employment-contract-compliance-review）
 
 - **产品 / 平台**：WorkBuddy 技能市场
 - **领域 / 法域**：劳动法 / 中国大陆
@@ -2224,7 +2244,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 82. 基于「AI工程造价+法律知识（ai-engineering-legal-knowledge）
+### 83. 基于「AI工程造价+法律知识（ai-engineering-legal-knowledge）
 
 - **开发主体**：yyymn2tnkn-cell（SKILL.md frontmatter 标注）
 - **产品 / 平台**：WorkBuddy 技能市场
@@ -2252,7 +2272,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 83. 企业常法合规核心方法论（enterprise-compliance-counsel）
+### 84. 企业常法合规核心方法论（enterprise-compliance-counsel）
 
 - **产品 / 平台**：WorkBuddy 技能市场
 - **领域 / 法域**：合规 / 中国大陆
@@ -2278,7 +2298,7 @@ https://github.com/wenxin097-ship-it/legal-ip-skills-cn ; https://api.github.com
 
 </details>
 
-### 84. [Chinese Legal Codex Skills（中国法律 Codex Skills）](https://github.com/yiw62455-bit/cn-legal-codex-claude-skills)
+### 85. [Chinese Legal Codex Skills（中国法律 Codex Skills）](https://github.com/yiw62455-bit/cn-legal-codex-claude-skills)
 
 - **开发主体**：yiw62455-bit（个人开发者）
 - **产品 / 平台**：cn-legal-codex-claude-skills（Codex Skill）
@@ -2307,7 +2327,7 @@ GitHub API：https://api.github.com/repos/yiw62455-bit/cn-legal-codex-claude-ski
 
 </details>
 
-### 85. [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite)
+### 86. [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite)
 
 - **开发主体**：游初（Youchu-lawhub）
 - **产品 / 平台**：commercial-arbitration-suite（15 子技能套件）
@@ -2336,7 +2356,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/commercial-arbitration-s
 
 </details>
 
-### 86. [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop)
+### 87. [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop)
 
 - **开发主体**：游初（Youchu-lawhub）
 - **产品 / 平台**：law-commentary-workshop（Skill 包）
@@ -2365,7 +2385,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 </details>
 
-### 87. [gxls（Huatao-1/gxls）](https://github.com/Huatao-1/gxls)
+### 88. [gxls（Huatao-1/gxls）](https://github.com/Huatao-1/gxls)
 
 - **开发主体**：Huatao-1
 - **产品 / 平台**：Huatao-1/gxls
@@ -2383,7 +2403,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 88. [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills)
+### 89. [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills)
 
 - **开发主体**：MengSu-XJTU
 - **产品 / 平台**：MengSu-XJTU/chinese-legal-skills
@@ -2394,13 +2414,13 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 - **功能结构**：核心：数据集/调研工具；边缘：无
 - **功能分层**：不适用（调研登记工具，非主链路法律能力）
 - **边缘功能依赖**：无
-- **Star / 最近更新**：— / 2026-12-20
+- **Star / 最近更新**：— / 2026-12-23
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/MengSu-XJTU/chinese-legal-skills>
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 89. [chinese-legal-paper-writing（jyou19750-a11y/chinese-legal-paper-writing）](https://github.com/jyou19750-a11y/chinese-legal-paper-writing)
+### 90. [chinese-legal-paper-writing（jyou19750-a11y/chinese-legal-paper-writing）](https://github.com/jyou19750-a11y/chinese-legal-paper-writing)
 
 - **开发主体**：jyou19750-a11y
 - **产品 / 平台**：jyou19750-a11y/chinese-legal-paper-writing
@@ -2417,7 +2437,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 90. [chinese-legal-drafting-skill（haopeiran1/chinese-legal-drafting-skill）](https://github.com/haopeiran1/chinese-legal-drafting-skill)
+### 91. [chinese-legal-drafting-skill（haopeiran1/chinese-legal-drafting-skill）](https://github.com/haopeiran1/chinese-legal-drafting-skill)
 
 - **开发主体**：haopeiran1
 - **产品 / 平台**：haopeiran1/chinese-legal-drafting-skill
@@ -2433,7 +2453,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 91. [cn-scc-filing-skill（dzg1986/cn-scc-filing-skill）](https://github.com/dzg1986/cn-scc-filing-skill)
+### 92. [cn-scc-filing-skill（dzg1986/cn-scc-filing-skill）](https://github.com/dzg1986/cn-scc-filing-skill)
 
 - **开发主体**：dzg1986
 - **产品 / 平台**：dzg1986/cn-scc-filing-skill
@@ -2451,7 +2471,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 92. [legal-article-retrieval-kimi-webbridge（Z-rrsss/legal-article-retrieval-kimi-webbridge）](https://github.com/Z-rrsss/legal-article-retrieval-kimi-webbridge)
+### 93. [legal-article-retrieval-kimi-webbridge（Z-rrsss/legal-article-retrieval-kimi-webbridge）](https://github.com/Z-rrsss/legal-article-retrieval-kimi-webbridge)
 
 - **开发主体**：Z-rrsss
 - **产品 / 平台**：Z-rrsss/legal-article-retrieval-kimi-webbridge
@@ -2468,7 +2488,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 93. [labor-law-cn（yizhi-shi/labor-law-cn）](https://github.com/yizhi-shi/labor-law-cn)
+### 94. [labor-law-cn（yizhi-shi/labor-law-cn）](https://github.com/yizhi-shi/labor-law-cn)
 
 - **开发主体**：yizhi-shi
 - **产品 / 平台**：yizhi-shi/labor-law-cn
@@ -2486,7 +2506,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 94. [chinese-law-agent（lizhengyang-byte/chinese-law-agent）](https://github.com/lizhengyang-byte/chinese-law-agent)
+### 95. [chinese-law-agent（lizhengyang-byte/chinese-law-agent）](https://github.com/lizhengyang-byte/chinese-law-agent)
 
 - **开发主体**：lizhengyang-byte
 - **产品 / 平台**：lizhengyang-byte/chinese-law-agent
@@ -2503,7 +2523,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 95. [property-fee-lawsuit-defense（liudehuaddgg/property-fee-lawsuit-defense）](https://github.com/liudehuaddgg/property-fee-lawsuit-defense)
+### 96. [property-fee-lawsuit-defense（liudehuaddgg/property-fee-lawsuit-defense）](https://github.com/liudehuaddgg/property-fee-lawsuit-defense)
 
 - **开发主体**：liudehuaddgg
 - **产品 / 平台**：liudehuaddgg/property-fee-lawsuit-defense
@@ -2521,7 +2541,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 96. [contract-legal-review（827827sy-design/contract-legal-review）](https://github.com/827827sy-design/contract-legal-review)
+### 97. [contract-legal-review（827827sy-design/contract-legal-review）](https://github.com/827827sy-design/contract-legal-review)
 
 - **开发主体**：827827sy-design
 - **产品 / 平台**：827827sy-design/contract-legal-review
@@ -2539,7 +2559,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 97. [china-law-verified（gelibing8-rgb/china-law-verified）](https://github.com/gelibing8-rgb/china-law-verified)
+### 98. [china-law-verified（gelibing8-rgb/china-law-verified）](https://github.com/gelibing8-rgb/china-law-verified)
 
 - **开发主体**：gelibing8-rgb
 - **产品 / 平台**：gelibing8-rgb/china-law-verified
@@ -2557,7 +2577,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 98. [interview-guide-maker（nemoyang9616811/interview-guide-maker）](https://github.com/nemoyang9616811/interview-guide-maker)
+### 99. [interview-guide-maker（nemoyang9616811/interview-guide-maker）](https://github.com/nemoyang9616811/interview-guide-maker)
 
 - **开发主体**：nemoyang9616811
 - **产品 / 平台**：nemoyang9616811/interview-guide-maker
@@ -2575,7 +2595,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 99. [legal-skill-forge（dayueyue/legal-skill-forge）](https://github.com/dayueyue/legal-skill-forge)
+### 100. [legal-skill-forge（dayueyue/legal-skill-forge）](https://github.com/dayueyue/legal-skill-forge)
 
 - **开发主体**：dayueyue
 - **产品 / 平台**：dayueyue/legal-skill-forge
@@ -2592,7 +2612,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 100. [anhui-legal-tender-radar（137330246/anhui-legal-tender-radar）](https://github.com/137330246/anhui-legal-tender-radar)
+### 101. [anhui-legal-tender-radar（137330246/anhui-legal-tender-radar）](https://github.com/137330246/anhui-legal-tender-radar)
 
 - **开发主体**：137330246
 - **产品 / 平台**：137330246/anhui-legal-tender-radar
@@ -2610,7 +2630,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 101. [legal-tender-radar（137330246/legal-tender-radar）](https://github.com/137330246/legal-tender-radar)
+### 102. [legal-tender-radar（137330246/legal-tender-radar）](https://github.com/137330246/legal-tender-radar)
 
 - **开发主体**：137330246
 - **产品 / 平台**：137330246/legal-tender-radar
@@ -2628,7 +2648,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 102. [skills（bezierC0/skills）](https://github.com/bezierC0/skills)
+### 103. [skills（bezierC0/skills）](https://github.com/bezierC0/skills)
 
 - **开发主体**：bezierC0
 - **产品 / 平台**：bezierC0/skills
@@ -2646,7 +2666,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 103. [jp-law-search（tsxcn/jp-law-search）](https://github.com/tsxcn/jp-law-search)
+### 104. [jp-law-search（tsxcn/jp-law-search）](https://github.com/tsxcn/jp-law-search)
 
 - **开发主体**：tsxcn
 - **产品 / 平台**：tsxcn/jp-law-search
@@ -2664,7 +2684,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 104. [uslaw-legal-search（tsxcn/uslaw-legal-search）](https://github.com/tsxcn/uslaw-legal-search)
+### 105. [uslaw-legal-search（tsxcn/uslaw-legal-search）](https://github.com/tsxcn/uslaw-legal-search)
 
 - **开发主体**：tsxcn
 - **产品 / 平台**：tsxcn/uslaw-legal-search
@@ -2682,7 +2702,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 105. [lawyer-svg-kit（XJHwxjb/lawyer-svg-kit）](https://github.com/XJHwxjb/lawyer-svg-kit)
+### 106. [lawyer-svg-kit（XJHwxjb/lawyer-svg-kit）](https://github.com/XJHwxjb/lawyer-svg-kit)
 
 - **开发主体**：XJHwxjb
 - **产品 / 平台**：XJHwxjb/lawyer-svg-kit
@@ -2700,7 +2720,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 106. [company-dd-report（qin-221/company-dd-report）](https://github.com/qin-221/company-dd-report)
+### 107. [company-dd-report（qin-221/company-dd-report）](https://github.com/qin-221/company-dd-report)
 
 - **开发主体**：qin-221
 - **产品 / 平台**：qin-221/company-dd-report
@@ -2718,7 +2738,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 107. [patent-query-skills（freshrainny/patent-query-skills）](https://github.com/freshrainny/patent-query-skills)
+### 108. [patent-query-skills（freshrainny/patent-query-skills）](https://github.com/freshrainny/patent-query-skills)
 
 - **开发主体**：freshrainny
 - **产品 / 平台**：freshrainny/patent-query-skills
@@ -2735,7 +2755,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 108. [ExpatRights（ExpatRights/ExpatRights）](https://github.com/ExpatRights/ExpatRights)
+### 109. [ExpatRights（ExpatRights/ExpatRights）](https://github.com/ExpatRights/ExpatRights)
 
 - **开发主体**：ExpatRights
 - **产品 / 平台**：ExpatRights/ExpatRights
@@ -2752,7 +2772,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 109. [china-legal-ai-skills（ahussnain58k-droid/china-legal-ai-skills）](https://github.com/ahussnain58k-droid/china-legal-ai-skills)
+### 110. [china-legal-ai-skills（ahussnain58k-droid/china-legal-ai-skills）](https://github.com/ahussnain58k-droid/china-legal-ai-skills)
 
 - **开发主体**：ahussnain58k-droid
 - **产品 / 平台**：ahussnain58k-droid/china-legal-ai-skills
@@ -2770,7 +2790,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 110. [compare-contract-risk-migration-skill（liusite66-dev/compare-contract-risk-migration-skill）](https://github.com/liusite66-dev/compare-contract-risk-migration-skill)
+### 111. [compare-contract-risk-migration-skill（liusite66-dev/compare-contract-risk-migration-skill）](https://github.com/liusite66-dev/compare-contract-risk-migration-skill)
 
 - **开发主体**：liusite66-dev
 - **产品 / 平台**：liusite66-dev/compare-contract-risk-migration-skill
@@ -2788,7 +2808,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 111. [china-civil-code（Jack13998/china-civil-code）](https://github.com/Jack13998/china-civil-code)
+### 112. [china-civil-code（Jack13998/china-civil-code）](https://github.com/Jack13998/china-civil-code)
 
 - **开发主体**：Jack13998
 - **产品 / 平台**：Jack13998/china-civil-code
@@ -2806,7 +2826,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 112. [law-exam-review-skill（ZHOUqiyue666/law-exam-review-skill）](https://github.com/ZHOUqiyue666/law-exam-review-skill)
+### 113. [law-exam-review-skill（ZHOUqiyue666/law-exam-review-skill）](https://github.com/ZHOUqiyue666/law-exam-review-skill)
 
 - **开发主体**：ZHOUqiyue666
 - **产品 / 平台**：ZHOUqiyue666/law-exam-review-skill
@@ -2824,7 +2844,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 113. [china-legal-advisor（RayShaw86/china-legal-advisor）](https://github.com/RayShaw86/china-legal-advisor)
+### 114. [china-legal-advisor（RayShaw86/china-legal-advisor）](https://github.com/RayShaw86/china-legal-advisor)
 
 - **开发主体**：RayShaw86
 - **产品 / 平台**：RayShaw86/china-legal-advisor
@@ -2841,7 +2861,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 114. [cn-legal-omniskill（rebeccareyesfsx-cmd/cn-legal-omniskill）](https://github.com/rebeccareyesfsx-cmd/cn-legal-omniskill)
+### 115. [cn-legal-omniskill（rebeccareyesfsx-cmd/cn-legal-omniskill）](https://github.com/rebeccareyesfsx-cmd/cn-legal-omniskill)
 
 - **开发主体**：rebeccareyesfsx-cmd
 - **产品 / 平台**：rebeccareyesfsx-cmd/cn-legal-omniskill
@@ -2858,7 +2878,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 115. [International-Water-Law-skill（guoyu010114/International-Water-Law-skill）](https://github.com/guoyu010114/International-Water-Law-skill)
+### 116. [International-Water-Law-skill（guoyu010114/International-Water-Law-skill）](https://github.com/guoyu010114/International-Water-Law-skill)
 
 - **开发主体**：guoyu010114
 - **产品 / 平台**：guoyu010114/International-Water-Law-skill
@@ -2876,7 +2896,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 116. [cn-nonlit-legal-skills（wesky820/cn-nonlit-legal-skills）](https://github.com/wesky820/cn-nonlit-legal-skills)
+### 117. [cn-nonlit-legal-skills（wesky820/cn-nonlit-legal-skills）](https://github.com/wesky820/cn-nonlit-legal-skills)
 
 - **开发主体**：wesky820
 - **产品 / 平台**：wesky820/cn-nonlit-legal-skills
@@ -2894,7 +2914,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 117. [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu)
+### 118. [中国法律非诉实务技能大集合（feisu-skill）](https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&app_version=9.59&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CBN43bIj5ExQsvk2mRlVFp-GwepIfz1kJ_XjcGQiGN47I=&author_share=1&commentAnchorType=0&commentFeaturesOpt=0&xhsshare=WeixinSession&shareRedId=N0w1OTdHSk82NzUyOTgwNjY0OTdFOT45&apptime=1797391803&share_id=310c396b00e643cd8d98d7de89ad7742&track_code=2JlEdlHuy51&wechatWid=c249eaba69da69bff136741308a28093&wechatOrigin=menu)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -2922,7 +2942,7 @@ https://www.xiaohongshu.com/explore/6b21e8be000000001600946a?app_platform=ios&ap
 
 </details>
 
-### 118. [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
+### 119. [合同审查（ct-review·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
 
 - **开发主体**：-吴律（Ai严肃使用中
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -2947,7 +2967,7 @@ https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW
 
 </details>
 
-### 119. [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
+### 120. [法律周报（legal-weekly-briefing）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
 
 - **开发主体**：-吴律（Ai严肃使用中
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -2972,7 +2992,7 @@ https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW
 
 </details>
 
-### 120. [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
+### 121. [法律研究（legal-research-engine·吴律版）](https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW6PBGJwJ8Lwovb-TkN6HTphQuGcbkmaPfnmo1A=&xsec_source=)
 
 - **开发主体**：-吴律（Ai严肃使用中
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -2997,7 +3017,7 @@ https://www.xiaohongshu.com/explore/6a784b67000000002403ccb7?xsec_token=ABDWkgQW
 
 </details>
 
-### 121. [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 122. [中国民事诉讼庭审发问训练（830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3022,7 +3042,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 122. [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 123. [中国法律咨询（888）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3047,7 +3067,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 123. [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 124. [中国法律实践技能大全（awesome-china-legal-skill）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3072,7 +3092,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 124. [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 125. [中国法律案例研究检索（legal-search-standardization）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3097,7 +3117,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 125. [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 126. [中国法律类案裁判专业问答（820）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3122,7 +3142,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 126. [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 127. [中国法律问题检索ultra（china-legal-research-ultre）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3147,7 +3167,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 127. [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 128. [买卖合同纠纷案例库加强版（8202）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3172,7 +3192,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 128. [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 129. [借款合同纠纷案例库加强版（8201）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3197,7 +3217,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 129. [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 130. [劳动合同解除max加强版（8209）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3222,7 +3242,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 130. [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 131. [合同修订批注增强（contract-review-ultra）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3247,7 +3267,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 131. [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 132. [哈佛法律学习技能（chinalaw-study）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3272,7 +3292,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 132. [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 133. [对方律师专业抗辩演练（8206）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3297,7 +3317,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 133. [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 134. [房屋租赁合同纠纷max版本（83333）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3322,7 +3342,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 134. [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 135. [每日人民法院报速览（rmfyb-brief）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3347,7 +3367,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 135. [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 136. [法律案例检索ultra（case-search-law）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3372,7 +3392,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 136. [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 137. [法律问答守门人（840）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3397,7 +3417,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 137. [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 138. [类案纠纷案例库加强版（8203）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3422,7 +3442,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 138. [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 139. [罗翔的法律问答skill（criminal-question）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3447,7 +3467,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 139. [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
+### 140. [诉讼第一印象（830830830）](https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdEDZgPdgB2A5hzIqfEgAWTsFvFdvRfPcNvi2kKWY=&xsec_source=)
 
 - **开发主体**：大理寺ai法师
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3472,7 +3492,7 @@ https://www.xiaohongshu.com/explore/6a8acbc2000000002b02636e?xsec_token=ABmBqdED
 
 </details>
 
-### 140. [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=)
+### 141. [民事诉讼模拟法庭助手（china-litigation-rehearsal）](https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ60gefoLp3tdgDmucaOchTMxKrLesMXNaO7iEU=&xsec_source=)
 
 - **开发主体**：Kate的跨境AI学习笔记
 - **产品 / 平台**：RedSkill（小红书技能商店）
@@ -3497,7 +3517,7 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 
 </details>
 
-### 141. [life-bargaining-handbook-us（LeonMa199401/life-bargaining-handbook-us）](https://github.com/LeonMa199401/life-bargaining-handbook-us)
+### 142. [life-bargaining-handbook-us（LeonMa199401/life-bargaining-handbook-us）](https://github.com/LeonMa199401/life-bargaining-handbook-us)
 
 - **开发主体**：LeonMa199401
 - **产品 / 平台**：LeonMa199401/life-bargaining-handbook-us
@@ -3515,7 +3535,7 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 142. [youren-bianwu-dual-use-verifier（Yorenke/youren-bianwu-dual-use-verifier）](https://github.com/Yorenke/youren-bianwu-dual-use-verifier)
+### 143. [youren-bianwu-dual-use-verifier（Yorenke/youren-bianwu-dual-use-verifier）](https://github.com/Yorenke/youren-bianwu-dual-use-verifier)
 
 - **开发主体**：Yorenke
 - **产品 / 平台**：Yorenke/youren-bianwu-dual-use-verifier
@@ -3533,7 +3553,7 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 143. [multi-agent-collaboration（xiaobuqiao710-cmd/multi-agent-collaboration）](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)
+### 144. [multi-agent-collaboration（xiaobuqiao710-cmd/multi-agent-collaboration）](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)
 
 - **开发主体**：xiaobuqiao710-cmd
 - **产品 / 平台**：xiaobuqiao710-cmd/multi-agent-collaboration
@@ -3550,7 +3570,7 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
-### 144. [benriya-skills（bezierC0/benriya-skills）](https://github.com/bezierC0/benriya-skills)
+### 145. [benriya-skills（bezierC0/benriya-skills）](https://github.com/bezierC0/benriya-skills)
 
 - **开发主体**：bezierC0
 - **产品 / 平台**：bezierC0/benriya-skills
@@ -3565,5 +3585,23 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 - **Star / 最近更新**：— / 2026-12-22
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-23）
 - **项目入口**：<https://github.com/bezierC0/benriya-skills>
+
+> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
+
+### 146. [legal-contract-skills（xianyu110/legal-contract-skills）](https://github.com/xianyu110/legal-contract-skills)
+
+- **开发主体**：xianyu110
+- **产品 / 平台**：xianyu110/legal-contract-skills
+- **领域 / 法域**：非诉业务 / 中国大陆
+- **项目形态**：聚合型
+- **核心功能**：12 个合同审查 / 合规 Agent Skills：条款比对、附件交叉核查、风险分级、NDA/劳动/采购审查、红线稿与履约台账 · Claude Code / Codex / Cursor
+- **接入方式**：GitHub 仓库
+- **许可证**：MIT
+- **功能结构**：核心：合同审查（次：合规审查、文书/文件起草、法律检索、条文/引注核验）；边缘：无
+- **功能分层**：输入：法条/法规检索、案例检索；处理：要素提取与结构化、风险评估、合规风险识别；输出：风险分级排序、文书起草、文书摘要
+- **边缘功能依赖**：无
+- **Star / 最近更新**：— / 2026-12-23
+- **登记来源**：GitHub 自动采集（首次采集 2026-12-24）
+- **项目入口**：<https://github.com/xianyu110/legal-contract-skills>
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
