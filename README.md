@@ -1,6 +1,6 @@
 # 中国法律 AI Skills Tracker 数据集
 
-> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2026-12-31 15:31:31）。共收录 **151** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **76** 个。
+> 由 tracker 定时采集流水线自动生成本文档（最近生成时间：2027-01-01 14:41:08）。共收录 **152** 个项目，其中人工调研登记 **75** 个（登记日期 2026-11-26 至 2026-12-17），GitHub 自动采集 **77** 个。
 >
 > 本清单仅作调研索引，不构成法律意见；自动采集条目的领域与法域标注尚未人工复核，各项目输出均需由执业人员复核。
 
@@ -54,14 +54,14 @@ tracker/
 
 ## 概览
 
-- 收录项目：**151** 个（人工调研 75 个、自动采集 76 个）
-- Star 合计：**9,704**
-- 来源分布：GitHub 自动采集 76 个、小红书 34 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、WorkBuddy技能商店 6 个
-- 领域分布：其他 53 个、法律检索 25 个、非诉业务 23 个、诉讼仲裁 13 个、民商事 13 个、合规 6 个、司法裁判 5 个、劳动法 5 个、涉外法律 3 个、刑事 2 个、知识产权 2 个、行政 1 个
-- 法域分布：中国大陆 121 个、其他 23 个、待确认 6 个、— 1 个
-- 核心功能分布（按主能力标签）：综合技能库/工作流 29 个、法律推理/案例分析 25 个、法律检索 20 个、合同审查 14 个、其他工具 14 个、诉讼辅助 10 个、文书/文件起草 9 个、法规库/知识库 9 个、学术写作支持 7 个、合规审查 6 个、数据集/调研工具 3 个、条文/引注核验 3 个、诉讼可视化 1 个、法律翻译 1 个
+- 收录项目：**152** 个（人工调研 75 个、自动采集 77 个）
+- Star 合计：**9,741**
+- 来源分布：GitHub 自动采集 77 个、小红书 34 个、github检索 23 个、https://legalaiskill.com/推荐 12 个、WorkBuddy技能商店 6 个
+- 领域分布：其他 53 个、法律检索 26 个、非诉业务 23 个、诉讼仲裁 13 个、民商事 13 个、合规 6 个、司法裁判 5 个、劳动法 5 个、涉外法律 3 个、刑事 2 个、知识产权 2 个、行政 1 个
+- 法域分布：中国大陆 121 个、其他 24 个、待确认 6 个、— 1 个
+- 核心功能分布（按主能力标签）：综合技能库/工作流 29 个、法律推理/案例分析 25 个、法律检索 21 个、合同审查 14 个、其他工具 14 个、诉讼辅助 10 个、文书/文件起草 9 个、法规库/知识库 9 个、学术写作支持 7 个、合规审查 6 个、数据集/调研工具 3 个、条文/引注核验 3 个、诉讼可视化 1 个、法律翻译 1 个
 - 边缘功能频次（辅助性能力，含 OCR 等文档处理环节）：格式转换/Office 编辑 23 个、OCR/文档解析 12 个、网页采集 11 个、金额计算 6 个、文书模板库 5 个、消息推送 5 个、统计/可视化 5 个
-- 功能分层覆盖：主链路条目 129 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 22 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
+- 功能分层覆盖：主链路条目 130 条已按「输入 → 处理 → 输出」三层拆解功能；不适用 22 条（目录站、素材库、调研登记、教学/元工具等非主链路工具）
 - 数据文件：`data/tracker.json`（主数据）、`data/tracker.csv`（Excel 兼容）、`data/snapshots/`（按日快照）、`data/changes.log`（变更日志）、`index.html`（可视化页面）
 - 运行状态：每日 09:00 自动化运行；已登记项目的 Star 与推送时间每日自动比对更新，全程记录于 `changes.log`
 
@@ -71,12 +71,12 @@ tracker/
 
 - **核心功能标签 / 次级功能标签**：主能力单选 + 次要组成，构成法律 AI 主链路的能力；领域分布统计以主标签为准。主标签 14 类白名单：法律推理/案例分析、法律检索、条文/引注核验、合同审查、文书/文件起草、合规审查、法规库/知识库、法律翻译、学术写作支持、诉讼辅助、诉讼可视化、综合技能库/工作流、数据集/调研工具、其他工具。
 - **边缘功能 + 边缘功能依赖**：OCR/文档解析、格式转换/Office 编辑、网页采集、消息推送、金额计算、文书模板库等辅助环节单独登记（不参与功能分层，不混入法律能力统计），并逐项标注实现依赖（本地引擎 / 外部 API / 付费接口 / 未确认——描述未说明处如实标「未确认」）。
-- **项目形态**：区分「单一功能」（101 个）与「聚合型」（50 个）。聚合型指多技能集合、目录站或大颗粒度套件（如 Legal SkillHub、CRE Agent Skills、Claude for Legal 中国法版本、Greater China Legal），统计口径与单一功能 Skill 区分，按子技能抽样拆分登记留待人工复核。
+- **项目形态**：区分「单一功能」（101 个）与「聚合型」（51 个）。聚合型指多技能集合、目录站或大颗粒度套件（如 Legal SkillHub、CRE Agent Skills、Claude for Legal 中国法版本、Greater China Legal），统计口径与单一功能 Skill 区分，按子技能抽样拆分登记留待人工复核。
 - **功能分层**（三层体系，参照 [Legal-Skills-Chinese](https://github.com/THUYRan/Legal-Skills-Chinese) 的「输入 → 处理 → 输出」架构）：输入层=信息检索（案例检索、法条/法规检索、扩展信息检索、规范效力核验、法律概念理解、事实澄清与发问）；处理层=事实与要素处理、法律解释、法律推理、风险评估与价值判断（要素提取与结构化、争点识别、证据评估、法律解释论证、演绎推理与涵摄、类比与类案比对、归纳提炼裁判规则、规范竞合与冲突解决、风险评估、合规风险识别、判决与结果预测、价值判断）；输出层=论证组织与评估、文书与事务管理（论证链构建、论证强度评估、证据主张映射、风险分级排序、文书起草、文书摘要、术语与文体审校、引注核验与规范、案件流程规划、期限与计费管理）。每个项目按其实际具备的能力拆入对应层；非主链路工具（目录站、素材库、调研登记、教学/元工具等）标「不适用」（当前 22 条）。
 
 ### 三层功能覆盖频次（输入 → 处理 → 输出）
 
-- **输入层 · 信息检索**：法条/法规检索 62、案例检索 41、扩展信息检索 20、法律概念理解 17、规范效力核验 16、事实澄清与发问 11
+- **输入层 · 信息检索**：法条/法规检索 63、案例检索 42、扩展信息检索 20、规范效力核验 17、法律概念理解 17、事实澄清与发问 11
 - **处理层 · 事实处理/解释/推理/风险评估**：要素提取与结构化 66、风险评估 56、法律解释论证 36、演绎推理与涵摄 33、争点识别 31、合规风险识别 23、证据评估 18、类比与类案比对 12、规范竞合与冲突解决 6、归纳提炼裁判规则 3、价值判断 2、判决与结果预测 1
 - **输出层 · 论证组织/文书与事务**：文书起草 72、论证链构建 43、风险分级排序 32、引注核验与规范 17、案件流程规划 16、术语与文体审校 7、期限与计费管理 5、论证强度评估 4、文书摘要 4、证据主张映射 2
 
@@ -88,7 +88,7 @@ tracker/
 |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 综合技能库/工作流 | 21 |   | 7 |   |   |   |   |   |   |   | 1 |   |
 | 法律推理/案例分析 | 8 | 1 |   | 1 | 8 |   | 1 | 3 |   | 2 |   | 1 |
-| 法律检索 | 1 | 16 |   |   | 1 | 1 | 1 |   |   |   |   |   |
+| 法律检索 | 1 | 17 |   |   | 1 | 1 | 1 |   |   |   |   |   |
 | 合同审查 |   |   | 11 |   | 3 |   |   |   |   |   |   |   |
 | 其他工具 | 10 |   |   |   |   |   | 2 |   | 1 |   | 1 |   |
 | 诉讼辅助 |   |   |   | 8 | 1 |   |   |   | 1 |   |   |   |
@@ -107,14 +107,14 @@ tracker/
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | 1 | [AI Legal Assistant（AI 法律助手 Skill）](https://github.com/zubair-trabzada/ai-legal-claude) | 其他 | 其他 | https://legalaiskill.com/推荐 | 1873 | 2026-03-27 | — |
 | 2 | [Legal-Skills-Chinese（中文法律推理技能库）](https://github.com/THUYRan/Legal-Skills-Chinese) | 其他 | 中国大陆 | 小红书 | 1099 | 2026-11-15 | CC BY-NC-ND 4.0 |
-| 3 | [awesome-legal-skills（lawve-ai/awesome-legal-skills）](https://github.com/lawve-ai/awesome-legal-skills) | 其他 | 其他 | GitHub 自动采集 | 1040 | 2026-12-19 | Other |
-| 4 | [devnors-data-mcp（DevnorsAI/devnors-data-mcp）](https://github.com/DevnorsAI/devnors-data-mcp) | 法律检索 | 中国大陆 | GitHub 自动采集 | 1036 | 2026-12-22 | MIT |
+| 3 | [awesome-legal-skills（lawve-ai/awesome-legal-skills）](https://github.com/lawve-ai/awesome-legal-skills) | 其他 | 其他 | GitHub 自动采集 | 1059 | 2026-12-31 | Other |
+| 4 | [devnors-data-mcp（DevnorsAI/devnors-data-mcp）](https://github.com/DevnorsAI/devnors-data-mcp) | 法律检索 | 中国大陆 | GitHub 自动采集 | 1048 | 2026-12-22 | MIT |
 | 5 | [Claude for Legal — 中国法版本](https://github.com/CSlawyer1985/claude-for-legal-ZH) | 其他 | 中国大陆 | 小红书 | 957 | 2026-09-28 | Apache-2.0 |
-| 6 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 898 | 2026-12-31 | MIT / CC-BY-NC（按技能区分） |
+| 6 | [legal-skills（法律人 Skills 集合）](https://github.com/cat-xierluo/legal-skills) | 其他 | 中国大陆 | 小红书 | 899 | 2027-01-01 | MIT / CC-BY-NC（按技能区分） |
 | 7 | [Contract Review Pro（专业合同审核 Skill）](https://github.com/CSlawyer1985/contract-review-pro) | 非诉业务 | 中国大陆 | github检索 | 319 | 2026-08-14 | MIT（README 标注；GitHub API 未识别） |
 | 8 | [legal-ai-skills（rohasnagpal/legal-ai-skills）](https://github.com/rohasnagpal/legal-ai-skills) | 其他 | 其他 | GitHub 自动采集 | 257 | 2026-12-28 | MIT |
 | 9 | [China Lawyer Analyst（中国法律分析 Skill）](https://github.com/CSlawyer1985/china-lawyer-analyst) | 其他 | 中国大陆 | github检索 | 215 | 2026-02-02 | MIT（README 标注；GitHub API 未识别） |
-| 10 | [commercial-legal-pl（apiotrowski-afk/commercial-legal-pl）](https://github.com/apiotrowski-afk/commercial-legal-pl) | 非诉业务 | 其他 | GitHub 自动采集 | 207 | 2026-12-24 | Apache-2.0 |
+| 10 | [commercial-legal-pl（apiotrowski-afk/commercial-legal-pl）](https://github.com/apiotrowski-afk/commercial-legal-pl) | 非诉业务 | 其他 | GitHub 自动采集 | 208 | 2026-12-31 | Apache-2.0 |
 | 11 | [新诉讼可视化（New Litigation Visualization）](https://github.com/MiaoQichuan/new-litigation-visualization) | 诉讼仲裁 | 中国大陆 | https://legalaiskill.com/推荐 | 182 | 2026-11-10 | AGPL-3.0（v3.0.0 起；v2.5.0 及以前为 MIT） |
 | 12 | [CRE Agent Skills（商业地产 AI Agent Skills）](https://github.com/ahacker-1/cre-agent-skills) | 非诉业务 | 其他 | https://legalaiskill.com/推荐 | 166 | 2026-12-24 | Apache-2.0 |
 | 13 | [Legal Skills（pa1nrui1）](https://github.com/pa1nrui1/legal-skills) | 其他 | 中国大陆 | github检索 | 121 | 2026-07-03 | MIT |
@@ -125,16 +125,16 @@ tracker/
 | 18 | [Legal AI Skills（法律 AI 技能集）](https://github.com/NEU-ZHA/legal-ai-skills) | 其他 | 中国大陆 | github检索 | 72 | 2026-11-25 | MIT（GitHub API 识别；随附《法学引注手册》保留自身版权，见 NOTICE.md） |
 | 19 | [dingduff-public（DingDuff/dingduff-public）](https://github.com/DingDuff/dingduff-public) | 法律检索 | 其他 | GitHub 自动采集 | 66 | 2026-12-13 | Other |
 | 20 | [law-paper-writing（deborahbennet636-rgb/law-paper-writing）](https://github.com/deborahbennet636-rgb/law-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | 62 | 2026-12-05 | Other |
-| 21 | [Legal SkillHub（法律 Skill 聚合站）](https://github.com/CSlawyer1985/legal-skillhub) | 其他 | 中国大陆 | github检索 | 58 | 2026-12-15 | 见各 Skill 单独许可（README 标注） |
-| 22 | [bettercallclaude（fedec65/bettercallclaude）](https://github.com/fedec65/bettercallclaude) | 其他 | 其他 | GitHub 自动采集 | 54 | 2026-12-10 | AGPL-3.0 |
-| 23 | [legal-research-skills（danepps/legal-research-skills）](https://github.com/danepps/legal-research-skills) | 其他 | 其他 | GitHub 自动采集 | 54 | 2026-12-30 | MIT |
+| 21 | [Legal SkillHub（法律 Skill 聚合站）](https://github.com/CSlawyer1985/legal-skillhub) | 其他 | 中国大陆 | github检索 | 59 | 2026-12-15 | 见各 Skill 单独许可（README 标注） |
+| 22 | [legal-research-skills（danepps/legal-research-skills）](https://github.com/danepps/legal-research-skills) | 其他 | 其他 | GitHub 自动采集 | 56 | 2026-12-31 | MIT |
+| 23 | [bettercallclaude（fedec65/bettercallclaude）](https://github.com/fedec65/bettercallclaude) | 其他 | 其他 | GitHub 自动采集 | 54 | 2026-12-10 | AGPL-3.0 |
 | 24 | [Contract Copilot（合同助手）](https://github.com/cat-xierluo/contract-copilot.skill) | 民商事 | 中国大陆 | 小红书 | 53 | 2026-06-13 | CC BY-NC 4.0（README；GitHub API 显示 NOASSERTION） |
 | 25 | [Greater China Legal（大中华区法律 Agent Skills）](https://github.com/vivy-yi/Greater-China-Legal) | 其他 | 其他 | github检索 | 52 | 2026-08-20 | — |
 | 26 | [优秀裁判文书 Skill](https://github.com/CSlawyer1985/excellent-judgment-doc-skill) | 司法裁判 | 中国大陆 | github检索 | 43 | 2026-02-08 | MIT（README 标注；GitHub API 未识别） |
 | 27 | [Legal Document Assistant（中国法律文书撰写助手）](https://github.com/fayayy888/legal-document-assistant) | 诉讼仲裁 | 中国大陆 | github检索 | 37 | 2026-06-24 | — |
 | 28 | [中国民商事诉讼工具箱（cn-litigation-toolkit）](https://github.com/Youchu-lawhub/cn-litigation-toolkit) | 诉讼仲裁 | 中国大陆 | github检索 | 35 | 2026-07-11 | CC BY-NC-ND 4.0（README；GitHub API 显示 NOASSERTION） |
 | 29 | [refine-legal-chinese（katejianglaw/refine-legal-chinese）](https://github.com/katejianglaw/refine-legal-chinese) | 其他 | 中国大陆 | GitHub 自动采集 | 31 | 2026-08-17 | Other |
-| 30 | [china-laws（whthomas/china-laws）](https://github.com/whthomas/china-laws) | 法律检索 | 中国大陆 | GitHub 自动采集 | 27 | 2026-12-30 | MIT |
+| 30 | [china-laws（whthomas/china-laws）](https://github.com/whthomas/china-laws) | 法律检索 | 中国大陆 | GitHub 自动采集 | 28 | 2026-12-31 | MIT |
 | 31 | [Legal Agent Skills](https://github.com/Decikingship/legal-agent-skills) | 其他 | 中国大陆 | github检索 | 24 | 2026-10-14 | MIT |
 | 32 | [类案办案要件指南智能辅助系统（case-type-guide）](https://github.com/CSlawyer1985/case-type-guide) | 司法裁判 | 中国大陆 | github检索 | 21 | 2026-01-24 | MIT（README 标注；GitHub API 未识别） |
 | 33 | [鉴定式刑法案例研习超级工作流（gutachten-criminal-case）](https://github.com/Youchu-lawhub/gutachten-criminal-case) | 刑事 | 中国大陆 | https://legalaiskill.com/推荐 | 20 | 2026-06-15 | Apache-2.0 + 附加条款（LICENSE；GitHub API 显示 NOASSERTION） |
@@ -165,7 +165,7 @@ tracker/
 | 58 | [law-exam-prep（star1-top/law-exam-prep）](https://github.com/star1-top/law-exam-prep) | 其他 | 中国大陆 | GitHub 自动采集 | 3 | 2026-12-17 | MIT |
 | 59 | [法律自助助手 · legal-selfhelp](https://github.com/zzggccqwedsa-afk/legal-selfhelp-skill) | 民商事 | 中国大陆 | github检索 | 2 | 2026-08-01 | — |
 | 60 | [China M&A Legal Skills（中国并购法律 Skill）](https://github.com/12754271-maker/merger-acquisition-skill) | 非诉业务 | 中国大陆 | github检索 | 2 | 2026-07-14 | MIT |
-| 61 | [chinese-civil-litigation-skill（christyxk-ship-it/chinese-civil-litigation-skill）](https://github.com/christyxk-ship-it/chinese-civil-litigation-skill) | 诉讼仲裁 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-25 | Apache-2.0 |
+| 61 | [chinese-civil-litigation-skill（christyxk-ship-it/chinese-civil-litigation-skill）](https://github.com/christyxk-ship-it/chinese-civil-litigation-skill) | 诉讼仲裁 | 中国大陆 | GitHub 自动采集 | 2 | 2027-01-01 | Apache-2.0 |
 | 62 | [cn-law-verify（songoao25/cn-law-verify）](https://github.com/songoao25/cn-law-verify) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-20 | MIT |
 | 63 | [dknowc-legal-assistant（dylanzhangzx/dknowc-legal-assistant）](https://github.com/dylanzhangzx/dknowc-legal-assistant) | 法律检索 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-30 | — |
 | 64 | [legal-writing-deai（qwertyzhu/legal-writing-deai）](https://github.com/qwertyzhu/legal-writing-deai) | 非诉业务 | 中国大陆 | GitHub 自动采集 | 2 | 2026-12-25 | Apache-2.0 |
@@ -193,7 +193,7 @@ tracker/
 | 86 | [涉外商事仲裁陪跑式专家（commercial-arbitration-suite）](https://github.com/Youchu-lawhub/commercial-arbitration-suite) | 涉外法律 | 其他 | https://legalaiskill.com/推荐 | 0 | 2026-11-29 | CC BY-NC 4.0 + 补充授权（非 OSI 开源；README；GitHub API 显示 NOASSERTION） |
 | 87 | [中国法律评注论文工作坊（law-commentary-workshop）](https://github.com/Youchu-lawhub/law-commentary-workshop) | 其他 | 中国大陆 | https://legalaiskill.com/推荐 | 0 | 2026-12-01 | Apache-2.0（README；GitHub API 显示 NOASSERTION） |
 | 88 | [gxls（Huatao-1/gxls）](https://github.com/Huatao-1/gxls) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-07 | MIT |
-| 89 | [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-30 | — |
+| 89 | [chinese-legal-skills（MengSu-XJTU/chinese-legal-skills）](https://github.com/MengSu-XJTU/chinese-legal-skills) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-31 | — |
 | 90 | [chinese-legal-paper-writing（jyou19750-a11y/chinese-legal-paper-writing）](https://github.com/jyou19750-a11y/chinese-legal-paper-writing) | 其他 | 中国大陆 | GitHub 自动采集 | — | 2026-12-02 | — |
 | 91 | [chinese-legal-drafting-skill（haopeiran1/chinese-legal-drafting-skill）](https://github.com/haopeiran1/chinese-legal-drafting-skill) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-11-28 | — |
 | 92 | [cn-scc-filing-skill（dzg1986/cn-scc-filing-skill）](https://github.com/dzg1986/cn-scc-filing-skill) | 合规 | 中国大陆 | GitHub 自动采集 | — | 2026-11-09 | Other |
@@ -253,9 +253,10 @@ tracker/
 | 146 | [legal-contract-skills（xianyu110/legal-contract-skills）](https://github.com/xianyu110/legal-contract-skills) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-12-31 | MIT |
 | 147 | [wenshucha-legal-skills（jack0752168/wenshucha-legal-skills）](https://github.com/jack0752168/wenshucha-legal-skills) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-12-28 | Other |
 | 148 | [legal-research-news-workflows（fuhuhan547-png/legal-research-news-workflows）](https://github.com/fuhuhan547-png/legal-research-news-workflows) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-12-26 | Apache-2.0 |
-| 149 | [legal-skills-us（MengSu-XJTU/legal-skills-us）](https://github.com/MengSu-XJTU/legal-skills-us) | 其他 | 其他 | GitHub 自动采集 | — | 2026-12-25 | — |
-| 150 | [china-ai-law（alexchlou/china-ai-law）](https://github.com/alexchlou/china-ai-law) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2026-12-30 | — |
+| 149 | [legal-skills-us（MengSu-XJTU/legal-skills-us）](https://github.com/MengSu-XJTU/legal-skills-us) | 其他 | 其他 | GitHub 自动采集 | — | 2027-01-01 | — |
+| 150 | [china-ai-law（alexchlou/china-ai-law）](https://github.com/alexchlou/china-ai-law) | 法律检索 | 中国大陆 | GitHub 自动采集 | — | 2027-01-01 | — |
 | 151 | [ipo-skills-library（Rickyunhappy/ipo-skills-library）](https://github.com/Rickyunhappy/ipo-skills-library) | 非诉业务 | 中国大陆 | GitHub 自动采集 | — | 2026-12-26 | MIT |
+| 152 | [german-legal-data-tools（pesyou-droid/german-legal-data-tools）](https://github.com/pesyou-droid/german-legal-data-tools) | 法律检索 | 其他 | GitHub 自动采集 | — | 2026-12-31 | MIT |
 
 ## 小红书渠道条目（笔记热度）
 
@@ -359,7 +360,7 @@ https://github.com/THUYRan/Legal-Skills-Chinese ; https://api.github.com/repos/T
 - **功能结构**：核心：综合技能库/工作流（次：合同审查、合规审查、文书/文件起草、法律检索）；边缘：文书模板库
 - **功能分层**：不适用（技能目录/聚合分发仓库，非单一法律主链路工具）
 - **边缘功能依赖**：文书模板库：本地引擎
-- **Star / 最近更新**：1040 / 2026-12-19
+- **Star / 最近更新**：1059 / 2026-12-31
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-12）
 - **项目入口**：<https://github.com/lawve-ai/awesome-legal-skills>
 
@@ -377,7 +378,7 @@ https://github.com/THUYRan/Legal-Skills-Chinese ; https://api.github.com/repos/T
 - **功能结构**：核心：法律检索（次：法规库/知识库、数据集/调研工具）；边缘：无
 - **功能分层**：输入：案例检索、法条/法规检索、扩展信息检索
 - **边缘功能依赖**：无
-- **Star / 最近更新**：1036 / 2026-12-22
+- **Star / 最近更新**：1048 / 2026-12-22
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-23）
 - **项目入口**：<https://github.com/DevnorsAI/devnors-data-mcp>
 
@@ -428,7 +429,7 @@ https://github.com/CSlawyer1985/claude-for-legal-ZH ; https://api.github.com/rep
 - **功能结构**：核心：综合技能库/工作流（次：法律检索、诉讼辅助）；边缘：OCR/文档解析、格式转换/Office 编辑、消息推送
 - **功能分层**：输入：案例检索、法条/法规检索；处理：要素提取与结构化、争点识别、风险评估；输出：文书起草、风险分级排序
 - **边缘功能依赖**：OCR/文档解析：未确认；格式转换/Office 编辑：未确认；消息推送：未确认
-- **Star / 最近更新**：898 / 2026-12-31
+- **Star / 最近更新**：899 / 2027-01-01
 - **登记来源**：人工调研（登记日期 2026-11-26）
 - **项目入口**：<https://github.com/cat-xierluo/legal-skills>
 
@@ -530,7 +531,7 @@ GitHub API：https://api.github.com/repos/CSlawyer1985/china-lawyer-analyst；�
 - **功能结构**：核心：合同审查；边缘：无
 - **功能分层**：处理：要素提取与结构化、风险评估；输出：文书起草
 - **边缘功能依赖**：无
-- **Star / 最近更新**：207 / 2026-12-24
+- **Star / 最近更新**：208 / 2026-12-31
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/apiotrowski-afk/commercial-legal-pl>
 
@@ -808,7 +809,7 @@ GitHub API：https://api.github.com/repos/NEU-ZHA/legal-ai-skills；项目 READM
 - **功能结构**：核心：数据集/调研工具；边缘：无
 - **功能分层**：不适用（目录/索引工具，非主链路法律能力）
 - **边缘功能依赖**：无
-- **Star / 最近更新**：58 / 2026-12-15
+- **Star / 最近更新**：59 / 2026-12-15
 - **登记来源**：人工调研（登记日期 2026-11-29）
 - **项目入口**：<https://github.com/CSlawyer1985/legal-skillhub>
 
@@ -821,7 +822,25 @@ GitHub API：https://api.github.com/repos/CSlawyer1985/legal-skillhub；项目 R
 
 </details>
 
-### 22. [bettercallclaude（fedec65/bettercallclaude）](https://github.com/fedec65/bettercallclaude)
+### 22. [legal-research-skills（danepps/legal-research-skills）](https://github.com/danepps/legal-research-skills)
+
+- **开发主体**：danepps
+- **产品 / 平台**：danepps/legal-research-skills
+- **领域 / 法域**：其他 / 其他
+- **项目形态**：聚合型
+- **核心功能**：Claude Code and Codex CLI skills for legal scholarship: verified research memos, cite-checking, proofreading, Zotero library building, SCOTUS case prep
+- **接入方式**：GitHub 仓库
+- **许可证**：MIT
+- **功能结构**：核心：学术写作支持（次：条文/引注核验、法律检索、文书/文件起草）；边缘：网页采集、格式转换/Office 编辑
+- **功能分层**：输入：案例检索、法条/法规检索、扩展信息检索、规范效力核验；输出：文书起草、术语与文体审校、引注核验与规范
+- **边缘功能依赖**：网页采集：外部 API；格式转换/Office 编辑：本地引擎
+- **Star / 最近更新**：56 / 2026-12-31
+- **登记来源**：GitHub 自动采集（首次采集 2026-12-13）
+- **项目入口**：<https://github.com/danepps/legal-research-skills>
+
+> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
+
+### 23. [bettercallclaude（fedec65/bettercallclaude）](https://github.com/fedec65/bettercallclaude)
 
 - **开发主体**：fedec65
 - **产品 / 平台**：fedec65/bettercallclaude
@@ -836,24 +855,6 @@ GitHub API：https://api.github.com/repos/CSlawyer1985/legal-skillhub；项目 R
 - **Star / 最近更新**：54 / 2026-12-10
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-10）
 - **项目入口**：<https://github.com/fedec65/bettercallclaude>
-
-> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
-
-### 23. [legal-research-skills（danepps/legal-research-skills）](https://github.com/danepps/legal-research-skills)
-
-- **开发主体**：danepps
-- **产品 / 平台**：danepps/legal-research-skills
-- **领域 / 法域**：其他 / 其他
-- **项目形态**：聚合型
-- **核心功能**：Claude Code and Codex CLI skills for legal scholarship: verified research memos, cite-checking, proofreading, Zotero library building, SCOTUS case prep
-- **接入方式**：GitHub 仓库
-- **许可证**：MIT
-- **功能结构**：核心：学术写作支持（次：条文/引注核验、法律检索、文书/文件起草）；边缘：网页采集、格式转换/Office 编辑
-- **功能分层**：输入：案例检索、法条/法规检索、扩展信息检索、规范效力核验；输出：文书起草、术语与文体审校、引注核验与规范
-- **边缘功能依赖**：网页采集：外部 API；格式转换/Office 编辑：本地引擎
-- **Star / 最近更新**：54 / 2026-12-30
-- **登记来源**：GitHub 自动采集（首次采集 2026-12-13）
-- **项目入口**：<https://github.com/danepps/legal-research-skills>
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
 
@@ -1030,7 +1031,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/cn-litigation-toolkit；
 - **功能结构**：核心：法规库/知识库（次：法律检索、数据集/调研工具）；边缘：无
 - **功能分层**：不适用（法规全文数据集，属纯知识数据设施，无独立法律主链路处理能力）
 - **边缘功能依赖**：无
-- **Star / 最近更新**：27 / 2026-12-30
+- **Star / 最近更新**：28 / 2026-12-31
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-23）
 - **项目入口**：<https://github.com/whthomas/china-laws>
 
@@ -1797,7 +1798,7 @@ GitHub API：https://api.github.com/repos/12754271-maker/merger-acquisition-skil
 - **功能结构**：核心：诉讼辅助（次：文书/文件起草）；边缘：无
 - **功能分层**：输入：案例检索、法条/法规检索；处理：要素提取与结构化、争点识别、证据评估、演绎推理与涵摄；输出：文书起草、案件流程规划
 - **边缘功能依赖**：无
-- **Star / 最近更新**：2 / 2026-12-25
+- **Star / 最近更新**：2 / 2027-01-01
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/christyxk-ship-it/chinese-civil-litigation-skill>
 
@@ -2419,7 +2420,7 @@ GitHub API：https://api.github.com/repos/Youchu-lawhub/law-commentary-workshop�
 - **功能结构**：核心：数据集/调研工具；边缘：无
 - **功能分层**：不适用（调研登记工具，非主链路法律能力）
 - **边缘功能依赖**：无
-- **Star / 最近更新**：— / 2026-12-30
+- **Star / 最近更新**：— / 2026-12-31
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-07）
 - **项目入口**：<https://github.com/MengSu-XJTU/chinese-legal-skills>
 
@@ -3658,7 +3659,7 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 - **功能结构**：核心：数据集/调研工具；边缘：统计/可视化
 - **功能分层**：不适用（调研登记工具，非主链路法律能力）
 - **边缘功能依赖**：统计/可视化：本地引擎
-- **Star / 最近更新**：— / 2026-12-25
+- **Star / 最近更新**：— / 2027-01-01
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-26）
 - **项目入口**：<https://github.com/MengSu-XJTU/legal-skills-us>
 
@@ -3675,7 +3676,7 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 - **功能结构**：核心：法规库/知识库（次：法律检索、学术写作支持）；边缘：统计/可视化
 - **功能分层**：输入：法条/法规检索
 - **边缘功能依赖**：统计/可视化：本地引擎
-- **Star / 最近更新**：— / 2026-12-30
+- **Star / 最近更新**：— / 2027-01-01
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-26）
 - **项目入口**：<https://github.com/alexchlou/china-ai-law>
 
@@ -3696,5 +3697,23 @@ https://www.xiaohongshu.com/explore/6a1eb3ff000000003601c8db?xsec_token=ABVofPrZ
 - **Star / 最近更新**：— / 2026-12-26
 - **登记来源**：GitHub 自动采集（首次采集 2026-12-28）
 - **项目入口**：<https://github.com/Rickyunhappy/ipo-skills-library>
+
+> **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
+
+### 152. [german-legal-data-tools（pesyou-droid/german-legal-data-tools）](https://github.com/pesyou-droid/german-legal-data-tools)
+
+- **开发主体**：pesyou-droid
+- **产品 / 平台**：pesyou-droid/german-legal-data-tools
+- **领域 / 法域**：法律检索 / 其他
+- **项目形态**：聚合型
+- **核心功能**：German legal data tools｜德国法律数据工具：AI agents, MCP, CLI & portable skills / 官方条文、EUR-Lex 与判例检索
+- **接入方式**：GitHub 仓库
+- **许可证**：MIT
+- **功能结构**：核心：法律检索（次：条文/引注核验）；边缘：无
+- **功能分层**：输入：法条/法规检索、案例检索、规范效力核验
+- **边缘功能依赖**：无
+- **Star / 最近更新**：— / 2026-12-31
+- **登记来源**：GitHub 自动采集（首次采集 2027-01-01）
+- **项目入口**：<https://github.com/pesyou-droid/german-legal-data-tools>
 
 > **风险提示**：自动采集条目，法律领域与适用法域尚未人工复核
